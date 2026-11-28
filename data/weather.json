@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T19:00:20.889Z",
+ "updatedAt": "2026-11-28T19:08:33.707Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -439,7 +439,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 1.2,
+   "snow72hIn": 1.5,
    "blocks": [
     {
      "start": "2026-11-28T18:00:00.000Z",
@@ -494,7 +494,7 @@
     {
      "start": "2026-12-01T06:00:00.000Z",
      "end": "2026-12-01T12:00:00.000Z",
-     "in": 0.6
+     "in": 0.9
     },
     {
      "start": "2026-12-01T12:00:00.000Z",
@@ -3297,9 +3297,9 @@
    }
   ],
   "obs": {
-   "t": "2026-11-28T10:54",
-   "kt": 13.6,
-   "gustKt": 16.1,
+   "t": "2026-11-28T11:00",
+   "kt": 12.4,
+   "gustKt": 14.6,
    "deg": 359,
    "dir": "N"
   },
@@ -3307,20 +3307,20 @@
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-11-28T10:54",
-    "kt": 13.6,
-    "gustKt": 16.1,
+    "t": "2026-11-28T11:00",
+    "kt": 12.4,
+    "gustKt": 14.6,
     "deg": 359,
     "dir": "N"
    },
    {
     "id": "9414847",
     "name": "Point Potrero, Richmond",
-    "t": "2026-11-28T10:54",
-    "kt": 8.8,
-    "gustKt": 10.9,
-    "deg": 274,
-    "dir": "W"
+    "t": "2026-11-28T11:00",
+    "kt": 4.7,
+    "gustKt": 11.1,
+    "deg": 325,
+    "dir": "NW"
    }
   ]
  },
