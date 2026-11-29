@@ -1,52 +1,52 @@
 {
- "updatedAt": "2026-11-29T08:00:24.029Z",
- "weekend": "Nov 28 - Nov 29, 2026",
+ "updatedAt": "2026-11-29T15:00:20.876Z",
+ "weekend": "Nov 29 - Nov 29, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
-   "url": "https://sf.funcheap.com/3rd-annual-holiday-tree-lighting-carousel-lighting-free-ice-skating-yerba-buena-gardens/",
-   "title": "3rd Annual Holiday Tree Lighting, Carousel Lighting + Free Ice Skating (Yerba Buena Gardens)",
-   "start": "2026-11-28T16:30:00-08:00",
-   "end": "2026-11-28T19:00:00-08:00",
-   "venue": "Yerba Buena Gardens",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/san-francisco-crystal-fair-nov-2728/",
-   "title": "San Francisco Crystal Fair (Nov. 27-28)",
-   "start": "2026-11-28T10:00:00-08:00",
-   "end": "2026-11-28T18:00:00-08:00",
-   "venue": "San Francisco County Fair Building",
-   "city": "San Francisco",
-   "price": "$11"
-  },
-  {
-   "url": "https://sf.funcheap.com/sfs-42nd-annual-great-dickens-christmas-fair-nov-21-dec-20-3/",
-   "title": "SF’s 42nd Annual Great Dickens Christmas Fair (Nov. 21-Dec. 20)",
-   "start": "2026-11-28T10:00:00-08:00",
-   "end": "2026-11-28T18:00:00-08:00",
-   "venue": "Cow Palace",
-   "city": "Daly City",
-   "price": "$35"
-  },
-  {
-   "url": "https://sf.funcheap.com/sleiiigh-holiday-bar-launch-party-djs-free-cider-sf/",
-   "title": "“Sleiiigh Holiday Bar” Launch Party w/ DJs + Free Cider (SF)",
-   "start": "2026-11-28T16:00:00-08:00",
-   "end": "2026-11-28T22:00:00-08:00",
-   "venue": "620 Jones",
-   "city": null,
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/hook-live-in-concert-with-sf-symphony-nov-27-28/",
-   "title": "“Hook” Live in Concert with SF Symphony (Nov. 27-28)",
-   "start": "2026-11-28T14:30:00-08:00",
-   "end": "2026-11-28T17:30:00-08:00",
+   "url": "https://sf.funcheap.com/san-francisco-symphonys-black-friday-sale-up-to-50-off-nov-23-30-7/",
+   "title": "San Francisco Symphony’s “Black Friday Sale” Up to 50% Off (Nov. 23-30)",
+   "start": "2026-11-29T10:00:00-08:00",
+   "end": "2026-11-29T23:59:00-08:00",
    "venue": "Davies Symphony Hall",
    "city": "San Francisco",
-   "price": "$49.50"
+   "price": "$50"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-annual-holiday-tree-lighting-santa-fremont/",
+   "title": "Free Annual Holiday Tree Lighting + Santa (Fremont)",
+   "start": "2026-11-29T18:00:00-08:00",
+   "end": "2026-11-29T20:00:00-08:00",
+   "venue": "Pacific Commons Shopping Center",
+   "city": "43440 Boscell Road Fremont",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-irish-music-pogues-singalong-beach-riptide/",
+   "title": "Free Irish Music + Pogues Singalong by the Beach (The Riptide)",
+   "start": "2026-11-29T19:30:00-08:00",
+   "end": "2026-11-29T22:30:00-08:00",
+   "venue": "The Riptide",
+   "city": "3639 Taraval San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-oakland-up-market-shop-for-free-treasures-every-friday-sunday-28/",
+   "title": "“Free Oakland Up” Market: Shop for Free Treasures (Every Friday-Sunday)",
+   "start": "2026-11-29T12:00:00-08:00",
+   "end": "2026-11-29T16:00:00-08:00",
+   "venue": "Free Oakland Up",
+   "city": "Oakland",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/2026-secret-garden-family-theater-song-movement-nov-27dec-20/",
+   "title": "2026 The Secret Garden: Family Theater w/ Song + Movement (Nov. 27-Dec. 20)",
+   "start": "2026-11-29T14:00:00-08:00",
+   "end": "2026-11-29T16:00:00-08:00",
+   "venue": "Marin Shakespeare Company’s Downtown Theatre",
+   "city": "San Rafael",
+   "price": "Free"
   }
  ]
 }
