@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T04:31:53.348Z",
+ "updatedAt": "2026-11-30T05:00:24.337Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -439,7 +439,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 0.4,
+   "snow72hIn": 0.6,
    "blocks": [
     {
      "start": "2026-11-30T00:00:00.000Z",
@@ -469,12 +469,12 @@
     {
      "start": "2026-12-01T06:00:00.000Z",
      "end": "2026-12-01T12:00:00.000Z",
-     "in": 0.4
+     "in": 0.3
     },
     {
      "start": "2026-12-01T12:00:00.000Z",
      "end": "2026-12-01T18:00:00.000Z",
-     "in": 0
+     "in": 0.3
     },
     {
      "start": "2026-12-01T18:00:00.000Z",
@@ -769,11 +769,11 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-11-29T14:32:00-08:00",
+  "marineUpdated": "2026-11-29T20:41:00-08:00",
   "marine": [
    {
     "name": "Tonight",
-    "text": "SW wind 20 to 25 kt with gusts up to 35 kt, easing to 15 to 20 kt late. A chance of showers with a slight chance of tstms early this evening. A slight chance of rain after midnight, then a chance of rain late."
+    "text": "SW wind 20 to 25 kt with occasional gusts up to 35 kt, easing to 15 to 20 kt late. A chance of showers with a slight chance of tstms early this evening. A slight chance of rain after midnight, then a chance of rain late."
    },
    {
     "name": "Mon",
@@ -818,27 +818,22 @@
   ],
   "gusts": [
    {
-    "start": "2026-11-30T03:00:00.000Z",
+    "start": "2026-11-30T04:00:00.000Z",
     "end": "2026-11-30T05:00:00.000Z",
     "kt": 30
    },
    {
     "start": "2026-11-30T05:00:00.000Z",
     "end": "2026-11-30T06:00:00.000Z",
-    "kt": 29
+    "kt": 28
    },
    {
     "start": "2026-11-30T06:00:00.000Z",
     "end": "2026-11-30T07:00:00.000Z",
-    "kt": 28
-   },
-   {
-    "start": "2026-11-30T07:00:00.000Z",
-    "end": "2026-11-30T08:00:00.000Z",
     "kt": 27
    },
    {
-    "start": "2026-11-30T08:00:00.000Z",
+    "start": "2026-11-30T07:00:00.000Z",
     "end": "2026-11-30T09:00:00.000Z",
     "kt": 26
    },
@@ -855,7 +850,7 @@
    {
     "start": "2026-11-30T11:00:00.000Z",
     "end": "2026-11-30T12:00:00.000Z",
-    "kt": 21
+    "kt": 22
    },
    {
     "start": "2026-11-30T12:00:00.000Z",
@@ -884,13 +879,18 @@
    },
    {
     "start": "2026-11-30T17:00:00.000Z",
-    "end": "2026-11-30T22:00:00.000Z",
+    "end": "2026-11-30T21:00:00.000Z",
     "kt": 13
    },
    {
-    "start": "2026-11-30T22:00:00.000Z",
-    "end": "2026-12-01T00:00:00.000Z",
+    "start": "2026-11-30T21:00:00.000Z",
+    "end": "2026-11-30T23:00:00.000Z",
     "kt": 12
+   },
+   {
+    "start": "2026-11-30T23:00:00.000Z",
+    "end": "2026-12-01T00:00:00.000Z",
+    "kt": 11
    },
    {
     "start": "2026-12-01T00:00:00.000Z",
@@ -900,47 +900,62 @@
    {
     "start": "2026-12-01T01:00:00.000Z",
     "end": "2026-12-01T02:00:00.000Z",
-    "kt": 8
+    "kt": 9
    },
    {
     "start": "2026-12-01T02:00:00.000Z",
     "end": "2026-12-01T03:00:00.000Z",
-    "kt": 7
-   },
-   {
-    "start": "2026-12-01T03:00:00.000Z",
-    "end": "2026-12-01T04:00:00.000Z",
     "kt": 6
    },
    {
-    "start": "2026-12-01T04:00:00.000Z",
-    "end": "2026-12-01T06:00:00.000Z",
+    "start": "2026-12-01T03:00:00.000Z",
+    "end": "2026-12-01T05:00:00.000Z",
     "kt": 5
    },
    {
+    "start": "2026-12-01T05:00:00.000Z",
+    "end": "2026-12-01T06:00:00.000Z",
+    "kt": 4
+   },
+   {
     "start": "2026-12-01T06:00:00.000Z",
+    "end": "2026-12-01T08:00:00.000Z",
+    "kt": 5
+   },
+   {
+    "start": "2026-12-01T08:00:00.000Z",
     "end": "2026-12-01T09:00:00.000Z",
     "kt": 6
    },
    {
     "start": "2026-12-01T09:00:00.000Z",
-    "end": "2026-12-01T12:00:00.000Z",
+    "end": "2026-12-01T10:00:00.000Z",
+    "kt": 7
+   },
+   {
+    "start": "2026-12-01T10:00:00.000Z",
+    "end": "2026-12-01T11:00:00.000Z",
     "kt": 8
+   },
+   {
+    "start": "2026-12-01T11:00:00.000Z",
+    "end": "2026-12-01T12:00:00.000Z",
+    "kt": 9
    },
    {
     "start": "2026-12-01T12:00:00.000Z",
     "end": "2026-12-01T15:00:00.000Z",
-    "kt": 10
+    "kt": 12
    },
    {
     "start": "2026-12-01T15:00:00.000Z",
     "end": "2026-12-01T18:00:00.000Z",
-    "kt": 12
+    "kt": 13
    },
    {
     "start": "2026-12-01T18:00:00.000Z",
     "end": "2026-12-02T00:00:00.000Z",
-    "kt": 14
+    "kt": 15
    },
    {
     "start": "2026-12-02T00:00:00.000Z",
@@ -950,17 +965,17 @@
    {
     "start": "2026-12-02T03:00:00.000Z",
     "end": "2026-12-02T06:00:00.000Z",
-    "kt": 21
+    "kt": 20
    },
    {
     "start": "2026-12-02T06:00:00.000Z",
     "end": "2026-12-02T09:00:00.000Z",
-    "kt": 22
+    "kt": 21
    },
    {
     "start": "2026-12-02T09:00:00.000Z",
     "end": "2026-12-02T12:00:00.000Z",
-    "kt": 18
+    "kt": 16
    },
    {
     "start": "2026-12-02T12:00:00.000Z",
@@ -969,16 +984,16 @@
    },
    {
     "start": "2026-12-02T15:00:00.000Z",
-    "end": "2026-12-02T21:00:00.000Z",
+    "end": "2026-12-02T18:00:00.000Z",
     "kt": 8
    },
    {
-    "start": "2026-12-02T21:00:00.000Z",
-    "end": "2026-12-03T00:00:00.000Z",
-    "kt": 9
+    "start": "2026-12-02T18:00:00.000Z",
+    "end": "2026-12-02T21:00:00.000Z",
+    "kt": 6
    },
    {
-    "start": "2026-12-03T00:00:00.000Z",
+    "start": "2026-12-02T21:00:00.000Z",
     "end": "2026-12-03T03:00:00.000Z",
     "kt": 8
    },
@@ -1004,13 +1019,18 @@
    },
    {
     "start": "2026-12-03T18:00:00.000Z",
-    "end": "2026-12-04T03:00:00.000Z",
+    "end": "2026-12-03T21:00:00.000Z",
     "kt": 12
+   },
+   {
+    "start": "2026-12-03T21:00:00.000Z",
+    "end": "2026-12-04T03:00:00.000Z",
+    "kt": 13
    },
    {
     "start": "2026-12-04T03:00:00.000Z",
     "end": "2026-12-04T06:00:00.000Z",
-    "kt": 13
+    "kt": 12
    },
    {
     "start": "2026-12-04T06:00:00.000Z",
@@ -1019,114 +1039,147 @@
    },
    {
     "start": "2026-12-04T09:00:00.000Z",
-    "end": "2026-12-04T15:00:00.000Z",
+    "end": "2026-12-04T12:00:00.000Z",
     "kt": 15
    },
    {
-    "start": "2026-12-04T15:00:00.000Z",
-    "end": "2026-12-04T18:00:00.000Z",
-    "kt": 14
-   },
-   {
-    "start": "2026-12-04T18:00:00.000Z",
-    "end": "2026-12-04T21:00:00.000Z",
-    "kt": 16
-   },
-   {
-    "start": "2026-12-04T21:00:00.000Z",
-    "end": "2026-12-05T00:00:00.000Z",
-    "kt": 14
-   },
-   {
-    "start": "2026-12-05T00:00:00.000Z",
-    "end": "2026-12-05T03:00:00.000Z",
+    "start": "2026-12-04T12:00:00.000Z",
+    "end": "2026-12-04T15:00:00.000Z",
     "kt": 13
    },
    {
+    "start": "2026-12-04T15:00:00.000Z",
+    "end": "2026-12-05T03:00:00.000Z",
+    "kt": 14
+   },
+   {
     "start": "2026-12-05T03:00:00.000Z",
-    "end": "2026-12-05T09:00:00.000Z",
+    "end": "2026-12-05T06:00:00.000Z",
     "kt": 11
+   },
+   {
+    "start": "2026-12-05T06:00:00.000Z",
+    "end": "2026-12-05T09:00:00.000Z",
+    "kt": 12
    },
    {
     "start": "2026-12-05T09:00:00.000Z",
     "end": "2026-12-05T12:00:00.000Z",
-    "kt": 10
+    "kt": 9
    },
    {
     "start": "2026-12-05T12:00:00.000Z",
+    "end": "2026-12-05T15:00:00.000Z",
+    "kt": 8
+   },
+   {
+    "start": "2026-12-05T15:00:00.000Z",
     "end": "2026-12-05T18:00:00.000Z",
-    "kt": 9
+    "kt": 7
    },
    {
     "start": "2026-12-05T18:00:00.000Z",
     "end": "2026-12-05T21:00:00.000Z",
-    "kt": 11
+    "kt": 9
    },
    {
     "start": "2026-12-05T21:00:00.000Z",
+    "end": "2026-12-06T00:00:00.000Z",
+    "kt": 8
+   },
+   {
+    "start": "2026-12-06T00:00:00.000Z",
     "end": "2026-12-06T03:00:00.000Z",
-    "kt": 10
+    "kt": 9
    },
    {
     "start": "2026-12-06T03:00:00.000Z",
     "end": "2026-12-06T06:00:00.000Z",
-    "kt": 9
+    "kt": 10
    },
    {
     "start": "2026-12-06T06:00:00.000Z",
-    "end": "2026-12-06T12:00:00.000Z",
+    "end": "2026-12-06T09:00:00.000Z",
     "kt": 12
+   },
+   {
+    "start": "2026-12-06T09:00:00.000Z",
+    "end": "2026-12-06T12:00:00.000Z",
+    "kt": 13
    },
    {
     "start": "2026-12-06T12:00:00.000Z",
     "end": "2026-12-06T15:00:00.000Z",
-    "kt": 13
+    "kt": 15
    },
    {
     "start": "2026-12-06T15:00:00.000Z",
-    "end": "2026-12-06T16:00:00.000Z",
-    "kt": 14
-   },
-   {
-    "start": "2026-12-06T16:00:00.000Z",
     "end": "2026-12-06T18:00:00.000Z",
-    "kt": 15
-   },
-   {
-    "start": "2026-12-06T18:00:00.000Z",
-    "end": "2026-12-06T23:00:00.000Z",
     "kt": 16
    },
    {
-    "start": "2026-12-06T23:00:00.000Z",
+    "start": "2026-12-06T18:00:00.000Z",
+    "end": "2026-12-06T21:00:00.000Z",
+    "kt": 17
+   },
+   {
+    "start": "2026-12-06T21:00:00.000Z",
     "end": "2026-12-07T00:00:00.000Z",
-    "kt": 15
+    "kt": 18
    },
    {
     "start": "2026-12-07T00:00:00.000Z",
     "end": "2026-12-07T03:00:00.000Z",
+    "kt": 16
+   },
+   {
+    "start": "2026-12-07T03:00:00.000Z",
+    "end": "2026-12-07T04:00:00.000Z",
+    "kt": 15
+   },
+   {
+    "start": "2026-12-07T04:00:00.000Z",
+    "end": "2026-12-07T06:00:00.000Z",
     "kt": 14
+   },
+   {
+    "start": "2026-12-07T06:00:00.000Z",
+    "end": "2026-12-07T09:00:00.000Z",
+    "kt": 13
+   },
+   {
+    "start": "2026-12-07T09:00:00.000Z",
+    "end": "2026-12-07T12:00:00.000Z",
+    "kt": 12
+   },
+   {
+    "start": "2026-12-07T12:00:00.000Z",
+    "end": "2026-12-07T17:00:00.000Z",
+    "kt": 9
+   },
+   {
+    "start": "2026-12-07T17:00:00.000Z",
+    "end": "2026-12-07T22:00:00.000Z",
+    "kt": 10
+   },
+   {
+    "start": "2026-12-07T22:00:00.000Z",
+    "end": "2026-12-08T03:00:00.000Z",
+    "kt": 11
    }
   ],
   "hourly": [
    {
-    "t": "2026-11-29T20:00:00-08:00",
-    "temp": 61,
-    "wind": "24 mph",
-    "dir": "WSW",
-    "short": "Slight Chance Light Rain"
-   },
-   {
     "t": "2026-11-29T21:00:00-08:00",
     "temp": 61,
-    "wind": "24 mph",
+    "wind": "23 mph",
     "dir": "WSW",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-11-29T22:00:00-08:00",
-    "temp": 60,
-    "wind": "23 mph",
+    "temp": 61,
+    "wind": "22 mph",
     "dir": "WSW",
     "short": "Mostly Cloudy"
    },
@@ -1135,27 +1188,27 @@
     "temp": 60,
     "wind": "22 mph",
     "dir": "SW",
-    "short": "Mostly Cloudy"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-11-30T00:00:00-08:00",
     "temp": 60,
     "wind": "21 mph",
     "dir": "SW",
-    "short": "Mostly Cloudy"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-11-30T01:00:00-08:00",
     "temp": 60,
     "wind": "20 mph",
     "dir": "SW",
-    "short": "Mostly Cloudy"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-11-30T02:00:00-08:00",
-    "temp": 59,
+    "temp": 60,
     "wind": "18 mph",
-    "dir": "WSW",
+    "dir": "SW",
     "short": "Slight Chance Light Rain"
    },
    {
@@ -1190,15 +1243,15 @@
     "t": "2026-11-30T07:00:00-08:00",
     "temp": 58,
     "wind": "12 mph",
-    "dir": "SW",
+    "dir": "WSW",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T08:00:00-08:00",
-    "temp": 58,
+    "temp": 59,
     "wind": "12 mph",
     "dir": "SW",
-    "short": "Slight Chance Light Rain"
+    "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T09:00:00-08:00",
@@ -1211,69 +1264,69 @@
     "t": "2026-11-30T10:00:00-08:00",
     "temp": 60,
     "wind": "10 mph",
-    "dir": "SW",
+    "dir": "SSW",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T11:00:00-08:00",
     "temp": 60,
-    "wind": "10 mph",
-    "dir": "SW",
-    "short": "Chance Light Rain"
+    "wind": "9 mph",
+    "dir": "SSW",
+    "short": "Mostly Cloudy"
    },
    {
     "t": "2026-11-30T12:00:00-08:00",
     "temp": 61,
-    "wind": "10 mph",
-    "dir": "SW",
-    "short": "Chance Light Rain"
+    "wind": "9 mph",
+    "dir": "SSW",
+    "short": "Mostly Cloudy"
    },
    {
     "t": "2026-11-30T13:00:00-08:00",
     "temp": 60,
     "wind": "9 mph",
-    "dir": "SW",
-    "short": "Slight Chance Light Rain"
+    "dir": "SSW",
+    "short": "Mostly Cloudy"
    },
    {
     "t": "2026-11-30T14:00:00-08:00",
     "temp": 60,
-    "wind": "9 mph",
-    "dir": "SW",
+    "wind": "8 mph",
+    "dir": "SSW",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-11-30T15:00:00-08:00",
     "temp": 60,
     "wind": "8 mph",
-    "dir": "WSW",
-    "short": "Mostly Cloudy"
+    "dir": "SSW",
+    "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T16:00:00-08:00",
     "temp": 59,
     "wind": "7 mph",
-    "dir": "WSW",
+    "dir": "SSW",
     "short": "Cloudy"
    },
    {
     "t": "2026-11-30T17:00:00-08:00",
-    "temp": 58,
+    "temp": 59,
     "wind": "6 mph",
-    "dir": "SW",
-    "short": "Cloudy"
+    "dir": "SSW",
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-11-30T18:00:00-08:00",
     "temp": 58,
     "wind": "5 mph",
-    "dir": "SSW",
+    "dir": "SW",
     "short": "Cloudy"
    },
    {
     "t": "2026-11-30T19:00:00-08:00",
     "temp": 58,
-    "wind": "5 mph",
+    "wind": "3 mph",
     "dir": "SSW",
     "short": "Cloudy"
    },
@@ -1281,8 +1334,8 @@
     "t": "2026-11-30T20:00:00-08:00",
     "temp": 57,
     "wind": "3 mph",
-    "dir": "S",
-    "short": "Slight Chance Light Rain"
+    "dir": "SSE",
+    "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T21:00:00-08:00",
@@ -1294,22 +1347,22 @@
    {
     "t": "2026-11-30T22:00:00-08:00",
     "temp": 57,
-    "wind": "5 mph",
-    "dir": "SE",
+    "wind": "3 mph",
+    "dir": "ENE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-11-30T23:00:00-08:00",
     "temp": 57,
     "wind": "5 mph",
-    "dir": "SE",
+    "dir": "NNE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-01T00:00:00-08:00",
     "temp": 56,
     "wind": "5 mph",
-    "dir": "SE",
+    "dir": "NNE",
     "short": "Chance Light Rain"
    },
    {
@@ -1323,55 +1376,55 @@
     "t": "2026-12-01T02:00:00-08:00",
     "temp": 55,
     "wind": "6 mph",
-    "dir": "NE",
+    "dir": "ENE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-01T03:00:00-08:00",
     "temp": 55,
-    "wind": "6 mph",
+    "wind": "7 mph",
     "dir": "NE",
-    "short": "Slight Chance Light Rain"
+    "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-01T04:00:00-08:00",
     "temp": 55,
-    "wind": "8 mph",
+    "wind": "9 mph",
     "dir": "NNE",
-    "short": "Mostly Cloudy"
+    "short": "Cloudy"
    },
    {
     "t": "2026-12-01T05:00:00-08:00",
     "temp": 54,
-    "wind": "8 mph",
+    "wind": "9 mph",
     "dir": "NNE",
-    "short": "Mostly Cloudy"
+    "short": "Cloudy"
    },
    {
     "t": "2026-12-01T06:00:00-08:00",
     "temp": 54,
-    "wind": "8 mph",
+    "wind": "9 mph",
     "dir": "NNE",
-    "short": "Mostly Cloudy"
+    "short": "Cloudy"
    },
    {
     "t": "2026-12-01T07:00:00-08:00",
     "temp": 54,
-    "wind": "9 mph",
+    "wind": "10 mph",
     "dir": "NNE",
     "short": "Partly Sunny"
    },
    {
     "t": "2026-12-01T08:00:00-08:00",
-    "temp": 55,
-    "wind": "9 mph",
+    "temp": 54,
+    "wind": "10 mph",
     "dir": "NNE",
     "short": "Partly Sunny"
    },
    {
     "t": "2026-12-01T09:00:00-08:00",
-    "temp": 56,
-    "wind": "9 mph",
+    "temp": 55,
+    "wind": "10 mph",
     "dir": "NNE",
     "short": "Partly Sunny"
    },
@@ -1380,21 +1433,21 @@
     "temp": 57,
     "wind": "10 mph",
     "dir": "N",
-    "short": "Mostly Sunny"
+    "short": "Partly Sunny"
    },
    {
     "t": "2026-12-01T11:00:00-08:00",
     "temp": 58,
     "wind": "10 mph",
     "dir": "N",
-    "short": "Mostly Sunny"
+    "short": "Partly Sunny"
    },
    {
     "t": "2026-12-01T12:00:00-08:00",
-    "temp": 60,
+    "temp": 59,
     "wind": "10 mph",
     "dir": "N",
-    "short": "Mostly Sunny"
+    "short": "Partly Sunny"
    },
    {
     "t": "2026-12-01T13:00:00-08:00",
@@ -1419,65 +1472,65 @@
    },
    {
     "t": "2026-12-01T16:00:00-08:00",
-    "temp": 60,
+    "temp": 61,
     "wind": "12 mph",
     "dir": "NW",
-    "short": "Sunny"
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-01T17:00:00-08:00",
-    "temp": 60,
+    "temp": 59,
     "wind": "12 mph",
     "dir": "NW",
-    "short": "Sunny"
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-01T18:00:00-08:00",
     "temp": 58,
     "wind": "12 mph",
     "dir": "NW",
-    "short": "Mostly Clear"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-01T19:00:00-08:00",
     "temp": 58,
     "wind": "17 mph",
     "dir": "NW",
-    "short": "Mostly Clear"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-01T20:00:00-08:00",
     "temp": 57,
     "wind": "17 mph",
     "dir": "NW",
-    "short": "Mostly Clear"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-01T21:00:00-08:00",
     "temp": 56,
     "wind": "17 mph",
     "dir": "NW",
-    "short": "Mostly Clear"
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-01T22:00:00-08:00",
     "temp": 56,
-    "wind": "18 mph",
-    "dir": "NNW",
+    "wind": "17 mph",
+    "dir": "NW",
     "short": "Mostly Clear"
    },
    {
     "t": "2026-12-01T23:00:00-08:00",
-    "temp": 55,
-    "wind": "18 mph",
-    "dir": "NNW",
+    "temp": 56,
+    "wind": "17 mph",
+    "dir": "NW",
     "short": "Mostly Clear"
    },
    {
     "t": "2026-12-02T00:00:00-08:00",
     "temp": 55,
-    "wind": "18 mph",
-    "dir": "NNW",
+    "wind": "17 mph",
+    "dir": "NW",
     "short": "Mostly Clear"
    },
    {
@@ -1489,7 +1542,7 @@
    },
    {
     "t": "2026-12-02T02:00:00-08:00",
-    "temp": 54,
+    "temp": 55,
     "wind": "14 mph",
     "dir": "NNW",
     "short": "Clear"
@@ -1503,108 +1556,108 @@
    },
    {
     "t": "2026-12-02T04:00:00-08:00",
-    "temp": 53,
-    "wind": "10 mph",
-    "dir": "NNW",
+    "temp": 54,
+    "wind": "9 mph",
+    "dir": "NW",
     "short": "Clear"
    },
    {
     "t": "2026-12-02T05:00:00-08:00",
     "temp": 53,
-    "wind": "10 mph",
-    "dir": "NNW",
+    "wind": "9 mph",
+    "dir": "NW",
     "short": "Clear"
    },
    {
     "t": "2026-12-02T06:00:00-08:00",
-    "temp": 52,
-    "wind": "10 mph",
-    "dir": "NNW",
+    "temp": 53,
+    "wind": "9 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T07:00:00-08:00",
     "temp": 53,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "wind": "7 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T08:00:00-08:00",
     "temp": 54,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "wind": "7 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T09:00:00-08:00",
     "temp": 56,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "wind": "7 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T10:00:00-08:00",
-    "temp": 57,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "temp": 58,
+    "wind": "5 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T11:00:00-08:00",
     "temp": 59,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "wind": "5 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T12:00:00-08:00",
     "temp": 60,
-    "wind": "6 mph",
-    "dir": "NNW",
+    "wind": "5 mph",
+    "dir": "NW",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T13:00:00-08:00",
     "temp": 61,
-    "wind": "6 mph",
-    "dir": "WNW",
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T14:00:00-08:00",
     "temp": 61,
-    "wind": "6 mph",
-    "dir": "WNW",
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T15:00:00-08:00",
     "temp": 61,
-    "wind": "6 mph",
-    "dir": "WNW",
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T16:00:00-08:00",
     "temp": 60,
     "wind": "6 mph",
-    "dir": "WNW",
+    "dir": "W",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T17:00:00-08:00",
     "temp": 59,
     "wind": "6 mph",
-    "dir": "WNW",
+    "dir": "W",
     "short": "Sunny"
    },
    {
     "t": "2026-12-02T18:00:00-08:00",
     "temp": 58,
     "wind": "6 mph",
-    "dir": "WNW",
-    "short": "Mostly Clear"
+    "dir": "W",
+    "short": "Clear"
    },
    {
     "t": "2026-12-02T19:00:00-08:00",
@@ -1622,7 +1675,7 @@
    },
    {
     "t": "2026-12-02T21:00:00-08:00",
-    "temp": 55,
+    "temp": 56,
     "wind": "5 mph",
     "dir": "WNW",
     "short": "Mostly Clear"
@@ -1631,231 +1684,231 @@
     "t": "2026-12-02T22:00:00-08:00",
     "temp": 55,
     "wind": "5 mph",
-    "dir": "NW",
+    "dir": "WNW",
     "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-02T23:00:00-08:00",
-    "temp": 54,
+    "temp": 55,
     "wind": "5 mph",
-    "dir": "NW",
+    "dir": "WNW",
     "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-03T00:00:00-08:00",
     "temp": 54,
     "wind": "5 mph",
-    "dir": "NW",
+    "dir": "WNW",
     "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-03T01:00:00-08:00",
-    "temp": 53,
+    "temp": 54,
     "wind": "6 mph",
-    "dir": "N",
+    "dir": "SSW",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T02:00:00-08:00",
     "temp": 53,
     "wind": "6 mph",
-    "dir": "N",
+    "dir": "SSW",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T03:00:00-08:00",
-    "temp": 52,
+    "temp": 53,
     "wind": "6 mph",
-    "dir": "N",
+    "dir": "SSW",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T04:00:00-08:00",
     "temp": 52,
     "wind": "7 mph",
-    "dir": "ENE",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T05:00:00-08:00",
     "temp": 52,
     "wind": "7 mph",
-    "dir": "ENE",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T06:00:00-08:00",
     "temp": 52,
     "wind": "7 mph",
-    "dir": "ENE",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T07:00:00-08:00",
-    "temp": 52,
-    "wind": "8 mph",
-    "dir": "NE",
+    "temp": 53,
+    "wind": "7 mph",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T08:00:00-08:00",
-    "temp": 53,
-    "wind": "8 mph",
-    "dir": "NE",
+    "temp": 54,
+    "wind": "7 mph",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T09:00:00-08:00",
     "temp": 54,
-    "wind": "8 mph",
-    "dir": "NE",
+    "wind": "7 mph",
+    "dir": "SE",
     "short": "Mostly Cloudy"
    },
    {
     "t": "2026-12-03T10:00:00-08:00",
     "temp": 55,
     "wind": "9 mph",
-    "dir": "NE",
+    "dir": "S",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T11:00:00-08:00",
     "temp": 56,
     "wind": "9 mph",
-    "dir": "NE",
+    "dir": "S",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T12:00:00-08:00",
     "temp": 57,
     "wind": "9 mph",
-    "dir": "NE",
+    "dir": "S",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T13:00:00-08:00",
-    "temp": 57,
-    "wind": "7 mph",
-    "dir": "SSW",
+    "temp": 58,
+    "wind": "9 mph",
+    "dir": "WSW",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T14:00:00-08:00",
     "temp": 58,
-    "wind": "7 mph",
-    "dir": "SSW",
+    "wind": "9 mph",
+    "dir": "WSW",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T15:00:00-08:00",
     "temp": 57,
-    "wind": "7 mph",
-    "dir": "SSW",
+    "wind": "9 mph",
+    "dir": "WSW",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-03T16:00:00-08:00",
     "temp": 57,
-    "wind": "7 mph",
+    "wind": "9 mph",
     "dir": "SW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T17:00:00-08:00",
     "temp": 56,
-    "wind": "7 mph",
+    "wind": "9 mph",
     "dir": "SW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T18:00:00-08:00",
     "temp": 56,
-    "wind": "7 mph",
+    "wind": "9 mph",
     "dir": "SW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T19:00:00-08:00",
     "temp": 55,
-    "wind": "10 mph",
-    "dir": "W",
-    "short": "Chance Light Rain"
+    "wind": "9 mph",
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T20:00:00-08:00",
     "temp": 55,
-    "wind": "10 mph",
-    "dir": "W",
-    "short": "Chance Light Rain"
+    "wind": "9 mph",
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T21:00:00-08:00",
     "temp": 54,
-    "wind": "10 mph",
-    "dir": "W",
-    "short": "Chance Light Rain"
+    "wind": "9 mph",
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T22:00:00-08:00",
     "temp": 54,
     "wind": "13 mph",
-    "dir": "NW",
-    "short": "Light Rain Likely"
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-03T23:00:00-08:00",
     "temp": 54,
     "wind": "13 mph",
-    "dir": "NW",
-    "short": "Light Rain Likely"
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-04T00:00:00-08:00",
     "temp": 54,
     "wind": "13 mph",
-    "dir": "NW",
-    "short": "Light Rain Likely"
+    "dir": "WSW",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-04T01:00:00-08:00",
     "temp": 54,
     "wind": "13 mph",
-    "dir": "E",
-    "short": "Light Rain Likely"
+    "dir": "N",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-04T02:00:00-08:00",
     "temp": 54,
     "wind": "13 mph",
-    "dir": "E",
-    "short": "Light Rain Likely"
+    "dir": "N",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-04T03:00:00-08:00",
     "temp": 53,
     "wind": "13 mph",
-    "dir": "E",
-    "short": "Light Rain Likely"
+    "dir": "N",
+    "short": "Light Rain"
    },
    {
     "t": "2026-12-04T04:00:00-08:00",
     "temp": 53,
-    "wind": "12 mph",
-    "dir": "ENE",
+    "wind": "10 mph",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T05:00:00-08:00",
     "temp": 52,
-    "wind": "12 mph",
-    "dir": "ENE",
+    "wind": "10 mph",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T06:00:00-08:00",
     "temp": 52,
-    "wind": "12 mph",
-    "dir": "ENE",
+    "wind": "10 mph",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
@@ -1874,7 +1927,7 @@
    },
    {
     "t": "2026-12-04T09:00:00-08:00",
-    "temp": 53,
+    "temp": 54,
     "wind": "12 mph",
     "dir": "NE",
     "short": "Light Rain Likely"
@@ -1882,85 +1935,85 @@
    {
     "t": "2026-12-04T10:00:00-08:00",
     "temp": 54,
-    "wind": "12 mph",
-    "dir": "N",
+    "wind": "10 mph",
+    "dir": "NE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T11:00:00-08:00",
     "temp": 55,
-    "wind": "12 mph",
-    "dir": "N",
+    "wind": "10 mph",
+    "dir": "NE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T12:00:00-08:00",
-    "temp": 55,
-    "wind": "12 mph",
-    "dir": "N",
+    "temp": 56,
+    "wind": "10 mph",
+    "dir": "NE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T13:00:00-08:00",
     "temp": 56,
     "wind": "9 mph",
-    "dir": "N",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T14:00:00-08:00",
-    "temp": 56,
+    "temp": 57,
     "wind": "9 mph",
-    "dir": "N",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T15:00:00-08:00",
-    "temp": 56,
+    "temp": 57,
     "wind": "9 mph",
-    "dir": "N",
+    "dir": "NNE",
     "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-04T16:00:00-08:00",
     "temp": 56,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "wind": "9 mph",
+    "dir": "NNE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-04T17:00:00-08:00",
-    "temp": 55,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "temp": 56,
+    "wind": "9 mph",
+    "dir": "NNE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-04T18:00:00-08:00",
-    "temp": 54,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "temp": 55,
+    "wind": "9 mph",
+    "dir": "NNE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-04T19:00:00-08:00",
     "temp": 54,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "wind": "9 mph",
+    "dir": "NE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-04T20:00:00-08:00",
     "temp": 53,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "wind": "9 mph",
+    "dir": "NE",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-04T21:00:00-08:00",
     "temp": 53,
-    "wind": "8 mph",
-    "dir": "NNW",
+    "wind": "9 mph",
+    "dir": "NE",
     "short": "Chance Light Rain"
    },
    {
@@ -1968,245 +2021,252 @@
     "temp": 52,
     "wind": "9 mph",
     "dir": "NNE",
-    "short": "Chance Light Rain"
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-04T23:00:00-08:00",
     "temp": 52,
     "wind": "9 mph",
     "dir": "NNE",
-    "short": "Chance Light Rain"
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T00:00:00-08:00",
     "temp": 52,
     "wind": "9 mph",
     "dir": "NNE",
-    "short": "Chance Light Rain"
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T01:00:00-08:00",
     "temp": 52,
-    "wind": "8 mph",
-    "dir": "NNE",
-    "short": "Chance Light Rain"
+    "wind": "7 mph",
+    "dir": "N",
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T02:00:00-08:00",
     "temp": 51,
-    "wind": "8 mph",
-    "dir": "NNE",
-    "short": "Chance Light Rain"
+    "wind": "7 mph",
+    "dir": "N",
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T03:00:00-08:00",
     "temp": 51,
-    "wind": "8 mph",
-    "dir": "NNE",
-    "short": "Chance Light Rain"
+    "wind": "7 mph",
+    "dir": "N",
+    "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T04:00:00-08:00",
     "temp": 50,
-    "wind": "7 mph",
-    "dir": "NNE",
-    "short": "Slight Chance Light Rain"
+    "wind": "6 mph",
+    "dir": "N",
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-05T05:00:00-08:00",
     "temp": 50,
-    "wind": "7 mph",
-    "dir": "NNE",
-    "short": "Slight Chance Light Rain"
+    "wind": "6 mph",
+    "dir": "N",
+    "short": "Partly Cloudy"
    },
    {
     "t": "2026-12-05T06:00:00-08:00",
     "temp": 50,
-    "wind": "7 mph",
-    "dir": "NNE",
-    "short": "Slight Chance Light Rain"
+    "wind": "6 mph",
+    "dir": "N",
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-05T07:00:00-08:00",
     "temp": 50,
-    "wind": "8 mph",
-    "dir": "NE",
-    "short": "Slight Chance Light Rain"
+    "wind": "6 mph",
+    "dir": "NNE",
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-05T08:00:00-08:00",
-    "temp": 50,
-    "wind": "8 mph",
-    "dir": "NE",
-    "short": "Slight Chance Light Rain"
+    "temp": 51,
+    "wind": "6 mph",
+    "dir": "NNE",
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-05T09:00:00-08:00",
     "temp": 52,
-    "wind": "8 mph",
-    "dir": "NE",
-    "short": "Slight Chance Light Rain"
+    "wind": "6 mph",
+    "dir": "NNE",
+    "short": "Mostly Sunny"
    },
    {
     "t": "2026-12-05T10:00:00-08:00",
     "temp": 53,
-    "wind": "8 mph",
+    "wind": "7 mph",
     "dir": "NE",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T11:00:00-08:00",
-    "temp": 54,
-    "wind": "8 mph",
+    "temp": 55,
+    "wind": "7 mph",
     "dir": "NE",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T12:00:00-08:00",
     "temp": 56,
-    "wind": "8 mph",
+    "wind": "7 mph",
     "dir": "NE",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T13:00:00-08:00",
-    "temp": 57,
-    "wind": "7 mph",
-    "dir": "NNW",
+    "temp": 56,
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T14:00:00-08:00",
     "temp": 57,
-    "wind": "7 mph",
-    "dir": "NNW",
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T15:00:00-08:00",
     "temp": 57,
-    "wind": "7 mph",
-    "dir": "NNW",
+    "wind": "5 mph",
+    "dir": "W",
     "short": "Slight Chance Light Rain"
    },
    {
     "t": "2026-12-05T16:00:00-08:00",
-    "temp": 57,
-    "wind": "7 mph",
-    "dir": "NW",
+    "temp": 56,
+    "wind": "6 mph",
+    "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T17:00:00-08:00",
     "temp": 56,
-    "wind": "7 mph",
-    "dir": "NW",
+    "wind": "6 mph",
+    "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T18:00:00-08:00",
     "temp": 55,
-    "wind": "7 mph",
-    "dir": "NW",
+    "wind": "6 mph",
+    "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T19:00:00-08:00",
     "temp": 54,
-    "wind": "7 mph",
+    "wind": "8 mph",
     "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T20:00:00-08:00",
     "temp": 53,
-    "wind": "7 mph",
+    "wind": "8 mph",
     "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T21:00:00-08:00",
-    "temp": 52,
-    "wind": "7 mph",
+    "temp": 53,
+    "wind": "8 mph",
     "dir": "W",
     "short": "Chance Light Rain"
    },
    {
     "t": "2026-12-05T22:00:00-08:00",
     "temp": 52,
-    "wind": "10 mph",
+    "wind": "9 mph",
     "dir": "WSW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-05T23:00:00-08:00",
     "temp": 52,
-    "wind": "10 mph",
+    "wind": "9 mph",
     "dir": "WSW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T00:00:00-08:00",
-    "temp": 51,
-    "wind": "10 mph",
+    "temp": 52,
+    "wind": "9 mph",
     "dir": "WSW",
-    "short": "Chance Light Rain"
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T01:00:00-08:00",
-    "temp": 51,
-    "wind": "10 mph",
-    "dir": "WSW",
-    "short": "Chance Light Rain"
+    "temp": 52,
+    "wind": "12 mph",
+    "dir": "SSE",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T02:00:00-08:00",
-    "temp": 50,
-    "wind": "10 mph",
-    "dir": "WSW",
-    "short": "Chance Light Rain"
+    "temp": 52,
+    "wind": "12 mph",
+    "dir": "SSE",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T03:00:00-08:00",
-    "temp": 50,
-    "wind": "10 mph",
-    "dir": "WSW",
-    "short": "Chance Light Rain"
+    "temp": 51,
+    "wind": "12 mph",
+    "dir": "SSE",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T04:00:00-08:00",
-    "temp": 49,
-    "wind": "10 mph",
-    "dir": "N",
-    "short": "Chance Light Rain"
+    "temp": 51,
+    "wind": "13 mph",
+    "dir": "E",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T05:00:00-08:00",
-    "temp": 49,
-    "wind": "10 mph",
-    "dir": "N",
-    "short": "Chance Light Rain"
+    "temp": 50,
+    "wind": "13 mph",
+    "dir": "E",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T06:00:00-08:00",
-    "temp": 49,
-    "wind": "10 mph",
-    "dir": "N",
-    "short": "Chance Light Rain"
+    "temp": 50,
+    "wind": "13 mph",
+    "dir": "E",
+    "short": "Light Rain Likely"
    },
    {
     "t": "2026-12-06T07:00:00-08:00",
     "temp": 49,
-    "wind": "12 mph",
-    "dir": "N",
-    "short": "Chance Light Rain"
+    "wind": "13 mph",
+    "dir": "NE",
+    "short": "Light Rain Likely"
+   },
+   {
+    "t": "2026-12-06T08:00:00-08:00",
+    "temp": 50,
+    "wind": "13 mph",
+    "dir": "NE",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [
    {
-    "event": "Gale Warning",
-    "headline": "Gale Warning issued November 29 at 2:29PM PST until November 29 at 9:00PM PST by NWS San Francisco CA",
-    "ends": "2026-11-29T21:00:00-08:00"
+    "event": "Small Craft Advisory",
+    "headline": "Small Craft Advisory issued November 29 at 8:41PM PST until November 30 at 3:00AM PST by NWS San Francisco CA",
+    "ends": "2026-11-30T03:00:00-08:00"
    }
   ],
   "windStation": "NOAA 9414290 San Francisco",
@@ -3256,28 +3316,28 @@
    }
   ],
   "obs": {
-   "t": "2026-11-29T20:24",
-   "kt": 3.7,
-   "gustKt": 10.3,
-   "deg": 243,
-   "dir": "WSW"
+   "t": "2026-11-29T20:54",
+   "kt": 5,
+   "gustKt": 8.9,
+   "deg": 196,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-11-29T20:24",
-    "kt": 3.7,
-    "gustKt": 10.3,
-    "deg": 243,
-    "dir": "WSW"
+    "t": "2026-11-29T20:54",
+    "kt": 5,
+    "gustKt": 8.9,
+    "deg": 196,
+    "dir": "SSW"
    },
    {
     "id": "9414847",
     "name": "Point Potrero, Richmond",
-    "t": "2026-11-29T20:24",
-    "kt": 11.5,
-    "gustKt": 14.8,
+    "t": "2026-11-29T20:54",
+    "kt": 12.6,
+    "gustKt": 16.7,
     "deg": 0,
     "dir": "N"
    }
