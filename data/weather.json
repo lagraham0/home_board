@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T05:00:30.700Z",
+ "updatedAt": "2026-12-02T05:01:11.098Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -1093,13 +1093,6 @@
   ],
   "hourly": [
    {
-    "t": "2026-12-01T20:00:00-08:00",
-    "temp": 57,
-    "wind": "16 mph",
-    "dir": "NW",
-    "short": "Clear"
-   },
-   {
     "t": "2026-12-01T21:00:00-08:00",
     "temp": 57,
     "wind": "17 mph",
@@ -2181,6 +2174,13 @@
     "t": "2026-12-08T07:00:00-08:00",
     "temp": 49,
     "wind": "7 mph",
+    "dir": "NNE",
+    "short": "Sunny"
+   },
+   {
+    "t": "2026-12-08T08:00:00-08:00",
+    "temp": 50,
+    "wind": "8 mph",
     "dir": "NNE",
     "short": "Sunny"
    }
