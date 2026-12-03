@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:37:55.980Z",
+ "updatedAt": "2026-12-03T06:00:24.989Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Tonight",
      "temp": 25,
      "short": "Mostly Cloudy",
-     "detail": "Mostly cloudy, with a low around 25. Southwest wind 10 to 25 mph, with gusts as high as 40 mph.",
+     "detail": "Mostly cloudy, with a low around 25. Southwest wind 15 to 25 mph, with gusts as high as 40 mph.",
      "pop": 4
     },
     {
@@ -51,14 +51,9 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 1.4,
+   "snow24hIn": 1.5,
    "snow72hIn": 1.5,
    "blocks": [
-    {
-     "start": "2026-12-03T00:00:00.000Z",
-     "end": "2026-12-03T06:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-03T06:00:00.000Z",
      "end": "2026-12-03T12:00:00.000Z",
@@ -117,6 +112,11 @@
     {
      "start": "2026-12-06T00:00:00.000Z",
      "end": "2026-12-06T06:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-06T06:00:00.000Z",
+     "end": "2026-12-06T12:00:00.000Z",
      "in": 0
     }
    ],
@@ -387,7 +387,7 @@
      "name": "Tonight",
      "temp": 28,
      "short": "Mostly Cloudy",
-     "detail": "Mostly cloudy, with a low around 28. Southwest wind 0 to 10 mph, with gusts as high as 30 mph.",
+     "detail": "Mostly cloudy, with a low around 28. Southwest wind 5 to 10 mph, with gusts as high as 30 mph.",
      "pop": 7
     },
     {
@@ -429,11 +429,6 @@
    "snow24hIn": 1.4,
    "snow72hIn": 1.4,
    "blocks": [
-    {
-     "start": "2026-12-03T00:00:00.000Z",
-     "end": "2026-12-03T06:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-03T06:00:00.000Z",
      "end": "2026-12-03T12:00:00.000Z",
@@ -492,6 +487,11 @@
     {
      "start": "2026-12-06T00:00:00.000Z",
      "end": "2026-12-06T06:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-06T06:00:00.000Z",
+     "end": "2026-12-06T12:00:00.000Z",
      "in": 0
     }
    ],
@@ -757,7 +757,7 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-02T14:43:00-08:00",
+  "marineUpdated": "2026-12-02T21:00:00-08:00",
   "marine": [
    {
     "name": "Tonight",
@@ -765,11 +765,11 @@
    },
    {
     "name": "Thu",
-    "text": "W wind 10 to 15 kt, becoming NW 15 to 20 kt with gusts up to 30 kt in the late morning. Showers, mainly in the morning."
+    "text": "W wind 10 to 15 kt, becoming NW 15 to 20 kt in the afternoon. Showers, mainly in the morning."
    },
    {
     "name": "Thu Night",
-    "text": "NW wind 15 to 20 kt with gusts up to 30 kt."
+    "text": "NW wind 15 to 20 kt."
    },
    {
     "name": "Fri",
@@ -805,11 +805,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-03T02:00:00.000Z",
-    "end": "2026-12-03T05:00:00.000Z",
-    "kt": 12
-   },
    {
     "start": "2026-12-03T05:00:00.000Z",
     "end": "2026-12-03T06:00:00.000Z",
@@ -1067,13 +1062,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-02T21:00:00-08:00",
-    "temp": 56,
-    "wind": "12 mph",
-    "dir": "WNW",
-    "short": "Mostly Cloudy"
-   },
    {
     "t": "2026-12-02T22:00:00-08:00",
     "temp": 56,
@@ -2158,6 +2146,13 @@
     "wind": "7 mph",
     "dir": "NE",
     "short": "Mostly Sunny"
+   },
+   {
+    "t": "2026-12-09T09:00:00-08:00",
+    "temp": 50,
+    "wind": "7 mph",
+    "dir": "NE",
+    "short": "Mostly Sunny"
    }
   ],
   "alerts": [
@@ -3204,20 +3199,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-02T21:30",
-   "kt": 2.3,
-   "gustKt": 3.1,
-   "deg": 174,
+   "t": "2026-12-02T21:54",
+   "kt": 3.5,
+   "gustKt": 4.3,
+   "deg": 182,
    "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-02T21:30",
-    "kt": 2.3,
-    "gustKt": 3.1,
-    "deg": 174,
+    "t": "2026-12-02T21:54",
+    "kt": 3.5,
+    "gustKt": 4.3,
+    "deg": 182,
     "dir": "S"
    }
   ]
