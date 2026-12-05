@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:00:19.950Z",
+ "updatedAt": "2026-12-05T04:00:21.204Z",
  "weekend": "Dec 4 - Dec 6, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -31,20 +31,20 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/sfs-sunset-holiday-mercantile-2026-100-makers-food-trucks-live-music-dec-5-6/",
-   "title": "SF’s Sunset Holiday Mercantile 2026: 100+ Makers, Food Trucks + Live Music (Dec. 5-6)",
-   "start": "2026-12-05T11:00:00-08:00",
-   "end": "2026-12-05T17:00:00-08:00",
-   "venue": "San Francisco County Fair Building",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
    "url": "https://sf.funcheap.com/lets-glow-sf/",
    "title": "“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Fest (Opening Night Celebration)",
    "start": "2026-12-04T18:00:00-08:00",
    "end": "2026-12-04T22:00:00-08:00",
    "venue": "Harry Bridges Plaza",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/sfs-sunset-holiday-mercantile-2026-100-makers-food-trucks-live-music-dec-5-6/",
+   "title": "SF’s Sunset Holiday Mercantile 2026: 100+ Makers, Food Trucks + Live Music (Dec. 5-6)",
+   "start": "2026-12-05T11:00:00-08:00",
+   "end": "2026-12-05T17:00:00-08:00",
+   "venue": "San Francisco County Fair Building",
    "city": "San Francisco",
    "price": "Free"
   }
