@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T01:00:29.917Z",
+ "updatedAt": "2026-12-06T02:00:21.619Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -8,13 +8,6 @@
    "forecastUpdated": "2026-12-05T23:30:42+00:00",
    "alerts": [],
    "periods": [
-    {
-     "name": "This Afternoon",
-     "temp": 26,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 26. East wind around 10 mph.",
-     "pop": 0
-    },
     {
      "name": "Tonight",
      "temp": 13,
@@ -48,6 +41,13 @@
      "temp": 14,
      "short": "Clear",
      "detail": "Clear, with a low around 14. East wind 20 to 30 mph, with gusts as high as 45 mph.",
+     "pop": 0
+    },
+    {
+     "name": "Tuesday",
+     "temp": 31,
+     "short": "Sunny",
+     "detail": "Sunny, with a high near 31. East wind 0 to 20 mph, with gusts as high as 30 mph.",
      "pop": 0
     }
    ],
@@ -384,13 +384,6 @@
    "alerts": [],
    "periods": [
     {
-     "name": "This Afternoon",
-     "temp": 35,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 35. Northeast wind around 0 mph.",
-     "pop": 0
-    },
-    {
      "name": "Tonight",
      "temp": 19,
      "short": "Mostly Cloudy",
@@ -423,6 +416,13 @@
      "temp": 19,
      "short": "Mostly Clear",
      "detail": "Mostly clear, with a low around 19. East wind 0 to 5 mph.",
+     "pop": 0
+    },
+    {
+     "name": "Tuesday",
+     "temp": 39,
+     "short": "Sunny",
+     "detail": "Sunny, with a high near 39. East wind 0 to 5 mph.",
      "pop": 0
     }
    ],
@@ -806,11 +806,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-06T00:00:00.000Z",
-    "end": "2026-12-06T01:00:00.000Z",
-    "kt": 7
-   },
-   {
     "start": "2026-12-06T01:00:00.000Z",
     "end": "2026-12-06T02:00:00.000Z",
     "kt": 6
@@ -1102,13 +1097,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-05T16:00:00-08:00",
-    "temp": 57,
-    "wind": "5 mph",
-    "dir": "WNW",
-    "short": "Partly Sunny"
-   },
    {
     "t": "2026-12-05T17:00:00-08:00",
     "temp": 56,
@@ -2193,6 +2181,13 @@
     "wind": "10 mph",
     "dir": "NNW",
     "short": "Mostly Clear"
+   },
+   {
+    "t": "2026-12-12T04:00:00-08:00",
+    "temp": 48,
+    "wind": "7 mph",
+    "dir": "N",
+    "short": "Mostly Clear"
    }
   ],
   "alerts": [],
@@ -3233,21 +3228,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-05T16:54",
-   "kt": 3.1,
+   "t": "2026-12-05T17:54",
+   "kt": 3.9,
    "gustKt": 4.3,
-   "deg": 200,
-   "dir": "SSW"
+   "deg": 185,
+   "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-05T16:54",
-    "kt": 3.1,
+    "t": "2026-12-05T17:54",
+    "kt": 3.9,
     "gustKt": 4.3,
-    "deg": 200,
-    "dir": "SSW"
+    "deg": 185,
+    "dir": "S"
    }
   ]
  },
