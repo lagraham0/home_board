@@ -1,35 +1,8 @@
 {
- "updatedAt": "2026-12-06T06:00:22.693Z",
- "weekend": "Dec 5 - Dec 6, 2026",
+ "updatedAt": "2026-12-06T12:00:25.765Z",
+ "weekend": "Dec 6 - Dec 6, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
-  {
-   "url": "https://sf.funcheap.com/italian-christmas-market-mercatino-di-natale-fort-mason-sf/",
-   "title": "Italian Christmas Market “Mercatino di Natale” at Fort Mason (SF)",
-   "start": "2026-12-05T10:00:00-08:00",
-   "end": "2026-12-05T18:00:00-08:00",
-   "venue": "Museo Italo Americano",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/sfs-sunset-holiday-mercantile-2026-100-makers-food-trucks-live-music-dec-5-6/",
-   "title": "SF’s Sunset Holiday Mercantile 2026: 100+ Makers, Food Trucks + Live Music (Dec. 5-6)",
-   "start": "2026-12-05T11:00:00-08:00",
-   "end": "2026-12-05T17:00:00-08:00",
-   "venue": "San Francisco County Fair Building",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/sfs-2026-winterfest-at-salesforce-park-dec-4-6/",
-   "title": "SF’s 2026 “Winterfest” at Salesforce Park (Dec. 4-6)",
-   "start": "2026-12-05T10:00:00-08:00",
-   "end": "2026-12-05T19:00:00-08:00",
-   "venue": "Salesforce Park",
-   "city": "San Francisco",
-   "price": "Free"
-  },
   {
    "url": "https://sf.funcheap.com/le-grand-marche-free-french-holiday-market-sf/",
    "title": "“Le Grand Marche” Free French Holiday Market (SF)",
@@ -40,13 +13,40 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-dec-4-13-10/",
-   "title": "Let’s Glow SF 2026: SF’s Huge Holiday Projection Arts Festival (Dec. 4-13)",
-   "start": "2026-12-05T17:30:00-08:00",
-   "end": "2026-12-05T22:00:00-08:00",
-   "venue": "Downtown San Francisco",
+   "url": "https://sf.funcheap.com/sfs-2026-winterfest-at-salesforce-park-dec-4-6-2/",
+   "title": "SF’s 2026 “Winterfest” at Salesforce Park (Dec. 4-6)",
+   "start": "2026-12-06T09:00:00-08:00",
+   "end": "2026-12-06T17:00:00-08:00",
+   "venue": "Salesforce Park",
    "city": "San Francisco",
    "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/winterfest-2026-wreath-making-salesforce-park/",
+   "title": "Winterfest 2026 Wreath Making (Salesforce Park)",
+   "start": "2026-12-06T09:00:00-08:00",
+   "end": "2026-12-06T17:00:00-08:00",
+   "venue": "Salesforce Park",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/sfs-sunset-holiday-mercantile-2026-100-makers-food-trucks-live-music-dec-5-6-2/",
+   "title": "SF’s Sunset Holiday Mercantile 2026: 100+ Makers, Food Trucks + Live Music (Dec. 5-6)",
+   "start": "2026-12-06T11:00:00-08:00",
+   "end": "2026-12-06T17:00:00-08:00",
+   "venue": "San Francisco County Fair Building",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/2026-fungus-fair-300-wild-mushroom-species-south-sf/",
+   "title": "2026 Fungus Fair: 300+ Wild Mushroom Species (South SF)",
+   "start": "2026-12-06T10:00:00-08:00",
+   "end": "2026-12-06T05:00:00-08:00",
+   "venue": "El Camino High School in South San Francisco",
+   "city": "South San Francisco",
+   "price": "$25"
   }
  ]
 }
