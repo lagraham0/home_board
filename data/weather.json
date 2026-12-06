@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T00:00:22.759Z",
+ "updatedAt": "2026-12-06T01:00:29.917Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -386,8 +386,8 @@
     {
      "name": "This Afternoon",
      "temp": 35,
-     "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 35. Northeast wind around 0 mph.",
+     "short": "Sunny",
+     "detail": "Sunny, with a high near 35. Northeast wind around 0 mph.",
      "pop": 0
     },
     {
@@ -805,11 +805,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-05T20:00:00.000Z",
-    "end": "2026-12-06T00:00:00.000Z",
-    "kt": 6
-   },
    {
     "start": "2026-12-06T00:00:00.000Z",
     "end": "2026-12-06T01:00:00.000Z",
@@ -3238,21 +3233,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-05T15:54",
-   "kt": 3.9,
-   "gustKt": 5.3,
-   "deg": 220,
-   "dir": "SW"
+   "t": "2026-12-05T16:54",
+   "kt": 3.1,
+   "gustKt": 4.3,
+   "deg": 200,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-05T15:54",
-    "kt": 3.9,
-    "gustKt": 5.3,
-    "deg": 220,
-    "dir": "SW"
+    "t": "2026-12-05T16:54",
+    "kt": 3.1,
+    "gustKt": 4.3,
+    "deg": 200,
+    "dir": "SSW"
    }
   ]
  },
