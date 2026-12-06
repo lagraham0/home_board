@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T10:55:29.847Z",
+ "updatedAt": "2026-12-06T11:00:25.541Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -384,7 +384,7 @@
    "alerts": [],
    "periods": [
     {
-     "name": "Overnight",
+     "name": "Tonight",
      "temp": 19,
      "short": "Mostly Cloudy",
      "detail": "Mostly cloudy, with a low around 19. East wind around 5 mph.",
@@ -801,11 +801,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-06T09:00:00.000Z",
-    "end": "2026-12-06T10:00:00.000Z",
-    "kt": 7
-   },
    {
     "start": "2026-12-06T10:00:00.000Z",
     "end": "2026-12-06T12:00:00.000Z",
@@ -3219,20 +3214,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-06T02:48",
-   "kt": 3.1,
-   "gustKt": 3.3,
-   "deg": 179,
+   "t": "2026-12-06T02:54",
+   "kt": 3.3,
+   "gustKt": 3.7,
+   "deg": 180,
    "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-06T02:48",
-    "kt": 3.1,
-    "gustKt": 3.3,
-    "deg": 179,
+    "t": "2026-12-06T02:54",
+    "kt": 3.3,
+    "gustKt": 3.7,
+    "deg": 180,
     "dir": "S"
    }
   ]
