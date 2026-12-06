@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-05T23:00:29.436Z",
+ "updatedAt": "2026-12-06T00:00:22.759Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-05T18:30:38+00:00",
+   "forecastUpdated": "2026-12-05T23:30:42+00:00",
    "alerts": [],
    "periods": [
     {
      "name": "This Afternoon",
      "temp": 26,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 26. East wind 10 to 15 mph.",
+     "detail": "Sunny, with a high near 26. East wind around 10 mph.",
      "pop": 0
     },
     {
@@ -54,11 +54,6 @@
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-05T18:00:00.000Z",
-     "end": "2026-12-06T00:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-06T00:00:00.000Z",
      "end": "2026-12-06T06:00:00.000Z",
@@ -117,6 +112,11 @@
     {
      "start": "2026-12-08T18:00:00.000Z",
      "end": "2026-12-09T00:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-09T00:00:00.000Z",
+     "end": "2026-12-09T06:00:00.000Z",
      "in": 0
     }
    ],
@@ -380,14 +380,14 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-05T18:30:38+00:00",
+   "forecastUpdated": "2026-12-05T23:30:42+00:00",
    "alerts": [],
    "periods": [
     {
      "name": "This Afternoon",
      "temp": 35,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 35. Northeast wind around 0 mph.",
+     "short": "Mostly Sunny",
+     "detail": "Mostly sunny, with a high near 35. Northeast wind around 0 mph.",
      "pop": 0
     },
     {
@@ -429,11 +429,6 @@
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-05T18:00:00.000Z",
-     "end": "2026-12-06T00:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-06T00:00:00.000Z",
      "end": "2026-12-06T06:00:00.000Z",
@@ -492,6 +487,11 @@
     {
      "start": "2026-12-08T18:00:00.000Z",
      "end": "2026-12-09T00:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-09T00:00:00.000Z",
+     "end": "2026-12-09T06:00:00.000Z",
      "in": 0
     }
    ],
@@ -1107,13 +1107,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-05T15:00:00-08:00",
-    "temp": 57,
-    "wind": "3 mph",
-    "dir": "WNW",
-    "short": "Mostly Sunny"
-   },
    {
     "t": "2026-12-05T16:00:00-08:00",
     "temp": 57,
@@ -2198,6 +2191,13 @@
     "wind": "10 mph",
     "dir": "NNW",
     "short": "Mostly Clear"
+   },
+   {
+    "t": "2026-12-12T03:00:00-08:00",
+    "temp": 48,
+    "wind": "10 mph",
+    "dir": "NNW",
+    "short": "Mostly Clear"
    }
   ],
   "alerts": [],
@@ -3238,26 +3238,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-05T14:54",
-   "kt": 4.5,
-   "gustKt": 6.4,
-   "deg": 259,
-   "dir": "W"
+   "t": "2026-12-05T15:54",
+   "kt": 3.9,
+   "gustKt": 5.3,
+   "deg": 220,
+   "dir": "SW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-05T14:54",
-    "kt": 4.5,
-    "gustKt": 6.4,
-    "deg": 259,
-    "dir": "W"
+    "t": "2026-12-05T15:54",
+    "kt": 3.9,
+    "gustKt": 5.3,
+    "deg": 220,
+    "dir": "SW"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-05%2000:00&endDate=2026-12-06%2023:59",
-  "Northstar SNOTEL: 502 Bad Gateway for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-05%2000:00&endDate=2026-12-06%2023:59"
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-06%2000:00&endDate=2026-12-07%2023:59",
+  "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-06%2000:00&endDate=2026-12-07%2023:59"
  ]
 }
