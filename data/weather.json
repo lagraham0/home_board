@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:00:29.751Z",
+ "updatedAt": "2026-12-07T10:32:49.562Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Overnight",
      "temp": 11,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 11. East wind around 20 mph, with gusts as high as 35 mph.",
+     "detail": "Partly cloudy, with a low around 11. East wind 15 to 20 mph, with gusts as high as 35 mph.",
      "pop": 0
     },
     {
@@ -757,18 +757,14 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-06T20:36:00-08:00",
+  "marineUpdated": "2026-12-07T02:24:00-08:00",
   "marine": [
    {
+    "name": "Today",
+    "text": "NW wind around 5 kt."
+   },
+   {
     "name": "Tonight",
-    "text": "NE wind around 5 kt, backing to N after midnight."
-   },
-   {
-    "name": "Mon",
-    "text": "N wind around 5 kt, backing to NW in the afternoon."
-   },
-   {
-    "name": "Mon Night",
     "text": "NW wind around 5 kt, veering to NE after midnight."
    },
    {
@@ -785,7 +781,7 @@
    },
    {
     "name": "Wed Night",
-    "text": "NE wind around 5 kt. Patchy fog after midnight."
+    "text": "NE wind around 5 kt."
    },
    {
     "name": "Thu",
@@ -1082,13 +1078,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-07T01:00:00-08:00",
-    "temp": 48,
-    "wind": "6 mph",
-    "dir": "NNE",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-07T02:00:00-08:00",
     "temp": 48,
@@ -2173,6 +2162,13 @@
     "wind": "8 mph",
     "dir": "NNE",
     "short": "Sunny"
+   },
+   {
+    "t": "2026-12-13T13:00:00-08:00",
+    "temp": 58,
+    "wind": "7 mph",
+    "dir": "N",
+    "short": "Sunny"
    }
   ],
   "alerts": [],
@@ -3218,26 +3214,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T02:00",
-   "kt": 6,
-   "gustKt": 8,
-   "deg": 360,
-   "dir": "N"
+   "t": "2026-12-07T02:30",
+   "kt": 5.8,
+   "gustKt": 7.2,
+   "deg": 19,
+   "dir": "NNE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T02:00",
-    "kt": 6,
-    "gustKt": 8,
-    "deg": 360,
-    "dir": "N"
+    "t": "2026-12-07T02:30",
+    "kt": 5.8,
+    "gustKt": 7.2,
+    "deg": 19,
+    "dir": "NNE"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
-  "Northstar SNOTEL: fetch failed"
+  "Heavenly SNOTEL: 502 Bad Gateway for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
+  "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
  ]
 }
