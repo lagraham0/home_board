@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T15:00:25.655Z",
+ "updatedAt": "2026-12-07T16:00:25.078Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -505,7 +505,7 @@
      "in7d": 11,
      "baseIn": 34,
      "seasonIn": 79,
-     "updatedText": "Updated December 04, 2026 at 6:28 AM PST",
+     "updatedText": "Updated December 07, 2026 at 7:13 AM PST",
      "source": "northstarcalifornia.com snow report"
     },
     "snotel": {
@@ -1073,20 +1073,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-07T06:00:00-08:00",
-    "temp": 47,
-    "wind": "7 mph",
-    "dir": "N",
-    "short": "Sunny"
-   },
-   {
-    "t": "2026-12-07T07:00:00-08:00",
-    "temp": 47,
-    "wind": "7 mph",
-    "dir": "N",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-07T08:00:00-08:00",
     "temp": 48,
@@ -2164,6 +2150,20 @@
     "wind": "6 mph",
     "dir": "NNW",
     "short": "Sunny"
+   },
+   {
+    "t": "2026-12-13T18:00:00-08:00",
+    "temp": 56,
+    "wind": "6 mph",
+    "dir": "NNW",
+    "short": "Mostly Clear"
+   },
+   {
+    "t": "2026-12-13T19:00:00-08:00",
+    "temp": 56,
+    "wind": "5 mph",
+    "dir": "NNW",
+    "short": "Mostly Clear"
    }
   ],
   "alerts": [],
@@ -3209,21 +3209,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T06:54",
-   "kt": 7.4,
-   "gustKt": 10.3,
-   "deg": 15,
-   "dir": "NNE"
+   "t": "2026-12-07T07:54",
+   "kt": 6.2,
+   "gustKt": 7.4,
+   "deg": 36,
+   "dir": "NE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T06:54",
-    "kt": 7.4,
-    "gustKt": 10.3,
-    "deg": 15,
-    "dir": "NNE"
+    "t": "2026-12-07T07:54",
+    "kt": 6.2,
+    "gustKt": 7.4,
+    "deg": 36,
+    "dir": "NE"
    }
   ]
  },
