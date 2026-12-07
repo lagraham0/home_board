@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T16:00:25.078Z",
+ "updatedAt": "2026-12-07T17:00:26.006Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -137,25 +137,13 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-06T23:00:00-08:00",
+     "lastObs": "2026-12-07T08:00:00-08:00",
      "depthIn": 16,
      "depthGain24In": 1,
-     "swe24In": 0,
+     "swe24In": 0.1,
      "lastSnowAt": "2026-12-05T10:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-11-29T23:00:00-08:00",
-       13
-      ],
-      [
-       "2026-11-30T02:00:00-08:00",
-       12
-      ],
-      [
-       "2026-11-30T05:00:00-08:00",
-       12
-      ],
       [
        "2026-11-30T08:00:00-08:00",
        12
@@ -371,6 +359,18 @@
       [
        "2026-12-06T23:00:00-08:00",
        16
+      ],
+      [
+       "2026-12-07T02:00:00-08:00",
+       16
+      ],
+      [
+       "2026-12-07T05:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-07T08:00:00-08:00",
+       16
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -380,35 +380,35 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-07T11:30:42+00:00",
+   "forecastUpdated": "2026-12-07T16:42:23+00:00",
    "alerts": [],
    "periods": [
     {
      "name": "Today",
      "temp": 35,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 35. North wind 0 to 5 mph.",
+     "detail": "Sunny, with a high near 35. Northeast wind 0 to 5 mph.",
      "pop": 0
     },
     {
      "name": "Tonight",
-     "temp": 22,
+     "temp": 23,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 22. East wind 0 to 5 mph.",
-     "pop": 0
+     "detail": "Mostly clear, with a low around 23. Northeast wind 0 to 5 mph.",
+     "pop": 1
     },
     {
      "name": "Tuesday",
-     "temp": 40,
+     "temp": 41,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 40. North wind 0 to 5 mph.",
-     "pop": 0
+     "detail": "Sunny, with a high near 41. East wind 0 to 5 mph.",
+     "pop": 1
     },
     {
      "name": "Tuesday Night",
-     "temp": 25,
+     "temp": 26,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 25. East wind around 0 mph.",
+     "detail": "Mostly clear, with a low around 26. East wind around 0 mph.",
      "pop": 0
     },
     {
@@ -420,9 +420,9 @@
     },
     {
      "name": "Wednesday Night",
-     "temp": 28,
+     "temp": 30,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 28. South wind 0 to 5 mph.",
+     "detail": "Mostly clear, with a low around 30. South wind 0 to 5 mph.",
      "pop": 0
     }
    ],
@@ -801,11 +801,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-07T11:00:00.000Z",
-    "end": "2026-12-07T16:00:00.000Z",
-    "kt": 9
-   },
    {
     "start": "2026-12-07T16:00:00.000Z",
     "end": "2026-12-07T17:00:00.000Z",
@@ -3209,26 +3204,25 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T07:54",
-   "kt": 6.2,
-   "gustKt": 7.4,
-   "deg": 36,
+   "t": "2026-12-07T08:54",
+   "kt": 5.8,
+   "gustKt": 8.6,
+   "deg": 40,
    "dir": "NE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T07:54",
-    "kt": 6.2,
-    "gustKt": 7.4,
-    "deg": 36,
+    "t": "2026-12-07T08:54",
+    "kt": 5.8,
+    "gustKt": 8.6,
+    "deg": 40,
     "dir": "NE"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
   "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
  ]
 }
