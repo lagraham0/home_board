@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T14:00:22.579Z",
+ "updatedAt": "2026-12-07T15:00:25.655Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Today",
      "temp": 27,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 27. East wind 15 to 20 mph, with gusts as high as 35 mph.",
+     "detail": "Sunny, with a high near 27. East wind 15 to 20 mph, with gusts as high as 30 mph.",
      "pop": 0
     },
     {
@@ -130,7 +130,7 @@
      "in7d": 11,
      "baseIn": 21,
      "seasonIn": 60,
-     "updatedText": "Updated December 06, 2026 at 6:35 AM PST",
+     "updatedText": "Updated December 07, 2026 at 6:42 AM PST",
      "source": "skiheavenly.com snow report"
     },
     "snotel": {
@@ -384,21 +384,14 @@
    "alerts": [],
    "periods": [
     {
-     "name": "Overnight",
-     "temp": 18,
-     "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 18. South wind around 5 mph.",
-     "pop": 0
-    },
-    {
-     "name": "Monday",
+     "name": "Today",
      "temp": 35,
      "short": "Sunny",
      "detail": "Sunny, with a high near 35. North wind 0 to 5 mph.",
      "pop": 0
     },
     {
-     "name": "Monday Night",
+     "name": "Tonight",
      "temp": 22,
      "short": "Mostly Clear",
      "detail": "Mostly clear, with a low around 22. East wind 0 to 5 mph.",
@@ -423,6 +416,13 @@
      "temp": 45,
      "short": "Sunny",
      "detail": "Sunny, with a high near 45. East wind around 0 mph.",
+     "pop": 0
+    },
+    {
+     "name": "Wednesday Night",
+     "temp": 28,
+     "short": "Mostly Clear",
+     "detail": "Mostly clear, with a low around 28. South wind 0 to 5 mph.",
      "pop": 0
     }
    ],
@@ -502,7 +502,7 @@
     "resort": {
      "in24": 0,
      "in48": 0,
-     "in7d": 13,
+     "in7d": 11,
      "baseIn": 34,
      "seasonIn": 79,
      "updatedText": "Updated December 04, 2026 at 6:28 AM PST",
@@ -1073,13 +1073,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-07T05:00:00-08:00",
-    "temp": 47,
-    "wind": "7 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-07T06:00:00-08:00",
     "temp": 47,
@@ -2164,6 +2157,13 @@
     "wind": "6 mph",
     "dir": "NNW",
     "short": "Sunny"
+   },
+   {
+    "t": "2026-12-13T17:00:00-08:00",
+    "temp": 57,
+    "wind": "6 mph",
+    "dir": "NNW",
+    "short": "Sunny"
    }
   ],
   "alerts": [],
@@ -3209,26 +3209,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T05:54",
-   "kt": 3.7,
-   "gustKt": 4.7,
-   "deg": 105,
-   "dir": "ESE"
+   "t": "2026-12-07T06:54",
+   "kt": 7.4,
+   "gustKt": 10.3,
+   "deg": 15,
+   "dir": "NNE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T05:54",
-    "kt": 3.7,
-    "gustKt": 4.7,
-    "deg": 105,
-    "dir": "ESE"
+    "t": "2026-12-07T06:54",
+    "kt": 7.4,
+    "gustKt": 10.3,
+    "deg": 15,
+    "dir": "NNE"
    }
   ]
  },
  "errors": [
   "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
-  "Northstar SNOTEL: 502 Bad Gateway for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
+  "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
  ]
 }
