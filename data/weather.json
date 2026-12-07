@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T01:29:32.412Z",
+ "updatedAt": "2026-12-07T02:00:20.298Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -137,17 +137,13 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-06T14:00:00-08:00",
-     "depthIn": 15,
-     "depthGain24In": 0,
+     "lastObs": "2026-12-06T17:00:00-08:00",
+     "depthIn": 16,
+     "depthGain24In": 1,
      "swe24In": 0,
      "lastSnowAt": "2026-12-05T10:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-11-29T14:00:00-08:00",
-       12
-      ],
       [
        "2026-11-29T17:00:00-08:00",
        13
@@ -371,6 +367,10 @@
       [
        "2026-12-06T14:00:00-08:00",
        15
+      ],
+      [
+       "2026-12-06T17:00:00-08:00",
+       16
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -805,11 +805,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-06T23:00:00.000Z",
-    "end": "2026-12-07T01:00:00.000Z",
-    "kt": 14
-   },
    {
     "start": "2026-12-07T01:00:00.000Z",
     "end": "2026-12-07T02:00:00.000Z",
@@ -3208,25 +3203,23 @@
    }
   ],
   "obs": {
-   "t": "2026-12-06T17:24",
-   "kt": 10.3,
-   "gustKt": 12.1,
-   "deg": 14,
-   "dir": "NNE"
+   "t": "2026-12-06T17:54",
+   "kt": 9.3,
+   "gustKt": 11.7,
+   "deg": 37,
+   "dir": "NE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-06T17:24",
-    "kt": 10.3,
-    "gustKt": 12.1,
-    "deg": 14,
-    "dir": "NNE"
+    "t": "2026-12-06T17:54",
+    "kt": 9.3,
+    "gustKt": 11.7,
+    "deg": 37,
+    "dir": "NE"
    }
   ]
  },
- "errors": [
-  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
- ]
+ "errors": []
 }
