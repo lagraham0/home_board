@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:32:49.562Z",
+ "updatedAt": "2026-12-07T11:00:26.727Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Overnight",
      "temp": 11,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 11. East wind 15 to 20 mph, with gusts as high as 35 mph.",
+     "detail": "Partly cloudy, with a low around 11. East wind around 20 mph, with gusts as high as 35 mph.",
      "pop": 0
     },
     {
@@ -3214,26 +3214,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T02:30",
-   "kt": 5.8,
-   "gustKt": 7.2,
-   "deg": 19,
+   "t": "2026-12-07T02:54",
+   "kt": 4.7,
+   "gustKt": 6,
+   "deg": 15,
    "dir": "NNE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T02:30",
-    "kt": 5.8,
-    "gustKt": 7.2,
-    "deg": 19,
+    "t": "2026-12-07T02:54",
+    "kt": 4.7,
+    "gustKt": 6,
+    "deg": 15,
     "dir": "NNE"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: 502 Bad Gateway for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
   "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59"
  ]
 }
