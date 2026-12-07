@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T09:00:35.072Z",
+ "updatedAt": "2026-12-07T10:00:29.751Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -1082,13 +1082,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-07T00:00:00-08:00",
-    "temp": 49,
-    "wind": "6 mph",
-    "dir": "NNE",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-07T01:00:00-08:00",
     "temp": 48,
@@ -2173,6 +2166,13 @@
     "wind": "8 mph",
     "dir": "NNE",
     "short": "Sunny"
+   },
+   {
+    "t": "2026-12-13T12:00:00-08:00",
+    "temp": 56,
+    "wind": "8 mph",
+    "dir": "NNE",
+    "short": "Sunny"
    }
   ],
   "alerts": [],
@@ -3218,26 +3218,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-07T00:54",
-   "kt": 5.8,
-   "gustKt": 7.4,
-   "deg": 16,
-   "dir": "NNE"
+   "t": "2026-12-07T02:00",
+   "kt": 6,
+   "gustKt": 8,
+   "deg": 360,
+   "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-07T00:54",
-    "kt": 5.8,
-    "gustKt": 7.4,
-    "deg": 16,
-    "dir": "NNE"
+    "t": "2026-12-07T02:00",
+    "kt": 6,
+    "gustKt": 8,
+    "deg": 360,
+    "dir": "N"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: fetch failed",
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-07%2000:00&endDate=2026-12-08%2023:59",
   "Northstar SNOTEL: fetch failed"
  ]
 }
