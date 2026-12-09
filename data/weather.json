@@ -1,12 +1,18 @@
 {
- "updatedAt": "2026-12-09T22:46:33.652Z",
+ "updatedAt": "2026-12-09T23:00:26.431Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-09T21:52:45+00:00",
-   "alerts": [],
+   "forecastUpdated": "2026-12-09T22:56:40+00:00",
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "headline": "Wind Advisory issued December 9 at 2:48PM PST until December 11 at 4:00AM PST by NWS Reno NV",
+     "ends": "2026-12-11T04:00:00-08:00"
+    }
+   ],
    "periods": [
     {
      "name": "This Afternoon",
@@ -380,8 +386,14 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-09T21:52:45+00:00",
-   "alerts": [],
+   "forecastUpdated": "2026-12-09T22:56:40+00:00",
+   "alerts": [
+    {
+     "event": "Wind Advisory",
+     "headline": "Wind Advisory issued December 9 at 2:48PM PST until December 11 at 4:00AM PST by NWS Reno NV",
+     "ends": "2026-12-11T04:00:00-08:00"
+    }
+   ],
    "periods": [
     {
      "name": "This Afternoon",
@@ -757,23 +769,19 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-09T08:21:00-08:00",
+  "marineUpdated": "2026-12-09T14:41:00-08:00",
   "marine": [
-   {
-    "name": "Today",
-    "text": "NE wind 5 to 10 kt, easing to around 5 kt late. Patchy dense fog this morning."
-   },
    {
     "name": "Tonight",
     "text": "NE wind around 5 kt. Patchy dense fog after midnight."
    },
    {
     "name": "Thu",
-    "text": "NE wind around 5 kt, backing to W in the afternoon."
+    "text": "NE wind around 5 kt, backing to W 10 to 15 kt in the afternoon. Patchy dense fog in the morning."
    },
    {
     "name": "Thu Night",
-    "text": "W wind 5 to 10 kt, becoming NW 15 to 20 kt after midnight. A slight chance of rain after midnight."
+    "text": "W wind 5 to 10 kt, becoming NW 10 to 15 kt after midnight."
    },
    {
     "name": "Fri",
@@ -781,7 +789,7 @@
    },
    {
     "name": "Fri Night",
-    "text": "NW wind 15 to 20 kt, easing to 5 to 10 kt with gusts up to 40 kt after midnight."
+    "text": "NW wind 10 to 15 kt, easing to 5 to 10 kt with gusts up to 35 kt after midnight."
    },
    {
     "name": "Sat",
@@ -798,14 +806,17 @@
    {
     "name": "Sun Night",
     "text": "N wind around 5 kt."
+   },
+   {
+    "name": "Mon",
+    "text": "NE wind around 5 kt, backing to NW in the afternoon."
+   },
+   {
+    "name": "Mon Night",
+    "text": "Light and variable winds, becoming N around 5 kt after midnight. Patchy fog after midnight."
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-09T19:00:00.000Z",
-    "end": "2026-12-09T22:00:00.000Z",
-    "kt": 15
-   },
    {
     "start": "2026-12-09T22:00:00.000Z",
     "end": "2026-12-09T23:00:00.000Z",
