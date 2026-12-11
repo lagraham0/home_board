@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T04:00:20.710Z",
+ "updatedAt": "2026-12-11T04:47:10.172Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -769,15 +769,15 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-10T14:06:00-08:00",
+  "marineUpdated": "2026-12-10T20:40:00-08:00",
   "marine": [
    {
     "name": "Tonight",
-    "text": "W wind 5 to 10 kt, becoming NW 10 to 15 kt with gusts up to 25 kt after midnight. A slight chance of showers late this evening. Patchy dense fog late."
+    "text": "W wind 5 to 10 kt, becoming NW 10 to 15 kt after midnight. A slight chance of showers late this evening. Patchy dense fog late."
    },
    {
     "name": "Fri",
-    "text": "NW wind 10 to 15 kt with gusts up to 25 kt, easing to 5 to 10 kt in the afternoon. Areas of dense fog in the morning."
+    "text": "NW wind 10 to 15 kt, easing to 5 to 10 kt in the afternoon. Areas of dense fog in the morning."
    },
    {
     "name": "Fri Night",
@@ -2220,7 +2220,7 @@
   "alerts": [
    {
     "event": "Small Craft Advisory",
-    "headline": "Small Craft Advisory issued December 10 at 2:06PM PST until December 11 at 9:00AM PST by NWS San Francisco CA",
+    "headline": "Small Craft Advisory issued December 10 at 8:40PM PST until December 11 at 9:00AM PST by NWS San Francisco CA",
     "ends": "2026-12-11T09:00:00-08:00"
    }
   ],
@@ -3266,21 +3266,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-10T19:54",
-   "kt": 2.5,
-   "gustKt": 3.7,
-   "deg": 200,
-   "dir": "SSW"
+   "t": "2026-12-10T20:42",
+   "kt": 3.1,
+   "gustKt": 3.5,
+   "deg": 166,
+   "dir": "SSE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-10T19:54",
-    "kt": 2.5,
-    "gustKt": 3.7,
-    "deg": 200,
-    "dir": "SSW"
+    "t": "2026-12-10T20:42",
+    "kt": 3.1,
+    "gustKt": 3.5,
+    "deg": 166,
+    "dir": "SSE"
    }
   ]
  },
