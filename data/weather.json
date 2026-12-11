@@ -1,64 +1,59 @@
 {
- "updatedAt": "2026-12-11T17:00:22.900Z",
+ "updatedAt": "2026-12-11T18:00:21.813Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-11T11:30:42+00:00",
+   "forecastUpdated": "2026-12-11T17:38:58+00:00",
    "alerts": [],
    "periods": [
     {
      "name": "Today",
      "temp": 30,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 30. West wind 15 to 35 mph, with gusts as high as 55 mph.",
-     "pop": 1
+     "detail": "Sunny, with a high near 30. Northwest wind 15 to 25 mph, with gusts as high as 40 mph.",
+     "pop": 0
     },
     {
      "name": "Tonight",
      "temp": 15,
      "short": "Partly Cloudy",
      "detail": "Partly cloudy, with a low around 15. East wind 15 to 20 mph, with gusts as high as 30 mph.",
-     "pop": 1
+     "pop": 0
     },
     {
      "name": "Saturday",
      "temp": 21,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 21. East wind 15 to 20 mph, with gusts as high as 35 mph.",
+     "detail": "Sunny, with a high near 21. Southeast wind 15 to 20 mph, with gusts as high as 35 mph.",
      "pop": 0
     },
     {
      "name": "Saturday Night",
-     "temp": 11,
+     "temp": 12,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 11. Southeast wind 20 to 25 mph, with gusts as high as 40 mph.",
+     "detail": "Mostly clear, with a low around 12. Southeast wind 20 to 25 mph, with gusts as high as 40 mph.",
      "pop": 0
     },
     {
      "name": "Sunday",
      "temp": 34,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 34. Southwest wind 15 to 20 mph, with gusts as high as 35 mph.",
+     "detail": "Sunny, with a high near 34. Southwest wind 15 to 25 mph, with gusts as high as 40 mph.",
      "pop": 0
     },
     {
      "name": "Sunday Night",
-     "temp": 24,
+     "temp": 25,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 24. Southwest wind around 15 mph.",
-     "pop": 1
+     "detail": "Mostly clear, with a low around 25. West wind around 15 mph, with gusts as high as 25 mph.",
+     "pop": 0
     }
    ],
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-11T12:00:00.000Z",
-     "end": "2026-12-11T18:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-11T18:00:00.000Z",
      "end": "2026-12-12T00:00:00.000Z",
@@ -117,6 +112,11 @@
     {
      "start": "2026-12-14T12:00:00.000Z",
      "end": "2026-12-14T18:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-14T18:00:00.000Z",
+     "end": "2026-12-15T00:00:00.000Z",
      "in": 0
     }
    ],
@@ -380,60 +380,55 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-11T11:30:42+00:00",
+   "forecastUpdated": "2026-12-11T17:38:58+00:00",
    "alerts": [],
    "periods": [
     {
      "name": "Today",
      "temp": 34,
-     "short": "Mostly Sunny",
-     "detail": "Mostly sunny. High near 34, with temperatures falling to around 25 in the afternoon. Northwest wind 0 to 10 mph, with gusts as high as 25 mph.",
-     "pop": 1
+     "short": "Sunny",
+     "detail": "Sunny. High near 34, with temperatures falling to around 26 in the afternoon. Northwest wind 0 to 5 mph.",
+     "pop": 0
     },
     {
      "name": "Tonight",
-     "temp": 16,
+     "temp": 17,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 16. Northeast wind 0 to 5 mph.",
+     "detail": "Partly cloudy, with a low around 17. North wind 0 to 5 mph.",
      "pop": 1
     },
     {
      "name": "Saturday",
-     "temp": 27,
+     "temp": 28,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 27. East wind around 5 mph.",
+     "detail": "Sunny, with a high near 28. East wind 5 to 10 mph, with gusts as high as 20 mph.",
      "pop": 0
     },
     {
      "name": "Saturday Night",
-     "temp": 15,
+     "temp": 17,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 15. East wind 5 to 10 mph, with gusts as high as 25 mph.",
+     "detail": "Mostly clear, with a low around 17. East wind 5 to 10 mph, with gusts as high as 25 mph.",
      "pop": 0
     },
     {
      "name": "Sunday",
-     "temp": 42,
+     "temp": 43,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 42. East wind 0 to 5 mph.",
+     "detail": "Sunny, with a high near 43. North wind 0 to 5 mph.",
      "pop": 0
     },
     {
      "name": "Sunday Night",
-     "temp": 25,
+     "temp": 26,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 25. Northeast wind around 0 mph.",
+     "detail": "Mostly clear, with a low around 26. Northeast wind around 0 mph.",
      "pop": 0
     }
    ],
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-11T12:00:00.000Z",
-     "end": "2026-12-11T18:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-11T18:00:00.000Z",
      "end": "2026-12-12T00:00:00.000Z",
@@ -492,6 +487,11 @@
     {
      "start": "2026-12-14T12:00:00.000Z",
      "end": "2026-12-14T18:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-14T18:00:00.000Z",
+     "end": "2026-12-15T00:00:00.000Z",
      "in": 0
     }
    ],
@@ -757,7 +757,7 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-11T06:44:00-08:00",
+  "marineUpdated": "2026-12-11T08:36:00-08:00",
   "marine": [
    {
     "name": "Today",
@@ -802,124 +802,124 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-11T16:00:00.000Z",
-    "end": "2026-12-11T17:00:00.000Z",
-    "kt": 16
-   },
-   {
     "start": "2026-12-11T17:00:00.000Z",
     "end": "2026-12-11T18:00:00.000Z",
     "kt": 15
    },
    {
     "start": "2026-12-11T18:00:00.000Z",
-    "end": "2026-12-11T19:00:00.000Z",
-    "kt": 14
-   },
-   {
-    "start": "2026-12-11T19:00:00.000Z",
-    "end": "2026-12-11T22:00:00.000Z",
-    "kt": 13
-   },
-   {
-    "start": "2026-12-11T22:00:00.000Z",
     "end": "2026-12-11T23:00:00.000Z",
-    "kt": 12
+    "kt": 14
    },
    {
     "start": "2026-12-11T23:00:00.000Z",
-    "end": "2026-12-12T01:00:00.000Z",
-    "kt": 13
-   },
-   {
-    "start": "2026-12-12T01:00:00.000Z",
     "end": "2026-12-12T02:00:00.000Z",
-    "kt": 14
+    "kt": 15
    },
    {
     "start": "2026-12-12T02:00:00.000Z",
     "end": "2026-12-12T03:00:00.000Z",
-    "kt": 16
+    "kt": 17
    },
    {
     "start": "2026-12-12T03:00:00.000Z",
-    "end": "2026-12-12T04:00:00.000Z",
-    "kt": 18
-   },
-   {
-    "start": "2026-12-12T04:00:00.000Z",
     "end": "2026-12-12T05:00:00.000Z",
-    "kt": 19
+    "kt": 20
    },
    {
     "start": "2026-12-12T05:00:00.000Z",
     "end": "2026-12-12T06:00:00.000Z",
-    "kt": 18
+    "kt": 19
    },
    {
     "start": "2026-12-12T06:00:00.000Z",
-    "end": "2026-12-12T07:00:00.000Z",
-    "kt": 17
-   },
-   {
-    "start": "2026-12-12T07:00:00.000Z",
     "end": "2026-12-12T08:00:00.000Z",
-    "kt": 16
+    "kt": 18
    },
    {
     "start": "2026-12-12T08:00:00.000Z",
     "end": "2026-12-12T09:00:00.000Z",
-    "kt": 15
+    "kt": 17
    },
    {
     "start": "2026-12-12T09:00:00.000Z",
+    "end": "2026-12-12T10:00:00.000Z",
+    "kt": 16
+   },
+   {
+    "start": "2026-12-12T10:00:00.000Z",
     "end": "2026-12-12T11:00:00.000Z",
-    "kt": 14
+    "kt": 15
    },
    {
     "start": "2026-12-12T11:00:00.000Z",
     "end": "2026-12-12T12:00:00.000Z",
-    "kt": 13
+    "kt": 14
    },
    {
     "start": "2026-12-12T12:00:00.000Z",
-    "end": "2026-12-12T15:00:00.000Z",
+    "end": "2026-12-12T13:00:00.000Z",
+    "kt": 13
+   },
+   {
+    "start": "2026-12-12T13:00:00.000Z",
+    "end": "2026-12-12T14:00:00.000Z",
     "kt": 12
+   },
+   {
+    "start": "2026-12-12T14:00:00.000Z",
+    "end": "2026-12-12T15:00:00.000Z",
+    "kt": 11
    },
    {
     "start": "2026-12-12T15:00:00.000Z",
     "end": "2026-12-12T18:00:00.000Z",
-    "kt": 9
+    "kt": 10
    },
    {
     "start": "2026-12-12T18:00:00.000Z",
+    "end": "2026-12-12T19:00:00.000Z",
+    "kt": 11
+   },
+   {
+    "start": "2026-12-12T19:00:00.000Z",
+    "end": "2026-12-12T20:00:00.000Z",
+    "kt": 13
+   },
+   {
+    "start": "2026-12-12T20:00:00.000Z",
+    "end": "2026-12-12T21:00:00.000Z",
+    "kt": 14
+   },
+   {
+    "start": "2026-12-12T21:00:00.000Z",
     "end": "2026-12-13T00:00:00.000Z",
-    "kt": 12
+    "kt": 15
    },
    {
     "start": "2026-12-13T00:00:00.000Z",
     "end": "2026-12-13T03:00:00.000Z",
-    "kt": 11
+    "kt": 14
    },
    {
     "start": "2026-12-13T03:00:00.000Z",
     "end": "2026-12-13T06:00:00.000Z",
-    "kt": 9
+    "kt": 16
    },
    {
     "start": "2026-12-13T06:00:00.000Z",
     "end": "2026-12-13T09:00:00.000Z",
-    "kt": 11
+    "kt": 18
    },
    {
     "start": "2026-12-13T09:00:00.000Z",
     "end": "2026-12-13T12:00:00.000Z",
-    "kt": 8
+    "kt": 15
    },
    {
     "start": "2026-12-13T12:00:00.000Z",
     "end": "2026-12-13T15:00:00.000Z",
-    "kt": 9
+    "kt": 14
    },
    {
     "start": "2026-12-13T15:00:00.000Z",
@@ -929,32 +929,42 @@
    {
     "start": "2026-12-13T18:00:00.000Z",
     "end": "2026-12-13T21:00:00.000Z",
-    "kt": 14
+    "kt": 13
    },
    {
     "start": "2026-12-13T21:00:00.000Z",
     "end": "2026-12-14T00:00:00.000Z",
-    "kt": 13
+    "kt": 12
    },
    {
     "start": "2026-12-14T00:00:00.000Z",
     "end": "2026-12-14T03:00:00.000Z",
-    "kt": 9
+    "kt": 8
    },
    {
     "start": "2026-12-14T03:00:00.000Z",
     "end": "2026-12-14T06:00:00.000Z",
-    "kt": 7
+    "kt": 6
    },
    {
     "start": "2026-12-14T06:00:00.000Z",
-    "end": "2026-12-14T12:00:00.000Z",
+    "end": "2026-12-14T09:00:00.000Z",
+    "kt": 8
+   },
+   {
+    "start": "2026-12-14T09:00:00.000Z",
+    "end": "2026-12-14T15:00:00.000Z",
     "kt": 9
    },
    {
-    "start": "2026-12-14T12:00:00.000Z",
-    "end": "2026-12-14T21:00:00.000Z",
+    "start": "2026-12-14T15:00:00.000Z",
+    "end": "2026-12-14T18:00:00.000Z",
     "kt": 10
+   },
+   {
+    "start": "2026-12-14T18:00:00.000Z",
+    "end": "2026-12-14T21:00:00.000Z",
+    "kt": 9
    },
    {
     "start": "2026-12-14T21:00:00.000Z",
@@ -968,18 +978,18 @@
    },
    {
     "start": "2026-12-15T03:00:00.000Z",
-    "end": "2026-12-15T12:00:00.000Z",
+    "end": "2026-12-15T09:00:00.000Z",
     "kt": 6
    },
    {
-    "start": "2026-12-15T12:00:00.000Z",
+    "start": "2026-12-15T09:00:00.000Z",
     "end": "2026-12-15T15:00:00.000Z",
-    "kt": 8
+    "kt": 7
    },
    {
     "start": "2026-12-15T15:00:00.000Z",
     "end": "2026-12-15T18:00:00.000Z",
-    "kt": 10
+    "kt": 9
    },
    {
     "start": "2026-12-15T18:00:00.000Z",
@@ -989,7 +999,7 @@
    {
     "start": "2026-12-15T21:00:00.000Z",
     "end": "2026-12-16T00:00:00.000Z",
-    "kt": 9
+    "kt": 10
    },
    {
     "start": "2026-12-16T00:00:00.000Z",
@@ -999,30 +1009,40 @@
    {
     "start": "2026-12-16T03:00:00.000Z",
     "end": "2026-12-16T06:00:00.000Z",
-    "kt": 5
+    "kt": 4
    },
    {
     "start": "2026-12-16T06:00:00.000Z",
     "end": "2026-12-16T09:00:00.000Z",
-    "kt": 6
+    "kt": 5
    },
    {
     "start": "2026-12-16T09:00:00.000Z",
     "end": "2026-12-16T12:00:00.000Z",
-    "kt": 7
+    "kt": 6
    },
    {
     "start": "2026-12-16T12:00:00.000Z",
     "end": "2026-12-16T15:00:00.000Z",
-    "kt": 8
+    "kt": 7
    },
    {
     "start": "2026-12-16T15:00:00.000Z",
     "end": "2026-12-16T18:00:00.000Z",
-    "kt": 9
+    "kt": 8
    },
    {
     "start": "2026-12-16T18:00:00.000Z",
+    "end": "2026-12-16T21:00:00.000Z",
+    "kt": 9
+   },
+   {
+    "start": "2026-12-16T21:00:00.000Z",
+    "end": "2026-12-17T00:00:00.000Z",
+    "kt": 8
+   },
+   {
+    "start": "2026-12-17T00:00:00.000Z",
     "end": "2026-12-17T06:00:00.000Z",
     "kt": 10
    },
@@ -1033,8 +1053,23 @@
    },
    {
     "start": "2026-12-17T09:00:00.000Z",
-    "end": "2026-12-17T21:00:00.000Z",
+    "end": "2026-12-17T12:00:00.000Z",
+    "kt": 11
+   },
+   {
+    "start": "2026-12-17T12:00:00.000Z",
+    "end": "2026-12-17T15:00:00.000Z",
+    "kt": 9
+   },
+   {
+    "start": "2026-12-17T15:00:00.000Z",
+    "end": "2026-12-17T18:00:00.000Z",
     "kt": 10
+   },
+   {
+    "start": "2026-12-17T18:00:00.000Z",
+    "end": "2026-12-17T21:00:00.000Z",
+    "kt": 11
    },
    {
     "start": "2026-12-17T21:00:00.000Z",
@@ -1048,11 +1083,6 @@
    },
    {
     "start": "2026-12-18T09:00:00.000Z",
-    "end": "2026-12-18T12:00:00.000Z",
-    "kt": 7
-   },
-   {
-    "start": "2026-12-18T12:00:00.000Z",
     "end": "2026-12-18T18:00:00.000Z",
     "kt": 6
    },
@@ -1064,17 +1094,10 @@
    {
     "start": "2026-12-19T00:00:00.000Z",
     "end": "2026-12-19T03:00:00.000Z",
-    "kt": 10
+    "kt": 8
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-11T09:00:00-08:00",
-    "temp": 52,
-    "wind": "12 mph",
-    "dir": "N",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-11T10:00:00-08:00",
     "temp": 53,
@@ -2159,6 +2182,13 @@
     "wind": "6 mph",
     "dir": "NNW",
     "short": "Partly Cloudy"
+   },
+   {
+    "t": "2026-12-17T21:00:00-08:00",
+    "temp": 53,
+    "wind": "6 mph",
+    "dir": "NNW",
+    "short": "Partly Cloudy"
    }
   ],
   "alerts": [],
@@ -3204,26 +3234,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-11T08:54",
-   "kt": 8.6,
-   "gustKt": 10.5,
-   "deg": 357,
+   "t": "2026-12-11T09:54",
+   "kt": 6.4,
+   "gustKt": 8.6,
+   "deg": 6,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-11T08:54",
-    "kt": 8.6,
-    "gustKt": 10.5,
-    "deg": 357,
+    "t": "2026-12-11T09:54",
+    "kt": 6.4,
+    "gustKt": 8.6,
+    "deg": 6,
     "dir": "N"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: 503 Service Unavailable for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59",
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59",
   "Northstar SNOTEL: 503 Service Unavailable for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59"
  ]
 }
