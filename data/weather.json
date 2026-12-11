@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T10:00:22.912Z",
+ "updatedAt": "2026-12-11T11:00:22.370Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -18,7 +18,7 @@
      "name": "Overnight",
      "temp": 25,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 25. West wind 45 to 50 mph, with gusts as high as 75 mph.",
+     "detail": "Mostly clear, with a low around 25. Southwest wind 45 to 60 mph, with gusts as high as 95 mph.",
      "pop": 0
     },
     {
@@ -143,7 +143,7 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-11T01:00:00-08:00",
+     "lastObs": "2026-12-11T02:00:00-08:00",
      "depthIn": 14,
      "depthGain24In": 0,
      "swe24In": 0,
@@ -151,231 +151,231 @@
      "lookbackDays": 30,
      "depthSeries": [
       [
-       "2026-12-04T01:00:00-08:00",
+       "2026-12-04T02:00:00-08:00",
        17
       ],
       [
-       "2026-12-04T04:00:00-08:00",
+       "2026-12-04T05:00:00-08:00",
        18
       ],
       [
-       "2026-12-04T07:00:00-08:00",
-       18
-      ],
-      [
-       "2026-12-04T10:00:00-08:00",
+       "2026-12-04T08:00:00-08:00",
        17
       ],
       [
-       "2026-12-04T13:00:00-08:00",
+       "2026-12-04T11:00:00-08:00",
        17
       ],
       [
-       "2026-12-04T16:00:00-08:00",
+       "2026-12-04T14:00:00-08:00",
        17
       ],
       [
-       "2026-12-04T19:00:00-08:00",
+       "2026-12-04T17:00:00-08:00",
        17
       ],
       [
-       "2026-12-04T22:00:00-08:00",
+       "2026-12-04T20:00:00-08:00",
        17
       ],
       [
-       "2026-12-05T01:00:00-08:00",
+       "2026-12-04T23:00:00-08:00",
        17
       ],
       [
-       "2026-12-05T04:00:00-08:00",
+       "2026-12-05T02:00:00-08:00",
        16
       ],
       [
-       "2026-12-05T07:00:00-08:00",
-       17
-      ],
-      [
-       "2026-12-05T10:00:00-08:00",
+       "2026-12-05T05:00:00-08:00",
        16
       ],
       [
-       "2026-12-05T13:00:00-08:00",
+       "2026-12-05T08:00:00-08:00",
        16
       ],
       [
-       "2026-12-05T16:00:00-08:00",
+       "2026-12-05T11:00:00-08:00",
        16
       ],
       [
-       "2026-12-05T19:00:00-08:00",
+       "2026-12-05T14:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-05T17:00:00-08:00",
        16
       ],
       [
-       "2026-12-05T22:00:00-08:00",
+       "2026-12-05T20:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T01:00:00-08:00",
+       "2026-12-05T23:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T04:00:00-08:00",
+       "2026-12-06T02:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T07:00:00-08:00",
+       "2026-12-06T05:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T10:00:00-08:00",
+       "2026-12-06T08:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T13:00:00-08:00",
+       "2026-12-06T11:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-06T14:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-06T17:00:00-08:00",
        16
       ],
       [
-       "2026-12-06T16:00:00-08:00",
-       15
-      ],
-      [
-       "2026-12-06T19:00:00-08:00",
-       15
-      ],
-      [
-       "2026-12-06T22:00:00-08:00",
+       "2026-12-06T20:00:00-08:00",
        16
       ],
       [
-       "2026-12-07T01:00:00-08:00",
+       "2026-12-06T23:00:00-08:00",
+       16
+      ],
+      [
+       "2026-12-07T02:00:00-08:00",
+       16
+      ],
+      [
+       "2026-12-07T05:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T04:00:00-08:00",
+       "2026-12-07T08:00:00-08:00",
+       16
+      ],
+      [
+       "2026-12-07T11:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T07:00:00-08:00",
+       "2026-12-07T14:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T10:00:00-08:00",
+       "2026-12-07T17:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T13:00:00-08:00",
+       "2026-12-07T20:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T16:00:00-08:00",
+       "2026-12-07T23:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T19:00:00-08:00",
+       "2026-12-08T02:00:00-08:00",
        15
       ],
       [
-       "2026-12-07T22:00:00-08:00",
+       "2026-12-08T05:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T01:00:00-08:00",
+       "2026-12-08T08:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T04:00:00-08:00",
+       "2026-12-08T11:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T07:00:00-08:00",
+       "2026-12-08T14:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T10:00:00-08:00",
+       "2026-12-08T17:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T13:00:00-08:00",
+       "2026-12-08T20:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T16:00:00-08:00",
+       "2026-12-08T23:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T19:00:00-08:00",
+       "2026-12-09T02:00:00-08:00",
        15
       ],
       [
-       "2026-12-08T22:00:00-08:00",
+       "2026-12-09T05:00:00-08:00",
        15
       ],
       [
-       "2026-12-09T01:00:00-08:00",
+       "2026-12-09T08:00:00-08:00",
        15
       ],
       [
-       "2026-12-09T04:00:00-08:00",
-       15
-      ],
-      [
-       "2026-12-09T07:00:00-08:00",
-       15
-      ],
-      [
-       "2026-12-09T10:00:00-08:00",
+       "2026-12-09T11:00:00-08:00",
        14
       ],
       [
-       "2026-12-09T13:00:00-08:00",
+       "2026-12-09T14:00:00-08:00",
        14
       ],
       [
-       "2026-12-09T16:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-09T19:00:00-08:00",
+       "2026-12-09T17:00:00-08:00",
        15
       ],
       [
-       "2026-12-09T22:00:00-08:00",
+       "2026-12-09T20:00:00-08:00",
        15
       ],
       [
-       "2026-12-10T01:00:00-08:00",
+       "2026-12-09T23:00:00-08:00",
        15
       ],
       [
-       "2026-12-10T04:00:00-08:00",
+       "2026-12-10T02:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-10T05:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T07:00:00-08:00",
+       "2026-12-10T08:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T10:00:00-08:00",
+       "2026-12-10T11:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T13:00:00-08:00",
+       "2026-12-10T14:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T16:00:00-08:00",
+       "2026-12-10T17:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T19:00:00-08:00",
+       "2026-12-10T20:00:00-08:00",
        14
       ],
       [
-       "2026-12-10T22:00:00-08:00",
+       "2026-12-10T23:00:00-08:00",
        14
       ],
       [
-       "2026-12-11T01:00:00-08:00",
+       "2026-12-11T02:00:00-08:00",
        14
       ]
      ],
@@ -398,8 +398,8 @@
     {
      "name": "Overnight",
      "temp": 28,
-     "short": "Mostly Cloudy",
-     "detail": "Mostly cloudy, with a low around 28. Southwest wind 15 to 20 mph, with gusts as high as 45 mph.",
+     "short": "Partly Cloudy",
+     "detail": "Partly cloudy, with a low around 28. Southwest wind 15 to 20 mph, with gusts as high as 45 mph.",
      "pop": 7
     },
     {
@@ -524,17 +524,13 @@
      "station": "NRCS SNOTEL 809 Tahoe City Cross",
      "stationName": "Tahoe City Cross",
      "elevationFt": 6760,
-     "lastObs": "2026-12-10T23:00:00-08:00",
+     "lastObs": "2026-12-11T02:00:00-08:00",
      "depthIn": 6,
      "depthGain24In": 0,
      "swe24In": 0,
-     "lastSnowAt": "2026-12-04T02:00:00-08:00",
+     "lastSnowAt": "2026-12-11T01:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-12-03T23:00:00-08:00",
-       9
-      ],
       [
        "2026-12-04T02:00:00-08:00",
        9
@@ -758,6 +754,10 @@
       [
        "2026-12-10T23:00:00-08:00",
        6
+      ],
+      [
+       "2026-12-11T02:00:00-08:00",
+       6
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -769,18 +769,14 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-10T20:40:00-08:00",
+  "marineUpdated": "2026-12-11T02:39:00-08:00",
   "marine": [
    {
+    "name": "Today",
+    "text": "NW wind 10 to 15 kt, easing to 5 to 10 kt late this morning and afternoon. Areas of dense fog early this morning."
+   },
+   {
     "name": "Tonight",
-    "text": "W wind 5 to 10 kt, becoming NW 10 to 15 kt after midnight. A slight chance of showers late this evening. Patchy dense fog late."
-   },
-   {
-    "name": "Fri",
-    "text": "NW wind 10 to 15 kt, easing to 5 to 10 kt in the afternoon. Areas of dense fog in the morning."
-   },
-   {
-    "name": "Fri Night",
     "text": "NW wind 10 to 15 kt, easing to 5 to 10 kt after midnight."
    },
    {
@@ -789,11 +785,11 @@
    },
    {
     "name": "Sat Night",
-    "text": "N wind around 5 kt."
+    "text": "N wind 5 to 10 kt, veering to NE after midnight."
    },
    {
     "name": "Sun",
-    "text": "NE wind 5 to 10 kt, easing to around 5 kt in the afternoon."
+    "text": "NE wind 5 to 10 kt."
    },
    {
     "name": "Sun Night",
@@ -805,7 +801,7 @@
    },
    {
     "name": "Mon Night",
-    "text": "Light and variable winds, becoming NE around 5 kt after midnight. Patchy fog after midnight."
+    "text": "Light and variable winds, becoming N around 5 kt after midnight."
    },
    {
     "name": "Tue",
@@ -813,7 +809,7 @@
    },
    {
     "name": "Tue Night",
-    "text": "NE wind around 5 kt. Patchy fog after midnight."
+    "text": "Light and variable winds, becoming NE around 5 kt after midnight."
    }
   ],
   "gusts": [
@@ -2204,9 +2200,9 @@
   ],
   "alerts": [
    {
-    "event": "Small Craft Advisory",
-    "headline": "Small Craft Advisory issued December 10 at 8:40PM PST until December 11 at 9:00AM PST by NWS San Francisco CA",
-    "ends": "2026-12-11T09:00:00-08:00"
+    "event": "Dense Fog Advisory",
+    "headline": "Dense Fog Advisory issued December 11 at 2:38AM PST until December 11 at 10:00AM PST by NWS San Francisco CA",
+    "ends": "2026-12-11T10:00:00-08:00"
    }
   ],
   "windStation": "NOAA 9414290 San Francisco",
@@ -3251,25 +3247,23 @@
    }
   ],
   "obs": {
-   "t": "2026-12-11T01:54",
-   "kt": 1.2,
-   "gustKt": 2.9,
-   "deg": 183,
-   "dir": "S"
+   "t": "2026-12-11T03:00",
+   "kt": 6,
+   "gustKt": 7.4,
+   "deg": 15,
+   "dir": "NNE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-11T01:54",
-    "kt": 1.2,
-    "gustKt": 2.9,
-    "deg": 183,
-    "dir": "S"
+    "t": "2026-12-11T03:00",
+    "kt": 6,
+    "gustKt": 7.4,
+    "deg": 15,
+    "dir": "NNE"
    }
   ]
  },
- "errors": [
-  "Northstar SNOTEL: 503 Service Unavailable for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59"
- ]
+ "errors": []
 }
