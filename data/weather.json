@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T03:00:28.329Z",
+ "updatedAt": "2026-12-11T04:00:20.710Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -818,11 +818,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-11T02:00:00.000Z",
-    "end": "2026-12-11T03:00:00.000Z",
-    "kt": 13
-   },
-   {
     "start": "2026-12-11T03:00:00.000Z",
     "end": "2026-12-11T04:00:00.000Z",
     "kt": 11
@@ -1129,13 +1124,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-10T19:00:00-08:00",
-    "temp": 56,
-    "wind": "8 mph",
-    "dir": "WNW",
-    "short": "Partly Cloudy"
-   },
    {
     "t": "2026-12-10T20:00:00-08:00",
     "temp": 56,
@@ -2220,6 +2208,13 @@
     "wind": "8 mph",
     "dir": "NNW",
     "short": "Partly Sunny"
+   },
+   {
+    "t": "2026-12-17T07:00:00-08:00",
+    "temp": 52,
+    "wind": "7 mph",
+    "dir": "NNE",
+    "short": "Partly Sunny"
    }
   ],
   "alerts": [
@@ -3271,23 +3266,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-10T18:54",
-   "kt": 1.2,
-   "gustKt": 2.7,
-   "deg": 232,
-   "dir": "SW"
+   "t": "2026-12-10T19:54",
+   "kt": 2.5,
+   "gustKt": 3.7,
+   "deg": 200,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-10T18:54",
-    "kt": 1.2,
-    "gustKt": 2.7,
-    "deg": 232,
-    "dir": "SW"
+    "t": "2026-12-10T19:54",
+    "kt": 2.5,
+    "gustKt": 3.7,
+    "deg": 200,
+    "dir": "SSW"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: 500 Internal Server Error for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59",
+  "Northstar SNOTEL: 500 Internal Server Error for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-11%2000:00&endDate=2026-12-12%2023:59"
+ ]
 }
