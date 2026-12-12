@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T05:00:21.673Z",
+ "updatedAt": "2026-12-12T11:00:33.889Z",
  "weekend": "Dec 11 - Dec 13, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -22,6 +22,15 @@
    "price": "Free"
   },
   {
+   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-3/",
+   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
+   "start": "2026-12-12T11:00:00-08:00",
+   "end": "2026-12-12T19:00:00-08:00",
+   "venue": "Maiden Lane, Union Square",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
    "url": "https://sf.funcheap.com/sfs-14th-annual-winter-wonderland-festival-2026-bayview-opera-house/",
    "title": "SF’s 14th Annual “Winter Wonderland” Festival 2026 (Bayview Opera House)",
    "start": "2026-12-12T12:00:00-08:00",
@@ -37,15 +46,6 @@
    "end": "2026-12-12T21:00:00-08:00",
    "venue": "Mountain View City Hall Plaza",
    "city": "Mountain View",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-3/",
-   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-   "start": "2026-12-12T11:00:00-08:00",
-   "end": "2026-12-12T19:00:00-08:00",
-   "venue": "Maiden Lane, Union Square",
-   "city": "San Francisco",
    "price": "Free"
   }
  ]
