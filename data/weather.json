@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-13T18:30:37.695Z",
+ "updatedAt": "2026-12-13T19:00:23.319Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-13T17:35:39+00:00",
+   "forecastUpdated": "2026-12-13T18:30:35+00:00",
    "alerts": [],
    "periods": [
     {
@@ -380,7 +380,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-13T17:35:39+00:00",
+   "forecastUpdated": "2026-12-13T18:30:35+00:00",
    "alerts": [],
    "periods": [
     {
@@ -802,11 +802,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-13T14:00:00.000Z",
-    "end": "2026-12-13T18:00:00.000Z",
-    "kt": 10
-   },
-   {
     "start": "2026-12-13T18:00:00.000Z",
     "end": "2026-12-13T20:00:00.000Z",
     "kt": 11
@@ -1043,13 +1038,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-13T09:00:00-08:00",
-    "temp": 47,
-    "wind": "8 mph",
-    "dir": "ENE",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-13T10:00:00-08:00",
     "temp": 49,
@@ -2134,6 +2122,13 @@
     "wind": "9 mph",
     "dir": "W",
     "short": "Partly Cloudy"
+   },
+   {
+    "t": "2026-12-19T21:00:00-08:00",
+    "temp": 55,
+    "wind": "9 mph",
+    "dir": "W",
+    "short": "Partly Cloudy"
    }
   ],
   "alerts": [],
@@ -3184,20 +3179,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-13T10:24",
-   "kt": 7.8,
-   "gustKt": 9.7,
-   "deg": 3,
+   "t": "2026-12-13T10:54",
+   "kt": 8.2,
+   "gustKt": 10.1,
+   "deg": 10,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-13T10:24",
-    "kt": 7.8,
-    "gustKt": 9.7,
-    "deg": 3,
+    "t": "2026-12-13T10:54",
+    "kt": 8.2,
+    "gustKt": 10.1,
+    "deg": 10,
     "dir": "N"
    }
   ]
