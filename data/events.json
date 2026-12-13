@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-13T07:00:29.395Z",
- "weekend": "Dec 12 - Dec 13, 2026",
+ "updatedAt": "2026-12-13T14:00:22.539Z",
+ "weekend": "Dec 13 - Dec 13, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
-   "url": "https://sf.funcheap.com/santacon-san-francisco/",
-   "title": "San Francisco SantaCon: City-Wide Santa Pub Crawl (2026)",
-   "start": "2026-12-12T12:00:00-08:00",
-   "end": "2026-12-12T19:00:00-08:00",
-   "venue": "Union Square Park",
+   "url": "https://sf.funcheap.com/santa-skivvies-run-castro-sf/",
+   "title": "Santa Skivvies 2026: Holiday Underwear Run Through the Castro (SF)",
+   "start": "2026-12-13T11:00:00-08:00",
+   "end": "2026-12-13T13:00:00-08:00",
+   "venue": "The Lookout",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-3/",
-   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-   "start": "2026-12-12T11:00:00-08:00",
-   "end": "2026-12-12T19:00:00-08:00",
-   "venue": "Maiden Lane, Union Square",
+   "url": "https://sf.funcheap.com/2026-holiday-craft-fair-handmade-gifts-free-hot-cider-sf/",
+   "title": "2026 Holiday Craft Fair: Handmade Gifts + Free Hot Cider (SF)",
+   "start": "2026-12-13T11:00:00-08:00",
+   "end": "2026-12-13T16:00:00-08:00",
+   "venue": "Harvey Milk Center for the Arts",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/sfs-dogpatch-holiday-market-2026-shopping-live-music/",
-   "title": "SF’s Dogpatch Holiday Market 2026: Art, Gifts, Food & Holiday Activities",
-   "start": "2026-12-12T11:00:00-08:00",
-   "end": "2026-12-12T17:00:00-08:00",
-   "venue": "Dogpatch",
+   "url": "https://sf.funcheap.com/geminids-meteor-shower-2026-how-to-watch-in-san-francisco/",
+   "title": "Geminids Meteor Shower 2026 (How to Watch in San Francisco)",
+   "start": "2026-12-13T21:00:00-08:00",
+   "end": "2026-12-13T06:00:00-08:00",
+   "venue": "San Francisco Bay Area",
+   "city": null,
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/sf-holiday-makers-market-at-the-museum-of-the-eye-dec-12-13/",
+   "title": "SF Holiday Maker’s Market at the Museum of the Eye (Dec. 12-13)",
+   "start": "2026-12-13T10:00:00-08:00",
+   "end": "2026-12-13T16:30:00-08:00",
+   "venue": "Truhlsen-Marmor Museum of the Eye",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/authentic-german-holiday-market-mountain-view-city-hall-plaza-2025/",
-   "title": "Authentic Open-Air German Holiday Market 2026 (Mountain View)",
-   "start": "2026-12-12T11:00:00-08:00",
-   "end": "2026-12-12T21:00:00-08:00",
-   "venue": "Mountain View City Hall Plaza",
-   "city": "Mountain View",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/sfs-14th-annual-winter-wonderland-festival-2026-bayview-opera-house/",
-   "title": "SF’s 14th Annual “Winter Wonderland” Festival 2026 (Bayview Opera House)",
-   "start": "2026-12-12T12:00:00-08:00",
-   "end": "2026-12-12T18:00:00-08:00",
-   "venue": "Bayview Opera House Ruth Williams Memorial Theatre",
+   "url": "https://sf.funcheap.com/lets-glow-sf-2026-sfs-huge-holiday-projection-arts-festival-final-night/",
+   "title": "“Let’s Glow SF” 2026: SF’s Huge Holiday Projection Arts Festival (Final Night)",
+   "start": "2026-12-13T17:30:00-08:00",
+   "end": "2026-12-13T22:00:00-08:00",
+   "venue": "San Francisco’s Financial District",
    "city": "San Francisco",
    "price": "Free"
   }
