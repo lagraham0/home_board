@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T05:42:02.175Z",
+ "updatedAt": "2026-12-15T06:00:21.869Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Tonight",
      "temp": 28,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 28. West wind 10 to 30 mph, with gusts as high as 45 mph.",
+     "detail": "Mostly clear, with a low around 28. West wind 15 to 30 mph, with gusts as high as 45 mph.",
      "pop": 0
     },
     {
@@ -54,11 +54,6 @@
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-15T00:00:00.000Z",
-     "end": "2026-12-15T06:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-15T06:00:00.000Z",
      "end": "2026-12-15T12:00:00.000Z",
@@ -117,6 +112,11 @@
     {
      "start": "2026-12-18T00:00:00.000Z",
      "end": "2026-12-18T06:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-18T06:00:00.000Z",
+     "end": "2026-12-18T12:00:00.000Z",
      "in": 0
     }
    ],
@@ -387,7 +387,7 @@
      "name": "Tonight",
      "temp": 27,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 27. West wind 0 to 5 mph.",
+     "detail": "Mostly clear, with a low around 27. West wind around 5 mph.",
      "pop": 0
     },
     {
@@ -429,11 +429,6 @@
    "snow24hIn": 0,
    "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-15T00:00:00.000Z",
-     "end": "2026-12-15T06:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-15T06:00:00.000Z",
      "end": "2026-12-15T12:00:00.000Z",
@@ -492,6 +487,11 @@
     {
      "start": "2026-12-18T00:00:00.000Z",
      "end": "2026-12-18T06:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-18T06:00:00.000Z",
+     "end": "2026-12-18T12:00:00.000Z",
      "in": 0
     }
    ],
@@ -3213,21 +3213,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-14T21:36",
+   "t": "2026-12-14T21:54",
    "kt": 1.8,
-   "gustKt": 1.9,
-   "deg": 203,
-   "dir": "SSW"
+   "gustKt": 2.5,
+   "deg": 149,
+   "dir": "SSE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-14T21:36",
+    "t": "2026-12-14T21:54",
     "kt": 1.8,
-    "gustKt": 1.9,
-    "deg": 203,
-    "dir": "SSW"
+    "gustKt": 2.5,
+    "deg": 149,
+    "dir": "SSE"
    }
   ]
  },
