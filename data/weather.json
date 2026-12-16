@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T14:00:22.197Z",
+ "updatedAt": "2026-12-16T15:00:29.592Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -387,7 +387,7 @@
      "name": "Today",
      "temp": 50,
      "short": "Sunny",
-     "detail": "Sunny. High near 50, with temperatures falling to around 39 in the afternoon. South wind 0 to 5 mph.",
+     "detail": "Sunny. High near 50, with temperatures falling to around 39 in the afternoon. South wind around 0 mph.",
      "pop": 0
     },
     {
@@ -3219,23 +3219,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-16T05:54",
-   "kt": 7.2,
-   "gustKt": 8.4,
-   "deg": 356,
-   "dir": "N"
+   "t": "2026-12-16T06:54",
+   "kt": 4.7,
+   "gustKt": 6.6,
+   "deg": 44,
+   "dir": "NE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-16T05:54",
-    "kt": 7.2,
-    "gustKt": 8.4,
-    "deg": 356,
-    "dir": "N"
+    "t": "2026-12-16T06:54",
+    "kt": 4.7,
+    "gustKt": 6.6,
+    "deg": 44,
+    "dir": "NE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
