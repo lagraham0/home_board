@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T12:53:50.471Z",
+ "updatedAt": "2026-12-16T13:00:23.996Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -3219,23 +3219,27 @@
    }
   ],
   "obs": {
-   "t": "2026-12-16T04:48",
-   "kt": 7,
-   "gustKt": 8.6,
-   "deg": 4,
+   "t": "2026-12-16T04:54",
+   "kt": 6.2,
+   "gustKt": 7.6,
+   "deg": 9,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-16T04:48",
-    "kt": 7,
-    "gustKt": 8.6,
-    "deg": 4,
+    "t": "2026-12-16T04:54",
+    "kt": 6.2,
+    "gustKt": 7.6,
+    "deg": 9,
     "dir": "N"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "NWS sailing forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?zone=PZZ530",
+  "Heavenly NWS forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?point=38.9405,-119.8974",
+  "Northstar NWS forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?point=39.2416,-120.1396"
+ ]
 }
