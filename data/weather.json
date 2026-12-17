@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T14:00:22.567Z",
+ "updatedAt": "2026-12-17T15:00:32.446Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -17,8 +17,8 @@
     {
      "name": "Today",
      "temp": 40,
-     "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 40. Northwest wind 10 to 25 mph, with gusts as high as 40 mph.",
+     "short": "Sunny",
+     "detail": "Sunny, with a high near 40. Northwest wind 10 to 15 mph, with gusts as high as 25 mph.",
      "pop": 0
     },
     {
@@ -399,7 +399,7 @@
      "name": "Today",
      "temp": 48,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny. High near 48, with temperatures falling to around 40 in the afternoon. Southwest wind 0 to 5 mph.",
+     "detail": "Mostly sunny. High near 48, with temperatures falling to around 40 in the afternoon. West wind around 0 mph.",
      "pop": 1
     },
     {
@@ -814,11 +814,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-17T12:00:00.000Z",
-    "end": "2026-12-17T14:00:00.000Z",
-    "kt": 8
-   },
-   {
     "start": "2026-12-17T14:00:00.000Z",
     "end": "2026-12-17T17:00:00.000Z",
     "kt": 9
@@ -1070,13 +1065,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-17T06:00:00-08:00",
-    "temp": 50,
-    "wind": "7 mph",
-    "dir": "NE",
-    "short": "Mostly Sunny"
-   },
    {
     "t": "2026-12-17T07:00:00-08:00",
     "temp": 49,
@@ -2161,6 +2149,13 @@
     "wind": "5 mph",
     "dir": "ENE",
     "short": "Mostly Sunny"
+   },
+   {
+    "t": "2026-12-23T18:00:00-08:00",
+    "temp": 49,
+    "wind": "5 mph",
+    "dir": "ENE",
+    "short": "Partly Cloudy"
    }
   ],
   "alerts": [],
@@ -3196,25 +3191,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-17T05:54",
-   "kt": 6.8,
-   "gustKt": 8.4,
-   "deg": 3,
-   "dir": "N"
+   "t": "2026-12-17T06:54",
+   "kt": 10.1,
+   "gustKt": 11.7,
+   "deg": 348,
+   "dir": "NNW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-17T05:54",
-    "kt": 6.8,
-    "gustKt": 8.4,
-    "deg": 3,
-    "dir": "N"
+    "t": "2026-12-17T06:54",
+    "kt": 10.1,
+    "gustKt": 11.7,
+    "deg": 348,
+    "dir": "NNW"
    }
   ]
  },
  "errors": [
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-17%2000:00&endDate=2026-12-18%2023:59",
   "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-17%2000:00&endDate=2026-12-18%2023:59"
  ]
 }
