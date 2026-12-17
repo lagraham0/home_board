@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T06:00:22.613Z",
+ "updatedAt": "2026-12-17T12:00:24.949Z",
  "weekend": "Dec 18 - Dec 20, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -31,21 +31,21 @@
    "price": "Free"
   },
   {
+   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-6/",
+   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
+   "start": "2026-12-19T11:00:00-08:00",
+   "end": "2026-12-19T19:00:00-08:00",
+   "venue": "Maiden Lane, Union Square",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
    "url": "https://sf.funcheap.com/unsilent-night-sf-mission/",
    "title": "24th Annual “Unsilent Night” SF’s Boombox Xmas Parade in The Mission (2026)",
    "start": "2026-12-18T18:30:00-08:00",
    "end": "2026-12-18T20:00:00-08:00",
    "venue": "Mission Dolores Park",
    "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/",
-   "title": "Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
-   "start": "2026-12-18T11:00:00-08:00",
-   "end": "2026-12-18T17:00:00-08:00",
-   "venue": "Winter Walk",
-   "city": "Maiden Lane at Grant Street",
    "price": "Free"
   }
  ]
