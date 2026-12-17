@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T02:50:10.585Z",
+ "updatedAt": "2026-12-17T03:00:21.498Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -399,7 +399,7 @@
      "name": "Tonight",
      "temp": 27,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 27. Southwest wind 0 to 5 mph.",
+     "detail": "Partly cloudy, with a low around 27. Southwest wind around 5 mph.",
      "pop": 0
     },
     {
@@ -1054,13 +1054,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-16T18:00:00-08:00",
-    "temp": 56,
-    "wind": "5 mph",
-    "dir": "NW",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-16T19:00:00-08:00",
     "temp": 54,
@@ -2145,6 +2138,13 @@
     "wind": "9 mph",
     "dir": "NNE",
     "short": "Partly Cloudy"
+   },
+   {
+    "t": "2026-12-23T06:00:00-08:00",
+    "temp": 45,
+    "wind": "9 mph",
+    "dir": "NNE",
+    "short": "Mostly Sunny"
    }
   ],
   "alerts": [],
@@ -3180,23 +3180,25 @@
    }
   ],
   "obs": {
-   "t": "2026-12-16T18:42",
-   "kt": 3.5,
-   "gustKt": 4.5,
-   "deg": 191,
+   "t": "2026-12-16T18:54",
+   "kt": 2.1,
+   "gustKt": 2.3,
+   "deg": 174,
    "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-16T18:42",
-    "kt": 3.5,
-    "gustKt": 4.5,
-    "deg": 191,
+    "t": "2026-12-16T18:54",
+    "kt": 2.1,
+    "gustKt": 2.3,
+    "deg": 174,
     "dir": "S"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/37,81"
+ ]
 }
