@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T21:30:55.947Z",
+ "updatedAt": "2026-12-17T22:00:45.688Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -3221,23 +3221,25 @@
    }
   ],
   "obs": {
-   "t": "2026-12-17T13:24",
-   "kt": 5.3,
-   "gustKt": 6.8,
-   "deg": 6,
+   "t": "2026-12-17T13:54",
+   "kt": 7.2,
+   "gustKt": 8,
+   "deg": 354,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-17T13:24",
-    "kt": 5.3,
-    "gustKt": 6.8,
-    "deg": 6,
+    "t": "2026-12-17T13:54",
+    "kt": 7.2,
+    "gustKt": 8,
+    "deg": 354,
     "dir": "N"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly NWS forecast: 503 Service Unavailable for https://api.weather.gov/alerts/active?point=38.9405,-119.8974"
+ ]
 }
