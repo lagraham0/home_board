@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:00:28.101Z",
+ "updatedAt": "2026-12-18T10:00:46.088Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -394,13 +394,13 @@
    "forecastUpdated": "2026-12-18T06:30:44+00:00",
    "alerts": [
     {
-     "event": "Winter Storm Watch",
-     "headline": "Winter Storm Watch issued December 17 at 8:50AM PST until December 21 at 4:00AM PST by NWS Reno NV",
+     "event": "High Wind Warning",
+     "headline": "High Wind Warning issued December 18 at 1:35AM PST until December 21 at 4:00AM PST by NWS Reno NV",
      "ends": "2026-12-21T04:00:00-08:00"
     },
     {
-     "event": "High Wind Watch",
-     "headline": "High Wind Watch issued December 17 at 1:13AM PST until December 21 at 4:00AM PST by NWS Reno NV",
+     "event": "Winter Storm Watch",
+     "headline": "Winter Storm Watch issued December 17 at 8:50AM PST until December 21 at 4:00AM PST by NWS Reno NV",
      "ends": "2026-12-21T04:00:00-08:00"
     }
    ],
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 5.4,
+   "snow72hIn": 5.7,
    "blocks": [
     {
      "start": "2026-12-18T06:00:00.000Z",
@@ -1124,13 +1124,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-18T00:00:00-08:00",
-    "temp": 53,
-    "wind": "5 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-18T01:00:00-08:00",
     "temp": 51,
@@ -2215,6 +2208,13 @@
     "wind": "12 mph",
     "dir": "ESE",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2026-12-24T12:00:00-08:00",
+    "temp": 50,
+    "wind": "12 mph",
+    "dir": "ESE",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [],
@@ -3250,23 +3250,27 @@
    }
   ],
   "obs": {
-   "t": "2026-12-18T00:54",
-   "kt": 1.9,
+   "t": "2026-12-18T01:54",
+   "kt": 1.8,
    "gustKt": 2.5,
-   "deg": 162,
-   "dir": "SSE"
+   "deg": 170,
+   "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-18T00:54",
-    "kt": 1.9,
+    "t": "2026-12-18T01:54",
+    "kt": 1.8,
     "gustKt": 2.5,
-    "deg": 162,
-    "dir": "SSE"
+    "deg": 170,
+    "dir": "S"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/37,81",
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
