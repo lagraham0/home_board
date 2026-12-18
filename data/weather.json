@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T23:00:36.390Z",
+ "updatedAt": "2026-12-18T23:06:32.951Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -779,15 +779,11 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-18T09:13:00-08:00",
+  "marineUpdated": "2026-12-18T15:01:00-08:00",
   "marine": [
    {
-    "name": "Today",
-    "text": "SE wind around 5 kt, backing to N late."
-   },
-   {
     "name": "Tonight",
-    "text": "NE wind around 5 kt."
+    "text": "NE wind around 5 kt. Patchy dense fog late."
    },
    {
     "name": "Sat",
@@ -795,7 +791,7 @@
    },
    {
     "name": "Sat Night",
-    "text": "NE wind around 5 kt, veering to E after midnight. A slight chance of rain after midnight."
+    "text": "NE wind around 5 kt, veering to SE after midnight. A slight chance of rain after midnight."
    },
    {
     "name": "Sun",
@@ -803,7 +799,7 @@
    },
    {
     "name": "Sun Night",
-    "text": "W wind 25 to 30 kt with gusts up to 40 kt, easing to 20 to 25 kt after midnight. Rain, mainly in the evening."
+    "text": "W wind 25 to 30 kt with gusts up to 40 kt, easing to 15 to 20 kt after midnight. Rain, mainly in the evening."
    },
    {
     "name": "Mon",
@@ -815,11 +811,19 @@
    },
    {
     "name": "Tue",
-    "text": "NW wind 5 to 10 kt, easing to around 5 kt in the afternoon."
+    "text": "NW wind 5 to 10 kt."
    },
    {
     "name": "Tue Night",
-    "text": "N wind around 5 kt."
+    "text": "N wind 5 to 10 kt."
+   },
+   {
+    "name": "Wed",
+    "text": "NE wind around 5 kt."
+   },
+   {
+    "name": "Wed Night",
+    "text": "E wind around 5 kt, rising to 5 to 10 kt after midnight."
    }
   ],
   "gusts": [
@@ -3221,20 +3225,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-18T14:54",
-   "kt": 3.5,
-   "gustKt": 6.6,
-   "deg": 234,
+   "t": "2026-12-18T15:00",
+   "kt": 4.1,
+   "gustKt": 6.8,
+   "deg": 233,
    "dir": "SW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-18T14:54",
-    "kt": 3.5,
-    "gustKt": 6.6,
-    "deg": 234,
+    "t": "2026-12-18T15:00",
+    "kt": 4.1,
+    "gustKt": 6.8,
+    "deg": 233,
     "dir": "SW"
    }
   ]
