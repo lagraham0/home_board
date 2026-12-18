@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T07:00:30.705Z",
+ "updatedAt": "2026-12-18T07:14:32.013Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 4.8,
+   "snow72hIn": 4.9,
    "blocks": [
     {
      "start": "2026-12-18T06:00:00.000Z",
@@ -1134,6 +1134,13 @@
    }
   ],
   "hourly": [
+   {
+    "t": "2026-12-17T22:00:00-08:00",
+    "temp": 54,
+    "wind": "5 mph",
+    "dir": "NNW",
+    "short": "Mostly Clear"
+   },
    {
     "t": "2026-12-17T23:00:00-08:00",
     "temp": 53,
@@ -2218,13 +2225,6 @@
     "wind": "10 mph",
     "dir": "ESE",
     "short": "Partly Sunny"
-   },
-   {
-    "t": "2026-12-24T10:00:00-08:00",
-    "temp": 47,
-    "wind": "12 mph",
-    "dir": "ESE",
-    "short": "Chance Light Rain"
    }
   ],
   "alerts": [],
@@ -3260,23 +3260,25 @@
    }
   ],
   "obs": {
-   "t": "2026-12-17T22:54",
-   "kt": 1.6,
-   "gustKt": 2.7,
-   "deg": 149,
+   "t": "2026-12-17T23:06",
+   "kt": 2.5,
+   "gustKt": 3.7,
+   "deg": 158,
    "dir": "SSE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-17T22:54",
-    "kt": 1.6,
-    "gustKt": 2.7,
-    "deg": 149,
+    "t": "2026-12-17T23:06",
+    "kt": 2.5,
+    "gustKt": 3.7,
+    "deg": 158,
     "dir": "SSE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: 500 Internal Server Error for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-18%2000:00&endDate=2026-12-19%2023:59"
+ ]
 }
