@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T14:25:58.612Z",
+ "updatedAt": "2026-12-18T15:00:35.055Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -23,7 +23,7 @@
      "name": "Today",
      "temp": 47,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 47. Southwest wind 10 to 20 mph, with gusts as high as 35 mph.",
+     "detail": "Mostly sunny, with a high near 47. West wind 10 to 20 mph, with gusts as high as 35 mph.",
      "pop": 0
     },
     {
@@ -63,7 +63,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 5.6,
+   "snow72hIn": 5.7,
    "blocks": [
     {
      "start": "2026-12-18T12:00:00.000Z",
@@ -139,9 +139,9 @@
      "in24": 0,
      "in48": 0,
      "in7d": 0,
-     "baseIn": 21,
+     "baseIn": 19,
      "seasonIn": 60,
-     "updatedText": "Updated December 17, 2026 at 7:00 AM PST",
+     "updatedText": "Updated December 18, 2026 at 6:42 AM PST",
      "source": "skiheavenly.com snow report"
     },
     "snotel": {
@@ -409,8 +409,8 @@
      "name": "Today",
      "temp": 55,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny. High near 55, with temperatures falling to around 45 in the afternoon. South wind around 0 mph.",
-     "pop": 1
+     "detail": "Mostly sunny. High near 55, with temperatures falling to around 45 in the afternoon. Southwest wind around 0 mph.",
+     "pop": 0
     },
     {
      "name": "Tonight",
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 6.8,
+   "snow72hIn": 6.9,
    "blocks": [
     {
      "start": "2026-12-18T12:00:00.000Z",
@@ -527,7 +527,7 @@
      "in7d": 0,
      "baseIn": 29,
      "seasonIn": 79,
-     "updatedText": "Updated December 17, 2026 at 1:14 PM PST",
+     "updatedText": "Updated December 18, 2026 at 6:43 AM PST",
      "source": "northstarcalifornia.com snow report"
     },
     "snotel": {
@@ -1120,13 +1120,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-18T06:00:00-08:00",
-    "temp": 51,
-    "wind": "5 mph",
-    "dir": "N",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-18T07:00:00-08:00",
     "temp": 50,
@@ -2211,6 +2204,13 @@
     "wind": "10 mph",
     "dir": "SSE",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2026-12-24T18:00:00-08:00",
+    "temp": 53,
+    "wind": "10 mph",
+    "dir": "SSE",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [],
@@ -3246,20 +3246,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-18T06:18",
-   "kt": 5.4,
-   "gustKt": 6.8,
-   "deg": 117,
+   "t": "2026-12-18T06:54",
+   "kt": 2.7,
+   "gustKt": 3.5,
+   "deg": 107,
    "dir": "ESE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-18T06:18",
-    "kt": 5.4,
-    "gustKt": 6.8,
-    "deg": 117,
+    "t": "2026-12-18T06:54",
+    "kt": 2.7,
+    "gustKt": 3.5,
+    "deg": 107,
     "dir": "ESE"
    }
   ]
