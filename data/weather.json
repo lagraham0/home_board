@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T11:00:25.981Z",
+ "updatedAt": "2026-12-19T12:00:40.174Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-19T06:30:39+00:00",
+   "forecastUpdated": "2026-12-19T10:19:41+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -20,7 +20,7 @@
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 36,
      "short": "Partly Cloudy",
      "detail": "Partly cloudy, with a low around 36. Southwest wind around 20 mph, with gusts as high as 35 mph.",
@@ -65,11 +65,6 @@
    "snow24hIn": 0,
    "snow72hIn": 6.4,
    "blocks": [
-    {
-     "start": "2026-12-19T06:00:00.000Z",
-     "end": "2026-12-19T12:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-19T12:00:00.000Z",
      "end": "2026-12-19T18:00:00.000Z",
@@ -128,6 +123,11 @@
     {
      "start": "2026-12-22T06:00:00.000Z",
      "end": "2026-12-22T12:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-22T12:00:00.000Z",
+     "end": "2026-12-22T18:00:00.000Z",
      "in": 0
     }
    ],
@@ -391,7 +391,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-19T06:30:39+00:00",
+   "forecastUpdated": "2026-12-19T11:30:34+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -406,10 +406,10 @@
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 37,
-     "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 37. Southwest wind 0 to 5 mph.",
+     "short": "Mostly Cloudy",
+     "detail": "Mostly cloudy, with a low around 37. Southwest wind around 5 mph.",
      "pop": 0
     },
     {
@@ -451,11 +451,6 @@
    "snow24hIn": 0,
    "snow72hIn": 11,
    "blocks": [
-    {
-     "start": "2026-12-19T06:00:00.000Z",
-     "end": "2026-12-19T12:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-19T12:00:00.000Z",
      "end": "2026-12-19T18:00:00.000Z",
@@ -514,6 +509,11 @@
     {
      "start": "2026-12-22T06:00:00.000Z",
      "end": "2026-12-22T12:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-22T12:00:00.000Z",
+     "end": "2026-12-22T18:00:00.000Z",
      "in": 0
     }
    ],
@@ -779,23 +779,19 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-18T20:49:00-08:00",
+  "marineUpdated": "2026-12-19T02:26:00-08:00",
   "marine": [
    {
+    "name": "Today",
+    "text": "NE wind around 5 kt. Patchy dense fog this morning."
+   },
+   {
     "name": "Tonight",
-    "text": "NE wind around 5 kt. Patchy dense fog late."
-   },
-   {
-    "name": "Sat",
-    "text": "NE wind around 5 kt. Patchy dense fog in the morning."
-   },
-   {
-    "name": "Sat Night",
-    "text": "NE wind around 5 kt, veering to SE after midnight. A slight chance of rain after midnight."
+    "text": "N wind around 5 kt, backing to SW after midnight."
    },
    {
     "name": "Sun",
-    "text": "S wind 15 to 20 kt, becoming SW 25 to 30 kt with gusts up to 40 kt in the afternoon. Rain."
+    "text": "S wind 20 to 25 kt, becoming SW 25 to 30 kt with gusts up to 40 kt in the afternoon. Rain in the afternoon."
    },
    {
     "name": "Sun Night",
@@ -803,7 +799,7 @@
    },
    {
     "name": "Mon",
-    "text": "NW wind 15 to 20 kt. A chance of rain in the morning."
+    "text": "W wind 15 to 20 kt. A chance of rain in the morning."
    },
    {
     "name": "Mon Night",
@@ -811,11 +807,11 @@
    },
    {
     "name": "Tue",
-    "text": "NW wind 5 to 10 kt."
+    "text": "NW wind 5 to 10 kt, easing to around 5 kt in the afternoon."
    },
    {
     "name": "Tue Night",
-    "text": "N wind 5 to 10 kt."
+    "text": "N wind around 5 kt."
    },
    {
     "name": "Wed",
@@ -823,7 +819,7 @@
    },
    {
     "name": "Wed Night",
-    "text": "E wind around 5 kt, rising to 5 to 10 kt after midnight."
+    "text": "E wind around 5 kt."
    }
   ],
   "gusts": [
@@ -1114,13 +1110,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-19T02:00:00-08:00",
-    "temp": 50,
-    "wind": "7 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-19T03:00:00-08:00",
     "temp": 50,
@@ -2205,6 +2194,13 @@
     "wind": "17 mph",
     "dir": "S",
     "short": "Light Rain Likely"
+   },
+   {
+    "t": "2026-12-25T14:00:00-08:00",
+    "temp": 56,
+    "wind": "17 mph",
+    "dir": "S",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [
@@ -3241,23 +3237,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T02:54",
-   "kt": 7.4,
-   "gustKt": 9.1,
-   "deg": 7,
+   "t": "2026-12-19T03:54",
+   "kt": 9.5,
+   "gustKt": 10.9,
+   "deg": 8,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T02:54",
-    "kt": 7.4,
-    "gustKt": 9.1,
-    "deg": 7,
+    "t": "2026-12-19T03:54",
+    "kt": 9.5,
+    "gustKt": 10.9,
+    "deg": 8,
     "dir": "N"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
