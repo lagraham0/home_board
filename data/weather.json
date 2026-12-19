@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T21:00:43.520Z",
+ "updatedAt": "2026-12-19T22:00:44.858Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -824,11 +824,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-19T19:00:00.000Z",
-    "end": "2026-12-19T21:00:00.000Z",
-    "kt": 9
-   },
-   {
     "start": "2026-12-19T21:00:00.000Z",
     "end": "2026-12-19T23:00:00.000Z",
     "kt": 8
@@ -1155,13 +1150,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-19T12:00:00-08:00",
-    "temp": 58,
-    "wind": "6 mph",
-    "dir": "N",
-    "short": "Partly Sunny"
-   },
    {
     "t": "2026-12-19T13:00:00-08:00",
     "temp": 59,
@@ -2246,6 +2234,13 @@
     "wind": "24 mph",
     "dir": "E",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2026-12-26T00:00:00-08:00",
+    "temp": 54,
+    "wind": "24 mph",
+    "dir": "E",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3282,26 +3277,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T12:54",
-   "kt": 9.7,
-   "gustKt": 11.5,
-   "deg": 5,
+   "t": "2026-12-19T13:54",
+   "kt": 10.3,
+   "gustKt": 11.7,
+   "deg": 7,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T12:54",
-    "kt": 9.7,
-    "gustKt": 11.5,
-    "deg": 5,
+    "t": "2026-12-19T13:54",
+    "kt": 10.3,
+    "gustKt": 11.7,
+    "deg": 7,
     "dir": "N"
    }
   ]
  },
  "errors": [
-  "Heavenly NWS forecast: 502 Bad Gateway for https://api.weather.gov/gridpoints/REV/37,81",
-  "Northstar NWS forecast: 502 Bad Gateway for https://api.weather.gov/gridpoints/REV/31,96/forecast"
+  "Heavenly SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=518:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-19%2000:00&endDate=2026-12-20%2023:59",
+  "Northstar SNOTEL: 504 Gateway Time-out for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-19%2000:00&endDate=2026-12-20%2023:59"
  ]
 }
