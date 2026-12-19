@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T13:00:25.823Z",
+ "updatedAt": "2026-12-19T14:00:33.776Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -148,17 +148,13 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-19T02:00:00-08:00",
-     "depthIn": 14,
-     "depthGain24In": 1,
+     "lastObs": "2026-12-19T05:00:00-08:00",
+     "depthIn": 13,
+     "depthGain24In": 0,
      "swe24In": 0,
      "lastSnowAt": "2026-12-05T10:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-12-12T02:00:00-08:00",
-       14
-      ],
       [
        "2026-12-12T05:00:00-08:00",
        14
@@ -382,6 +378,10 @@
       [
        "2026-12-19T02:00:00-08:00",
        14
+      ],
+      [
+       "2026-12-19T05:00:00-08:00",
+       13
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -534,17 +534,13 @@
      "station": "NRCS SNOTEL 809 Tahoe City Cross",
      "stationName": "Tahoe City Cross",
      "elevationFt": 6760,
-     "lastObs": "2026-12-19T02:00:00-08:00",
+     "lastObs": "2026-12-19T05:00:00-08:00",
      "depthIn": 5,
      "depthGain24In": 0,
      "swe24In": 0,
      "lastSnowAt": "2026-12-11T01:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-12-12T02:00:00-08:00",
-       6
-      ],
       [
        "2026-12-12T05:00:00-08:00",
        6
@@ -767,6 +763,10 @@
       ],
       [
        "2026-12-19T02:00:00-08:00",
+       5
+      ],
+      [
+       "2026-12-19T05:00:00-08:00",
        5
       ]
      ],
@@ -3237,26 +3237,27 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T04:54",
-   "kt": 10.3,
-   "gustKt": 11.5,
-   "deg": 2,
+   "t": "2026-12-19T05:54",
+   "kt": 9.5,
+   "gustKt": 10.9,
+   "deg": 4,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T04:54",
-    "kt": 10.3,
-    "gustKt": 11.5,
-    "deg": 2,
+    "t": "2026-12-19T05:54",
+    "kt": 9.5,
+    "gustKt": 10.9,
+    "deg": 4,
     "dir": "N"
    }
   ]
  },
  "errors": [
-  "Heavenly SNOTEL: fetch failed",
-  "Northstar SNOTEL: fetch failed"
+  "NWS sailing forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/MTR/83,107",
+  "Heavenly NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/37,81",
+  "Northstar NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/31,96"
  ]
 }
