@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:41:33.502Z",
+ "updatedAt": "2026-12-19T15:00:25.603Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -139,9 +139,9 @@
      "in24": 0,
      "in48": 0,
      "in7d": 0,
-     "baseIn": 19,
+     "baseIn": 18,
      "seasonIn": 60,
-     "updatedText": "Updated December 18, 2026 at 6:42 AM PST",
+     "updatedText": "Updated December 19, 2026 at 6:46 AM PST",
      "source": "skiheavenly.com snow report"
     },
     "snotel": {
@@ -823,11 +823,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-19T09:00:00.000Z",
-    "end": "2026-12-19T14:00:00.000Z",
-    "kt": 9
-   },
    {
     "start": "2026-12-19T14:00:00.000Z",
     "end": "2026-12-19T22:00:00.000Z",
@@ -3237,20 +3232,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T06:36",
-   "kt": 11.1,
-   "gustKt": 13.4,
-   "deg": 352,
+   "t": "2026-12-19T06:54",
+   "kt": 12.4,
+   "gustKt": 15.6,
+   "deg": 354,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T06:36",
-    "kt": 11.1,
-    "gustKt": 13.4,
-    "deg": 352,
+    "t": "2026-12-19T06:54",
+    "kt": 12.4,
+    "gustKt": 15.6,
+    "deg": 354,
     "dir": "N"
    }
   ]
