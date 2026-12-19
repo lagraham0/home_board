@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T12:00:40.174Z",
+ "updatedAt": "2026-12-19T13:00:25.823Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-19T10:19:41+00:00",
+   "forecastUpdated": "2026-12-19T11:30:34+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -1111,13 +1111,6 @@
   ],
   "hourly": [
    {
-    "t": "2026-12-19T03:00:00-08:00",
-    "temp": 50,
-    "wind": "7 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
-   {
     "t": "2026-12-19T04:00:00-08:00",
     "temp": 50,
     "wind": "7 mph",
@@ -2201,6 +2194,13 @@
     "wind": "17 mph",
     "dir": "S",
     "short": "Light Rain Likely"
+   },
+   {
+    "t": "2026-12-25T15:00:00-08:00",
+    "temp": 56,
+    "wind": "17 mph",
+    "dir": "S",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [
@@ -3237,20 +3237,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T03:54",
-   "kt": 9.5,
-   "gustKt": 10.9,
-   "deg": 8,
+   "t": "2026-12-19T04:54",
+   "kt": 10.3,
+   "gustKt": 11.5,
+   "deg": 2,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T03:54",
-    "kt": 9.5,
-    "gustKt": 10.9,
-    "deg": 8,
+    "t": "2026-12-19T04:54",
+    "kt": 10.3,
+    "gustKt": 11.5,
+    "deg": 2,
     "dir": "N"
    }
   ]
