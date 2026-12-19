@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:37:57.021Z",
+ "updatedAt": "2026-12-19T09:00:27.765Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -20,7 +20,7 @@
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 36,
      "short": "Partly Cloudy",
      "detail": "Partly cloudy, with a low around 36. Southwest wind around 20 mph, with gusts as high as 35 mph.",
@@ -406,10 +406,10 @@
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 37,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 37. Southwest wind 0 to 5 mph.",
+     "detail": "Partly cloudy, with a low around 37. Southwest wind around 5 mph.",
      "pop": 0
     },
     {
@@ -828,11 +828,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-19T07:00:00.000Z",
-    "end": "2026-12-19T08:00:00.000Z",
-    "kt": 9
-   },
-   {
     "start": "2026-12-19T08:00:00.000Z",
     "end": "2026-12-19T09:00:00.000Z",
     "kt": 10
@@ -1124,13 +1119,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-19T00:00:00-08:00",
-    "temp": 52,
-    "wind": "8 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-19T01:00:00-08:00",
     "temp": 51,
@@ -2215,6 +2203,13 @@
     "wind": "16 mph",
     "dir": "SSE",
     "short": "Light Rain Likely"
+   },
+   {
+    "t": "2026-12-25T12:00:00-08:00",
+    "temp": 54,
+    "wind": "16 mph",
+    "dir": "SSE",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [],
@@ -3245,20 +3240,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T00:30",
-   "kt": 11.5,
-   "gustKt": 13,
-   "deg": 349,
+   "t": "2026-12-19T00:54",
+   "kt": 8.8,
+   "gustKt": 11.7,
+   "deg": 355,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T00:30",
-    "kt": 11.5,
-    "gustKt": 13,
-    "deg": 349,
+    "t": "2026-12-19T00:54",
+    "kt": 8.8,
+    "gustKt": 11.7,
+    "deg": 355,
     "dir": "N"
    }
   ]
