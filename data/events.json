@@ -1,17 +1,8 @@
 {
- "updatedAt": "2026-12-19T09:00:27.765Z",
- "weekend": "Dec 18 - Dec 20, 2026",
+ "updatedAt": "2026-12-19T16:00:26.119Z",
+ "weekend": "Dec 19 - Dec 20, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
-  {
-   "url": "https://sf.funcheap.com/off-the-grid-fort-mason-holidays-night-market-december/",
-   "title": "Fort Mason Holiday Night Market: 90+ Food & Craft Vendors (December 2026)",
-   "start": "2026-12-18T17:00:00-08:00",
-   "end": "2026-12-18T22:00:00-08:00",
-   "venue": "Fort Mason Center",
-   "city": "San Francisco",
-   "price": "Free"
-  },
   {
    "url": "https://sf.funcheap.com/san-francisco-ocean-avenue-winter-wonderland-2026/",
    "title": "San Francisco Ocean Avenue Winter Wonderland 2026",
@@ -40,12 +31,21 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/decorate-sfs-summer-love-2027-rose-parade-float-100000-flowers-dec-1819/",
-   "title": "Help Decorate SF’s “Summer of Love” 2027 Rose Parade Float w/ 100,000 Flowers (Dec. 18-19)",
-   "start": "2026-12-18T11:00:00-08:00",
-   "end": "2026-12-18T17:00:00-08:00",
-   "venue": "Winter Walk",
-   "city": "Maiden Lane at Grant Street",
+   "url": "https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/",
+   "title": "“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ Vendors (Berkeley)",
+   "start": "2026-12-19T11:00:00-08:00",
+   "end": "2026-12-19T17:00:00-08:00",
+   "venue": "Tulipland",
+   "city": "Berkeley",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
+   "title": "Nights of Wonder 2026: “Home Alone” Outdoor Movie Night + Night Market Under the Redwoods (SF)",
+   "start": "2026-12-19T18:00:00-08:00",
+   "end": "2026-12-19T21:00:00-08:00",
+   "venue": "Transamerica Redwood Park",
+   "city": "San Francisco",
    "price": "Free"
   }
  ]
