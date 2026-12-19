@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-19T17:00:27.939Z",
+ "updatedAt": "2026-12-19T18:00:27.782Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-19T11:30:34+00:00",
+   "forecastUpdated": "2026-12-19T17:34:21+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -21,55 +21,50 @@
    "periods": [
     {
      "name": "Today",
-     "temp": 47,
+     "temp": 46,
      "short": "Partly Sunny",
-     "detail": "Partly sunny, with a high near 47. Southwest wind 25 to 30 mph, with gusts as high as 45 mph.",
+     "detail": "Partly sunny. High near 46, with temperatures falling to around 38 in the afternoon. West wind 25 to 30 mph, with gusts as high as 45 mph.",
      "pop": 0
     },
     {
      "name": "Tonight",
      "temp": 33,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 33. Southwest wind 30 to 50 mph, with gusts as high as 75 mph.",
-     "pop": 0
+     "detail": "Partly cloudy, with a low around 33. Southwest wind 30 to 50 mph, with gusts as high as 85 mph.",
+     "pop": 1
     },
     {
      "name": "Sunday",
      "temp": 42,
-     "short": "Partly Sunny then Snow",
-     "detail": "Snow after 1pm. Partly sunny. High near 42, with temperatures falling to around 31 in the afternoon. Southwest wind around 50 mph, with gusts as high as 80 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
+     "short": "Mostly Sunny then Snow",
+     "detail": "Snow after 1pm. Mostly sunny. High near 42, with temperatures falling to around 32 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 6 inches possible.",
      "pop": 100
     },
     {
      "name": "Sunday Night",
-     "temp": 18,
+     "temp": 19,
      "short": "Snow",
-     "detail": "Snow. Cloudy, with a low around 18. Southwest wind 40 to 60 mph, with gusts as high as 95 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
+     "detail": "Snow. Cloudy, with a low around 19. Southwest wind 40 to 65 mph, with gusts as high as 110 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
      "pop": 100
     },
     {
      "name": "Monday",
-     "temp": 20,
-     "short": "Light Snow Likely",
-     "detail": "Snow likely before 4pm. Partly sunny, with a high near 20. West wind 20 to 40 mph, with gusts as high as 65 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
-     "pop": 69
+     "temp": 21,
+     "short": "Light Snow",
+     "detail": "Snow. Mostly cloudy, with a high near 21. Southwest wind 25 to 40 mph, with gusts as high as 60 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
+     "pop": 79
     },
     {
      "name": "Monday Night",
-     "temp": 9,
-     "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 9. West wind around 20 mph, with gusts as high as 35 mph.",
-     "pop": 14
+     "temp": 8,
+     "short": "Slight Chance Light Snow then Partly Cloudy",
+     "detail": "A slight chance of snow before 10pm. Partly cloudy, with a low around 8. Southwest wind 25 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 20%.",
+     "pop": 18
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 6.4,
+   "snow72hIn": 8.1,
    "blocks": [
-    {
-     "start": "2026-12-19T12:00:00.000Z",
-     "end": "2026-12-19T18:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-19T18:00:00.000Z",
      "end": "2026-12-20T00:00:00.000Z",
@@ -98,22 +93,22 @@
     {
      "start": "2026-12-21T00:00:00.000Z",
      "end": "2026-12-21T06:00:00.000Z",
-     "in": 4.2
+     "in": 4.5
     },
     {
      "start": "2026-12-21T06:00:00.000Z",
      "end": "2026-12-21T12:00:00.000Z",
-     "in": 1.7
+     "in": 3
     },
     {
      "start": "2026-12-21T12:00:00.000Z",
      "end": "2026-12-21T18:00:00.000Z",
-     "in": 0.4
+     "in": 0
     },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
-     "in": 0.1
+     "in": 0.6
     },
     {
      "start": "2026-12-22T00:00:00.000Z",
@@ -128,6 +123,11 @@
     {
      "start": "2026-12-22T12:00:00.000Z",
      "end": "2026-12-22T18:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-22T18:00:00.000Z",
+     "end": "2026-12-23T00:00:00.000Z",
      "in": 0
     }
    ],
@@ -148,7 +148,7 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-19T08:00:00-08:00",
+     "lastObs": "2026-12-19T09:00:00-08:00",
      "depthIn": 13,
      "depthGain24In": 0,
      "swe24In": 0,
@@ -156,231 +156,231 @@
      "lookbackDays": 30,
      "depthSeries": [
       [
-       "2026-12-12T08:00:00-08:00",
+       "2026-12-12T09:00:00-08:00",
        14
       ],
       [
-       "2026-12-12T11:00:00-08:00",
+       "2026-12-12T12:00:00-08:00",
        14
       ],
       [
-       "2026-12-12T14:00:00-08:00",
+       "2026-12-12T15:00:00-08:00",
        14
       ],
       [
-       "2026-12-12T17:00:00-08:00",
+       "2026-12-12T18:00:00-08:00",
        14
       ],
       [
-       "2026-12-12T20:00:00-08:00",
+       "2026-12-12T21:00:00-08:00",
        14
       ],
       [
-       "2026-12-12T23:00:00-08:00",
+       "2026-12-13T00:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T02:00:00-08:00",
+       "2026-12-13T03:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T05:00:00-08:00",
+       "2026-12-13T06:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T08:00:00-08:00",
+       "2026-12-13T09:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T11:00:00-08:00",
+       "2026-12-13T12:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T14:00:00-08:00",
+       "2026-12-13T15:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T17:00:00-08:00",
+       "2026-12-13T18:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T20:00:00-08:00",
+       "2026-12-13T21:00:00-08:00",
        14
       ],
       [
-       "2026-12-13T23:00:00-08:00",
+       "2026-12-14T00:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T02:00:00-08:00",
+       "2026-12-14T03:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T05:00:00-08:00",
+       "2026-12-14T06:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T08:00:00-08:00",
+       "2026-12-14T09:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T11:00:00-08:00",
+       "2026-12-14T12:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T14:00:00-08:00",
+       "2026-12-14T15:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T17:00:00-08:00",
+       "2026-12-14T18:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T20:00:00-08:00",
+       "2026-12-14T21:00:00-08:00",
        14
       ],
       [
-       "2026-12-14T23:00:00-08:00",
+       "2026-12-15T00:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T02:00:00-08:00",
+       "2026-12-15T03:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T05:00:00-08:00",
+       "2026-12-15T06:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T08:00:00-08:00",
+       "2026-12-15T09:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T11:00:00-08:00",
+       "2026-12-15T12:00:00-08:00",
        13
       ],
       [
-       "2026-12-15T14:00:00-08:00",
+       "2026-12-15T15:00:00-08:00",
        13
       ],
       [
-       "2026-12-15T17:00:00-08:00",
+       "2026-12-15T18:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T20:00:00-08:00",
+       "2026-12-15T21:00:00-08:00",
        14
       ],
       [
-       "2026-12-15T23:00:00-08:00",
+       "2026-12-16T00:00:00-08:00",
        14
       ],
       [
-       "2026-12-16T02:00:00-08:00",
+       "2026-12-16T03:00:00-08:00",
        14
       ],
       [
-       "2026-12-16T05:00:00-08:00",
+       "2026-12-16T06:00:00-08:00",
        14
       ],
       [
-       "2026-12-16T08:00:00-08:00",
+       "2026-12-16T09:00:00-08:00",
        14
       ],
       [
-       "2026-12-16T11:00:00-08:00",
+       "2026-12-16T12:00:00-08:00",
        13
       ],
       [
-       "2026-12-16T14:00:00-08:00",
+       "2026-12-16T15:00:00-08:00",
        13
       ],
       [
-       "2026-12-16T17:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-16T20:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-16T23:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T02:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T05:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T08:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T11:00:00-08:00",
+       "2026-12-16T18:00:00-08:00",
        13
       ],
       [
-       "2026-12-17T14:00:00-08:00",
+       "2026-12-16T21:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T00:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T03:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T06:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T09:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T12:00:00-08:00",
        13
       ],
       [
-       "2026-12-17T17:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T20:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-17T23:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T02:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T05:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T08:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T11:00:00-08:00",
+       "2026-12-17T15:00:00-08:00",
        13
       ],
       [
-       "2026-12-18T14:00:00-08:00",
+       "2026-12-17T18:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-17T21:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T00:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T03:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T06:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T09:00:00-08:00",
        13
       ],
       [
-       "2026-12-18T17:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T20:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-18T23:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-19T02:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-19T05:00:00-08:00",
+       "2026-12-18T12:00:00-08:00",
        13
       ],
       [
-       "2026-12-19T08:00:00-08:00",
+       "2026-12-18T15:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T18:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-18T21:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-19T00:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-19T03:00:00-08:00",
+       13
+      ],
+      [
+       "2026-12-19T06:00:00-08:00",
+       13
+      ],
+      [
+       "2026-12-19T09:00:00-08:00",
        13
       ]
      ],
@@ -391,7 +391,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-19T11:30:34+00:00",
+   "forecastUpdated": "2026-12-19T17:34:21+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -407,55 +407,50 @@
    "periods": [
     {
      "name": "Today",
-     "temp": 52,
-     "short": "Partly Sunny",
-     "detail": "Partly sunny. High near 52, with temperatures falling to around 43 in the afternoon. Southwest wind 0 to 5 mph.",
+     "temp": 51,
+     "short": "Mostly Cloudy",
+     "detail": "Mostly cloudy. High near 51, with temperatures falling to around 42 in the afternoon. Southwest wind 0 to 5 mph.",
      "pop": 0
     },
     {
      "name": "Tonight",
-     "temp": 36,
+     "temp": 35,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 36. Southwest wind 0 to 20 mph, with gusts as high as 45 mph.",
-     "pop": 0
+     "detail": "Partly cloudy, with a low around 35. Southwest wind 0 to 20 mph, with gusts as high as 40 mph.",
+     "pop": 2
     },
     {
      "name": "Sunday",
-     "temp": 43,
-     "short": "Partly Sunny then Heavy Snow",
-     "detail": "Snow after 1pm. Partly sunny. High near 43, with temperatures falling to around 33 in the afternoon. Southwest wind 15 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+     "temp": 44,
+     "short": "Partly Sunny then Snow",
+     "detail": "Snow after 1pm. Partly sunny. High near 44, with temperatures falling to around 33 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 5 inches possible.",
      "pop": 100
     },
     {
      "name": "Sunday Night",
      "temp": 20,
      "short": "Heavy Snow",
-     "detail": "Snow. Cloudy, with a low around 20. Southwest wind 15 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 8 to 12 inches possible.",
+     "detail": "Snow. Cloudy, with a low around 20. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
      "pop": 100
     },
     {
      "name": "Monday",
-     "temp": 23,
+     "temp": 24,
      "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 23. West wind 5 to 15 mph, with gusts as high as 45 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
-     "pop": 81
+     "detail": "Snow. Mostly cloudy, with a high near 24. Southwest wind 5 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
+     "pop": 94
     },
     {
      "name": "Monday Night",
      "temp": 9,
      "short": "Slight Chance Light Snow then Partly Cloudy",
-     "detail": "A slight chance of snow before 10pm. Partly cloudy, with a low around 9. West wind 0 to 5 mph. Chance of precipitation is 20%.",
-     "pop": 20
+     "detail": "A slight chance of snow before 10pm. Partly cloudy, with a low around 9. West wind around 5 mph. Chance of precipitation is 20%.",
+     "pop": 18
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 11,
+   "snow72hIn": 8.9,
    "blocks": [
-    {
-     "start": "2026-12-19T12:00:00.000Z",
-     "end": "2026-12-19T18:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-19T18:00:00.000Z",
      "end": "2026-12-20T00:00:00.000Z",
@@ -484,22 +479,22 @@
     {
      "start": "2026-12-21T00:00:00.000Z",
      "end": "2026-12-21T06:00:00.000Z",
-     "in": 6.6
+     "in": 4.4
     },
     {
      "start": "2026-12-21T06:00:00.000Z",
      "end": "2026-12-21T12:00:00.000Z",
-     "in": 2.6
+     "in": 3.3
     },
     {
      "start": "2026-12-21T12:00:00.000Z",
      "end": "2026-12-21T18:00:00.000Z",
-     "in": 1.1
+     "in": 0.6
     },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
-     "in": 0.7
+     "in": 0.6
     },
     {
      "start": "2026-12-22T00:00:00.000Z",
@@ -514,6 +509,11 @@
     {
      "start": "2026-12-22T12:00:00.000Z",
      "end": "2026-12-22T18:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-22T18:00:00.000Z",
+     "end": "2026-12-23T00:00:00.000Z",
      "in": 0
     }
    ],
@@ -534,7 +534,7 @@
      "station": "NRCS SNOTEL 809 Tahoe City Cross",
      "stationName": "Tahoe City Cross",
      "elevationFt": 6760,
-     "lastObs": "2026-12-19T08:00:00-08:00",
+     "lastObs": "2026-12-19T09:00:00-08:00",
      "depthIn": 6,
      "depthGain24In": 1,
      "swe24In": 0,
@@ -542,231 +542,231 @@
      "lookbackDays": 30,
      "depthSeries": [
       [
-       "2026-12-12T08:00:00-08:00",
+       "2026-12-12T09:00:00-08:00",
        6
       ],
       [
-       "2026-12-12T11:00:00-08:00",
+       "2026-12-12T12:00:00-08:00",
        6
       ],
       [
-       "2026-12-12T14:00:00-08:00",
+       "2026-12-12T15:00:00-08:00",
        6
       ],
       [
-       "2026-12-12T17:00:00-08:00",
+       "2026-12-12T18:00:00-08:00",
        6
       ],
       [
-       "2026-12-12T20:00:00-08:00",
+       "2026-12-12T21:00:00-08:00",
        6
       ],
       [
-       "2026-12-12T23:00:00-08:00",
+       "2026-12-13T00:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T02:00:00-08:00",
+       "2026-12-13T03:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T05:00:00-08:00",
+       "2026-12-13T06:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T08:00:00-08:00",
+       "2026-12-13T09:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T11:00:00-08:00",
+       "2026-12-13T12:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T14:00:00-08:00",
+       "2026-12-13T15:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T17:00:00-08:00",
+       "2026-12-13T18:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T20:00:00-08:00",
+       "2026-12-13T21:00:00-08:00",
        6
       ],
       [
-       "2026-12-13T23:00:00-08:00",
+       "2026-12-14T00:00:00-08:00",
        6
       ],
       [
-       "2026-12-14T02:00:00-08:00",
+       "2026-12-14T03:00:00-08:00",
        6
       ],
       [
-       "2026-12-14T05:00:00-08:00",
+       "2026-12-14T06:00:00-08:00",
        6
       ],
       [
-       "2026-12-14T08:00:00-08:00",
+       "2026-12-14T09:00:00-08:00",
        6
       ],
       [
-       "2026-12-14T11:00:00-08:00",
+       "2026-12-14T12:00:00-08:00",
        6
       ],
       [
-       "2026-12-14T14:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-14T17:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-14T20:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-14T23:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-15T02:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-15T05:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-15T08:00:00-08:00",
-       6
-      ],
-      [
-       "2026-12-15T11:00:00-08:00",
+       "2026-12-14T15:00:00-08:00",
        5
       ],
       [
-       "2026-12-15T14:00:00-08:00",
+       "2026-12-14T18:00:00-08:00",
        6
       ],
       [
-       "2026-12-15T17:00:00-08:00",
+       "2026-12-14T21:00:00-08:00",
        6
       ],
       [
-       "2026-12-15T20:00:00-08:00",
+       "2026-12-15T00:00:00-08:00",
        6
       ],
       [
-       "2026-12-15T23:00:00-08:00",
+       "2026-12-15T03:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T02:00:00-08:00",
+       "2026-12-15T06:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T05:00:00-08:00",
+       "2026-12-15T09:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T08:00:00-08:00",
+       "2026-12-15T12:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T11:00:00-08:00",
+       "2026-12-15T15:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T14:00:00-08:00",
+       "2026-12-15T18:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-15T21:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T00:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T03:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T06:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T09:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T12:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-16T15:00:00-08:00",
        5
       ],
       [
-       "2026-12-16T17:00:00-08:00",
+       "2026-12-16T18:00:00-08:00",
+       5
+      ],
+      [
+       "2026-12-16T21:00:00-08:00",
        6
       ],
       [
-       "2026-12-16T20:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-16T23:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-17T02:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-17T05:00:00-08:00",
+       "2026-12-17T00:00:00-08:00",
        6
       ],
       [
-       "2026-12-17T08:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-17T11:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-17T14:00:00-08:00",
+       "2026-12-17T03:00:00-08:00",
        6
       ],
       [
-       "2026-12-17T17:00:00-08:00",
+       "2026-12-17T06:00:00-08:00",
        6
       ],
       [
-       "2026-12-17T20:00:00-08:00",
+       "2026-12-17T09:00:00-08:00",
        5
       ],
       [
-       "2026-12-17T23:00:00-08:00",
+       "2026-12-17T12:00:00-08:00",
        5
       ],
       [
-       "2026-12-18T02:00:00-08:00",
+       "2026-12-17T15:00:00-08:00",
+       5
+      ],
+      [
+       "2026-12-17T18:00:00-08:00",
        6
       ],
       [
-       "2026-12-18T05:00:00-08:00",
+       "2026-12-17T21:00:00-08:00",
        6
       ],
       [
-       "2026-12-18T08:00:00-08:00",
+       "2026-12-18T00:00:00-08:00",
        6
       ],
       [
-       "2026-12-18T11:00:00-08:00",
-       5
-      ],
-      [
-       "2026-12-18T14:00:00-08:00",
+       "2026-12-18T03:00:00-08:00",
        6
       ],
       [
-       "2026-12-18T17:00:00-08:00",
+       "2026-12-18T06:00:00-08:00",
        5
       ],
       [
-       "2026-12-18T20:00:00-08:00",
+       "2026-12-18T09:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-18T12:00:00-08:00",
        5
       ],
       [
-       "2026-12-18T23:00:00-08:00",
+       "2026-12-18T15:00:00-08:00",
        5
       ],
       [
-       "2026-12-19T02:00:00-08:00",
+       "2026-12-18T18:00:00-08:00",
        5
       ],
       [
-       "2026-12-19T05:00:00-08:00",
+       "2026-12-18T21:00:00-08:00",
        5
       ],
       [
-       "2026-12-19T08:00:00-08:00",
+       "2026-12-19T00:00:00-08:00",
+       5
+      ],
+      [
+       "2026-12-19T03:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-19T06:00:00-08:00",
+       6
+      ],
+      [
+       "2026-12-19T09:00:00-08:00",
        6
       ]
      ],
@@ -779,7 +779,7 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-19T02:26:00-08:00",
+  "marineUpdated": "2026-12-19T09:02:00-08:00",
   "marine": [
    {
     "name": "Today",
@@ -791,7 +791,7 @@
    },
    {
     "name": "Sun",
-    "text": "S wind 20 to 25 kt, becoming SW 25 to 30 kt with gusts up to 40 kt in the afternoon. Rain in the afternoon."
+    "text": "S wind 20 to 25 kt, becoming SW 25 to 35 kt with gusts up to 40 kt in the afternoon. Rain in the afternoon."
    },
    {
     "name": "Sun Night",
@@ -1105,13 +1105,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-19T08:00:00-08:00",
-    "temp": 50,
-    "wind": "8 mph",
-    "dir": "N",
-    "short": "Partly Sunny"
-   },
    {
     "t": "2026-12-19T09:00:00-08:00",
     "temp": 51,
@@ -2196,6 +2189,13 @@
     "wind": "15 mph",
     "dir": "E",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2026-12-25T20:00:00-08:00",
+    "temp": 54,
+    "wind": "12 mph",
+    "dir": "SE",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3232,20 +3232,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T08:54",
-   "kt": 11.7,
-   "gustKt": 13.4,
-   "deg": 4,
+   "t": "2026-12-19T09:54",
+   "kt": 9.3,
+   "gustKt": 12.1,
+   "deg": 359,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T08:54",
-    "kt": 11.7,
-    "gustKt": 13.4,
-    "deg": 4,
+    "t": "2026-12-19T09:54",
+    "kt": 9.3,
+    "gustKt": 12.1,
+    "deg": 359,
     "dir": "N"
    }
   ]
