@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T22:00:44.858Z",
+ "updatedAt": "2026-12-20T05:00:30.115Z",
  "weekend": "Dec 19 - Dec 20, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -31,21 +31,21 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/",
-   "title": "“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ Vendors (Berkeley)",
-   "start": "2026-12-19T11:00:00-08:00",
-   "end": "2026-12-19T17:00:00-08:00",
-   "venue": "Tulipland",
-   "city": "Berkeley",
-   "price": "Free"
-  },
-  {
    "url": "https://sf.funcheap.com/nights-of-wonder-2026-home-alone-outdoor-movie-night-night-market-under-the-redwoods-sf/",
    "title": "Nights of Wonder 2026: “Home Alone” Outdoor Movie Night + Night Market Under the Redwoods (SF)",
    "start": "2026-12-19T18:00:00-08:00",
    "end": "2026-12-19T21:00:00-08:00",
    "venue": "Transamerica Redwood Park",
    "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/tulipland-holiday-market-vintage-handmade-items-50-vendors-berkeley/",
+   "title": "“Tulipland” Holiday Market: Vintage & Handmade Items from 50+ Vendors (Berkeley)",
+   "start": "2026-12-19T11:00:00-08:00",
+   "end": "2026-12-19T17:00:00-08:00",
+   "venue": "Tulipland",
+   "city": "Berkeley",
    "price": "Free"
   }
  ]
