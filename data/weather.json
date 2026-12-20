@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T16:00:30.911Z",
+ "updatedAt": "2026-12-20T17:00:49.536Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-20T11:30:40+00:00",
+   "forecastUpdated": "2026-12-20T16:56:19+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -22,36 +22,36 @@
     {
      "name": "Today",
      "temp": 42,
-     "short": "Mostly Sunny then Snow",
-     "detail": "Snow after 4pm. Mostly sunny. High near 42, with temperatures falling to around 32 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
-     "pop": 96
+     "short": "Partly Sunny then Snow",
+     "detail": "Snow after 4pm. Partly sunny. High near 42, with temperatures falling to around 31 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "pop": 93
     },
     {
      "name": "Tonight",
-     "temp": 19,
-     "short": "Snow",
-     "detail": "Snow. Cloudy, with a low around 19. Southwest wind 40 to 65 mph, with gusts as high as 110 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
+     "temp": 18,
+     "short": "Heavy Snow",
+     "detail": "Snow. Cloudy, with a low around 18. Southwest wind 35 to 60 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 7 to 11 inches possible.",
      "pop": 100
     },
     {
      "name": "Monday",
      "temp": 21,
      "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 21. Southwest wind 25 to 40 mph, with gusts as high as 60 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
-     "pop": 85
+     "detail": "Snow. Mostly cloudy, with a high near 21. West wind 20 to 35 mph, with gusts as high as 55 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 2 inches possible.",
+     "pop": 79
     },
     {
      "name": "Monday Night",
-     "temp": 9,
-     "short": "Chance Light Snow then Partly Cloudy",
-     "detail": "A chance of snow before 10pm. Partly cloudy, with a low around 9. Southwest wind 25 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 30%.",
-     "pop": 26
+     "temp": 10,
+     "short": "Slight Chance Light Snow then Mostly Clear",
+     "detail": "A slight chance of snow before 7pm. Mostly clear, with a low around 10. West wind 20 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 20%.",
+     "pop": 21
     },
     {
      "name": "Tuesday",
-     "temp": 18,
+     "temp": 19,
      "short": "Sunny",
-     "detail": "Sunny, with a high near 18. Southwest wind 15 to 30 mph, with gusts as high as 45 mph.",
+     "detail": "Sunny, with a high near 19. West wind 20 to 25 mph, with gusts as high as 40 mph.",
      "pop": 0
     },
     {
@@ -62,8 +62,8 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 8.2,
-   "snow72hIn": 9,
+   "snow24hIn": 9.1,
+   "snow72hIn": 9.3,
    "blocks": [
     {
      "start": "2026-12-20T12:00:00.000Z",
@@ -78,7 +78,7 @@
     {
      "start": "2026-12-21T00:00:00.000Z",
      "end": "2026-12-21T06:00:00.000Z",
-     "in": 4.8
+     "in": 5.1
     },
     {
      "start": "2026-12-21T06:00:00.000Z",
@@ -88,12 +88,12 @@
     {
      "start": "2026-12-21T12:00:00.000Z",
      "end": "2026-12-21T18:00:00.000Z",
-     "in": 0.6
+     "in": 1.2
     },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
-     "in": 0.6
+     "in": 0
     },
     {
      "start": "2026-12-22T00:00:00.000Z",
@@ -391,7 +391,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-20T11:30:40+00:00",
+   "forecastUpdated": "2026-12-20T16:56:19+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -409,29 +409,29 @@
      "name": "Today",
      "temp": 43,
      "short": "Partly Sunny then Heavy Snow",
-     "detail": "Snow after 1pm. Partly sunny. High near 43, with temperatures falling to around 33 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+     "detail": "Snow after 1pm. Partly sunny. High near 43, with temperatures falling to around 32 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
      "pop": 100
     },
     {
      "name": "Tonight",
-     "temp": 20,
+     "temp": 19,
      "short": "Heavy Snow",
-     "detail": "Snow. Cloudy, with a low around 20. Southwest wind 15 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
+     "detail": "Snow. Mostly cloudy, with a low around 19. Southwest wind 15 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 8 to 12 inches possible.",
      "pop": 100
     },
     {
      "name": "Monday",
      "temp": 24,
      "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 24. Southwest wind 5 to 15 mph, with gusts as high as 45 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
-     "pop": 92
+     "detail": "Snow. Mostly cloudy, with a high near 24. Southwest wind 5 to 15 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 2 inches possible.",
+     "pop": 90
     },
     {
      "name": "Monday Night",
-     "temp": 9,
-     "short": "Chance Light Snow then Partly Cloudy",
-     "detail": "A chance of snow before 10pm. Partly cloudy, with a low around 9. West wind around 5 mph. Chance of precipitation is 30%.",
-     "pop": 27
+     "temp": 10,
+     "short": "Chance Light Snow then Mostly Clear",
+     "detail": "A chance of snow before 7pm. Mostly clear, with a low around 10. West wind around 5 mph. Chance of precipitation is 30%.",
+     "pop": 29
     },
     {
      "name": "Tuesday",
@@ -448,8 +448,8 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 10.7,
-   "snow72hIn": 12.3,
+   "snow24hIn": 9.8,
+   "snow72hIn": 10.5,
    "blocks": [
     {
      "start": "2026-12-20T12:00:00.000Z",
@@ -464,7 +464,7 @@
     {
      "start": "2026-12-21T00:00:00.000Z",
      "end": "2026-12-21T06:00:00.000Z",
-     "in": 7.2
+     "in": 6.3
     },
     {
      "start": "2026-12-21T06:00:00.000Z",
@@ -474,12 +474,12 @@
     {
      "start": "2026-12-21T12:00:00.000Z",
      "end": "2026-12-21T18:00:00.000Z",
-     "in": 1.2
+     "in": 0.9
     },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
-     "in": 1.2
+     "in": 0.6
     },
     {
      "start": "2026-12-22T00:00:00.000Z",
@@ -3277,23 +3277,27 @@
    }
   ],
   "obs": {
-   "t": "2026-12-20T07:54",
-   "kt": 2.1,
-   "gustKt": 2.7,
-   "deg": 166,
-   "dir": "SSE"
+   "t": "2026-12-20T08:54",
+   "kt": 0.4,
+   "gustKt": 1.4,
+   "deg": 213,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-20T07:54",
-    "kt": 2.1,
-    "gustKt": 2.7,
-    "deg": 166,
-    "dir": "SSE"
+    "t": "2026-12-20T08:54",
+    "kt": 0.4,
+    "gustKt": 1.4,
+    "deg": 213,
+    "dir": "SSW"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "NWS sailing forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?zone=PZZ530",
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
