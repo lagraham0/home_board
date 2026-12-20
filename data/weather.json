@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T06:00:27.389Z",
+ "updatedAt": "2026-12-20T07:00:41.361Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-20T05:54:24+00:00",
+   "forecastUpdated": "2026-12-20T06:30:32+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -62,7 +62,7 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 4.8,
+   "snow24hIn": 5.3,
    "snow72hIn": 9,
    "blocks": [
     {
@@ -391,7 +391,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-20T05:54:24+00:00",
+   "forecastUpdated": "2026-12-20T06:30:32+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -448,8 +448,8 @@
      "pop": 1
     }
    ],
-   "snow24hIn": 7.2,
-   "snow72hIn": 11.6,
+   "snow24hIn": 7.7,
+   "snow72hIn": 12.3,
    "blocks": [
     {
      "start": "2026-12-20T06:00:00.000Z",
@@ -474,17 +474,17 @@
     {
      "start": "2026-12-21T06:00:00.000Z",
      "end": "2026-12-21T12:00:00.000Z",
-     "in": 2.6
+     "in": 2.7
     },
     {
      "start": "2026-12-21T12:00:00.000Z",
      "end": "2026-12-21T18:00:00.000Z",
-     "in": 0.8
+     "in": 1.2
     },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
-     "in": 1
+     "in": 1.2
     },
     {
      "start": "2026-12-22T00:00:00.000Z",
@@ -827,11 +827,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-20T04:00:00.000Z",
-    "end": "2026-12-20T06:00:00.000Z",
-    "kt": 7
-   },
    {
     "start": "2026-12-20T06:00:00.000Z",
     "end": "2026-12-20T07:00:00.000Z",
@@ -3326,23 +3321,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-19T21:54",
-   "kt": 1.6,
-   "gustKt": 2.9,
-   "deg": 172,
-   "dir": "S"
+   "t": "2026-12-19T22:54",
+   "kt": 1.9,
+   "gustKt": 3.5,
+   "deg": 72,
+   "dir": "ENE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-19T21:54",
-    "kt": 1.6,
-    "gustKt": 2.9,
-    "deg": 172,
-    "dir": "S"
+    "t": "2026-12-19T22:54",
+    "kt": 1.9,
+    "gustKt": 3.5,
+    "deg": 72,
+    "dir": "ENE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
