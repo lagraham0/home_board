@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-20T12:00:29.888Z",
+ "updatedAt": "2026-12-20T13:00:41.585Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-20T07:39:43+00:00",
+   "forecastUpdated": "2026-12-20T11:30:40+00:00",
    "alerts": [
     {
      "event": "Winter Storm Warning",
@@ -23,7 +23,7 @@
      "name": "Overnight",
      "temp": 34,
      "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 34. Southwest wind 45 to 50 mph, with gusts as high as 85 mph.",
+     "detail": "Partly cloudy, with a low around 34. Southwest wind around 50 mph, with gusts as high as 85 mph.",
      "pop": 0
     },
     {
@@ -62,14 +62,9 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 7.3,
+   "snow24hIn": 7.9,
    "snow72hIn": 9,
    "blocks": [
-    {
-     "start": "2026-12-20T06:00:00.000Z",
-     "end": "2026-12-20T12:00:00.000Z",
-     "in": 0
-    },
     {
      "start": "2026-12-20T12:00:00.000Z",
      "end": "2026-12-20T18:00:00.000Z",
@@ -128,6 +123,11 @@
     {
      "start": "2026-12-23T06:00:00.000Z",
      "end": "2026-12-23T12:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2026-12-23T12:00:00.000Z",
+     "end": "2026-12-23T18:00:00.000Z",
      "in": 0
     }
    ],
@@ -448,7 +448,7 @@
      "pop": 1
     }
    ],
-   "snow24hIn": 9.9,
+   "snow24hIn": 10.1,
    "snow72hIn": 12.3,
    "blocks": [
     {
@@ -1160,13 +1160,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-20T03:00:00-08:00",
-    "temp": 52,
-    "wind": "5 mph",
-    "dir": "NNW",
-    "short": "Mostly Cloudy"
-   },
    {
     "t": "2026-12-20T04:00:00-08:00",
     "temp": 51,
@@ -2251,6 +2244,13 @@
     "wind": "35 mph",
     "dir": "SSW",
     "short": "Light Rain"
+   },
+   {
+    "t": "2026-12-26T15:00:00-08:00",
+    "temp": 59,
+    "wind": "35 mph",
+    "dir": "SSW",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3292,25 +3292,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-20T03:54",
-   "kt": 2.5,
-   "gustKt": 2.7,
-   "deg": 171,
+   "t": "2026-12-20T04:54",
+   "kt": 2.3,
+   "gustKt": 2.9,
+   "deg": 177,
    "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-20T03:54",
-    "kt": 2.5,
-    "gustKt": 2.7,
-    "deg": 171,
+    "t": "2026-12-20T04:54",
+    "kt": 2.3,
+    "gustKt": 2.9,
+    "deg": 177,
     "dir": "S"
    }
   ]
  },
  "errors": [
-  "Heavenly NWS forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?point=38.9405,-119.8974"
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
  ]
 }
