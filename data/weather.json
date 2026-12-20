@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:48:18.297Z",
+ "updatedAt": "2026-12-20T14:00:26.386Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -20,21 +20,14 @@
    ],
    "periods": [
     {
-     "name": "Overnight",
-     "temp": 34,
-     "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 34. Southwest wind around 50 mph, with gusts as high as 85 mph.",
-     "pop": 0
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "temp": 42,
      "short": "Mostly Sunny then Snow",
      "detail": "Snow after 4pm. Mostly sunny. High near 42, with temperatures falling to around 32 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 100%. New snow accumulation of 3 to 7 inches possible.",
      "pop": 96
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "temp": 19,
      "short": "Snow",
      "detail": "Snow. Cloudy, with a low around 19. Southwest wind 40 to 65 mph, with gusts as high as 110 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
@@ -59,6 +52,13 @@
      "temp": 18,
      "short": "Sunny",
      "detail": "Sunny, with a high near 18. Southwest wind 15 to 30 mph, with gusts as high as 45 mph.",
+     "pop": 0
+    },
+    {
+     "name": "Tuesday Night",
+     "temp": 8,
+     "short": "Mostly Clear",
+     "detail": "Mostly clear, with a low around 8. Southwest wind 20 to 25 mph, with gusts as high as 35 mph.",
      "pop": 0
     }
    ],
@@ -406,21 +406,14 @@
    ],
    "periods": [
     {
-     "name": "Overnight",
-     "temp": 36,
-     "short": "Partly Cloudy",
-     "detail": "Partly cloudy, with a low around 36. Southwest wind around 20 mph, with gusts as high as 30 mph.",
-     "pop": 1
-    },
-    {
-     "name": "Sunday",
+     "name": "Today",
      "temp": 43,
      "short": "Partly Sunny then Heavy Snow",
      "detail": "Snow after 1pm. Partly sunny. High near 43, with temperatures falling to around 33 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
      "pop": 100
     },
     {
-     "name": "Sunday Night",
+     "name": "Tonight",
      "temp": 20,
      "short": "Heavy Snow",
      "detail": "Snow. Cloudy, with a low around 20. Southwest wind 15 to 25 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
@@ -446,6 +439,13 @@
      "short": "Sunny",
      "detail": "Sunny, with a high near 25. Northwest wind 0 to 5 mph.",
      "pop": 1
+    },
+    {
+     "name": "Tuesday Night",
+     "temp": 10,
+     "short": "Mostly Clear",
+     "detail": "Mostly clear, with a low around 10. East wind around 0 mph.",
+     "pop": 0
     }
    ],
    "snow24hIn": 10.3,
@@ -824,11 +824,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-20T07:00:00.000Z",
-    "end": "2026-12-20T13:00:00.000Z",
-    "kt": 5
-   },
-   {
     "start": "2026-12-20T13:00:00.000Z",
     "end": "2026-12-20T14:00:00.000Z",
     "kt": 6
@@ -1160,13 +1155,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-20T05:00:00-08:00",
-    "temp": 52,
-    "wind": "5 mph",
-    "dir": "SW",
-    "short": "Cloudy"
-   },
    {
     "t": "2026-12-20T06:00:00-08:00",
     "temp": 53,
@@ -2251,6 +2239,13 @@
     "wind": "37 mph",
     "dir": "SW",
     "short": "Light Rain Likely"
+   },
+   {
+    "t": "2026-12-26T17:00:00-08:00",
+    "temp": 58,
+    "wind": "37 mph",
+    "dir": "SW",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [
@@ -3292,20 +3287,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-20T05:42",
-   "kt": 3.1,
-   "gustKt": 3.7,
-   "deg": 188,
+   "t": "2026-12-20T05:54",
+   "kt": 4.1,
+   "gustKt": 4.3,
+   "deg": 182,
    "dir": "S"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-20T05:42",
-    "kt": 3.1,
-    "gustKt": 3.7,
-    "deg": 188,
+    "t": "2026-12-20T05:54",
+    "kt": 4.1,
+    "gustKt": 4.3,
+    "deg": 182,
     "dir": "S"
    }
   ]
