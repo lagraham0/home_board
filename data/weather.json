@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T21:00:26.824Z",
+ "updatedAt": "2026-12-20T21:56:34.108Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -20,10 +20,10 @@
    ],
    "periods": [
     {
-     "name": "This Afternoon",
+     "name": "Today",
      "temp": 42,
-     "short": "Snow",
-     "detail": "Snow after 4pm. Mostly cloudy. High near 42, with temperatures falling to around 31 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "short": "Partly Sunny then Snow",
+     "detail": "Snow after 4pm. Partly sunny. High near 42, with temperatures falling to around 31 in the afternoon. Southwest wind 50 to 55 mph, with gusts as high as 95 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
      "pop": 93
     },
     {
@@ -448,7 +448,7 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 10.2,
+   "snow24hIn": 10.3,
    "snow72hIn": 10.6,
    "blocks": [
     {
@@ -1170,13 +1170,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-20T12:00:00-08:00",
-    "temp": 59,
-    "wind": "23 mph",
-    "dir": "SSW",
-    "short": "Chance Light Rain"
-   },
    {
     "t": "2026-12-20T13:00:00-08:00",
     "temp": 59,
@@ -2261,6 +2254,13 @@
     "wind": "31 mph",
     "dir": "SW",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2026-12-27T00:00:00-08:00",
+    "temp": 54,
+    "wind": "31 mph",
+    "dir": "SW",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3302,23 +3302,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-20T12:54",
-   "kt": 9.9,
-   "gustKt": 17.1,
-   "deg": 209,
+   "t": "2026-12-20T13:48",
+   "kt": 14,
+   "gustKt": 22,
+   "deg": 193,
    "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-20T12:54",
-    "kt": 9.9,
-    "gustKt": 17.1,
-    "deg": 209,
+    "t": "2026-12-20T13:48",
+    "kt": 14,
+    "gustKt": 22,
+    "deg": 193,
     "dir": "SSW"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
