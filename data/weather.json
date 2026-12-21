@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:00:33.463Z",
+ "updatedAt": "2026-12-21T16:00:27.791Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -17,9 +17,9 @@
     {
      "name": "Today",
      "temp": 19,
-     "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 19. West wind 20 to 35 mph, with gusts as high as 55 mph. Chance of precipitation is 80%. New snow accumulation of less than one inch possible.",
-     "pop": 83
+     "short": "Light Snow Likely",
+     "detail": "Snow likely. Partly sunny, with a high near 19. West wind 20 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "pop": 70
     },
     {
      "name": "Tonight",
@@ -57,8 +57,8 @@
      "pop": 2
     }
    ],
-   "snow24hIn": 0.3,
-   "snow72hIn": 0.3,
+   "snow24hIn": 0.2,
+   "snow72hIn": 0.2,
    "blocks": [
     {
      "start": "2026-12-21T12:00:00.000Z",
@@ -134,9 +134,9 @@
      "in24": 18,
      "in48": 18,
      "in7d": 18,
-     "baseIn": 18,
+     "baseIn": 38,
      "seasonIn": 78,
-     "updatedText": "Updated December 21, 2026 at 6:46 AM PST",
+     "updatedText": "Updated December 21, 2026 at 7:07 AM PST",
      "source": "skiheavenly.com snow report"
     },
     "snotel": {
@@ -399,8 +399,8 @@
      "name": "Today",
      "temp": 23,
      "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 23. West wind 5 to 10 mph, with gusts as high as 35 mph. Chance of precipitation is 90%. New snow accumulation of 1 to 3 inches possible.",
-     "pop": 85
+     "detail": "Snow. Mostly cloudy, with a high near 23. West wind 5 to 10 mph, with gusts as high as 30 mph. Chance of precipitation is 80%. New snow accumulation of 1 to 3 inches possible.",
+     "pop": 77
     },
     {
      "name": "Tonight",
@@ -438,8 +438,8 @@
      "pop": 2
     }
    ],
-   "snow24hIn": 1.5,
-   "snow72hIn": 1.5,
+   "snow24hIn": 1.3,
+   "snow72hIn": 1.3,
    "blocks": [
     {
      "start": "2026-12-21T12:00:00.000Z",
@@ -1145,27 +1145,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-21T05:00:00-08:00",
-    "temp": 49,
-    "wind": "15 mph",
-    "dir": "NW",
-    "short": "Light Rain"
-   },
-   {
-    "t": "2026-12-21T06:00:00-08:00",
-    "temp": 48,
-    "wind": "15 mph",
-    "dir": "WNW",
-    "short": "Light Rain Likely"
-   },
-   {
-    "t": "2026-12-21T07:00:00-08:00",
-    "temp": 49,
-    "wind": "14 mph",
-    "dir": "NW",
-    "short": "Chance Light Rain"
-   },
    {
     "t": "2026-12-21T08:00:00-08:00",
     "temp": 49,
@@ -2236,6 +2215,27 @@
     "wind": "8 mph",
     "dir": "ENE",
     "short": "Mostly Sunny"
+   },
+   {
+    "t": "2026-12-27T17:00:00-08:00",
+    "temp": 56,
+    "wind": "8 mph",
+    "dir": "ENE",
+    "short": "Mostly Sunny"
+   },
+   {
+    "t": "2026-12-27T18:00:00-08:00",
+    "temp": 56,
+    "wind": "8 mph",
+    "dir": "ENE",
+    "short": "Partly Cloudy"
+   },
+   {
+    "t": "2026-12-27T19:00:00-08:00",
+    "temp": 55,
+    "wind": "9 mph",
+    "dir": "ENE",
+    "short": "Mostly Cloudy"
    }
   ],
   "alerts": [
@@ -3282,25 +3282,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-21T06:54",
-   "kt": 5.3,
-   "gustKt": 8.9,
-   "deg": 321,
+   "t": "2026-12-21T07:54",
+   "kt": 8,
+   "gustKt": 11.7,
+   "deg": 317,
    "dir": "NW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-21T06:54",
-    "kt": 5.3,
-    "gustKt": 8.9,
-    "deg": 321,
+    "t": "2026-12-21T07:54",
+    "kt": 8,
+    "gustKt": 11.7,
+    "deg": 317,
     "dir": "NW"
    }
   ]
  },
  "errors": [
-  "NWS sailing forecast: 502 Bad Gateway for https://api.weather.gov/alerts/active?zone=PZZ530"
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
  ]
 }
