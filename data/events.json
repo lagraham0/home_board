@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-21T07:00:28.298Z",
- "weekend": "Dec 20 - Dec 20, 2026",
+ "updatedAt": "2026-12-21T13:00:29.779Z",
+ "weekend": "Dec 25 - Dec 27, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
-   "url": "https://sf.funcheap.com/very-merry-valencia-free-snowy-holiday-weekend-in-the-mission-dec-19-20/",
-   "title": "Very Merry Valencia: Free Snowy Holiday Weekend in the Mission (Dec. 19-20)",
-   "start": "2026-12-20T12:00:00-08:00",
-   "end": "2026-12-20T20:00:00-08:00",
-   "venue": "Valencia Street Corridor (Very Snowy Wonderland at 17th & Valencia)",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-7/",
+   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-8/",
    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-   "start": "2026-12-20T11:00:00-08:00",
-   "end": "2026-12-20T20:00:00-08:00",
+   "start": "2026-12-26T11:00:00-08:00",
+   "end": "2026-12-26T19:00:00-08:00",
    "venue": "Maiden Lane, Union Square",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/nights-of-wonder-2026-sf-playhouse-rent-night-market-under-the-redwoods-sf/",
-   "title": "Nights of Wonder 2026: SF Playhouse “Rent” + Night Market Under the Redwoods (SF)",
-   "start": "2026-12-20T18:00:00-08:00",
-   "end": "2026-12-20T21:00:00-08:00",
+   "url": "https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/",
+   "title": "Nights of Wonder 2026: Christmas “Grinch” Outdoor Movie + Night Market Under the Redwoods (SF)",
+   "start": "2026-12-25T18:00:00-08:00",
+   "end": "2026-12-25T21:00:00-08:00",
    "venue": "Transamerica Redwood Park",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/35th-annual-candlelight-christmas-concert-mission-dolores-basilica/",
-   "title": "35th Annual Candlelight Christmas Concert (Mission Dolores Basilica)",
-   "start": "2026-12-20T17:00:00-08:00",
-   "end": "2026-12-20T19:00:00-08:00",
-   "venue": "Mission Dolores Basilica",
+   "url": "https://sf.funcheap.com/free-admission-christmas-day-san-francisco-botanical-garden/",
+   "title": "Free Admission Day for Christmas at San Francisco Botanical Garden (2026)",
+   "start": "2026-12-25T07:30:00-08:00",
+   "end": "2026-12-25T16:00:00-08:00",
+   "venue": "San Francisco Botanical Garden",
    "city": "San Francisco",
-   "price": "$23"
+   "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
-   "title": "Sucka Flea Lower Haight Holiday Market",
-   "start": "2026-12-20T11:00:00-08:00",
-   "end": "2026-12-20T17:00:00-08:00",
-   "venue": "Peacock Lounge",
+   "url": "https://sf.funcheap.com/sfs-2026-union-squares-great-holiday-tree-dazzles/",
+   "title": "SF’s 2026 Union Square’s Great Holiday Tree Dazzles (Christmas Day)",
+   "start": "2026-12-25T18:00:00-08:00",
+   "end": "2026-12-25T22:00:00-08:00",
+   "venue": "Union Square Park",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27-2/",
+   "title": "Nights of Wonder 2026: SF’s Free Holiday Market Under the Redwoods (Dec. 10-27)",
+   "start": "2026-12-26T18:00:00-08:00",
+   "end": "2026-12-26T21:00:00-08:00",
+   "venue": "Transamerica Redwood Park",
    "city": "San Francisco",
    "price": "Free"
   }
