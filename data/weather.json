@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:00:29.409Z",
+ "updatedAt": "2026-12-21T18:14:22.519Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -12,7 +12,7 @@
      "name": "Today",
      "temp": 19,
      "short": "Light Snow Likely",
-     "detail": "Snow likely. Partly sunny, with a high near 19. West wind 20 to 30 mph, with gusts as high as 45 mph. Chance of precipitation is 70%. New snow accumulation of less than one inch possible.",
+     "detail": "Snow likely. Partly sunny, with a high near 19. West wind around 20 mph, with gusts as high as 35 mph. Chance of precipitation is 70%.",
      "pop": 70
     },
     {
@@ -2399,83 +2399,7 @@
      "ft": -0.8
     }
    ],
-   "currents": [
-    {
-     "t": "2026-12-26T02:54",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-26T05:04",
-     "type": "ebb",
-     "kt": 1.2
-    },
-    {
-     "t": "2026-12-26T07:32",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-26T10:53",
-     "type": "flood",
-     "kt": 2.6
-    },
-    {
-     "t": "2026-12-26T13:36",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-26T16:46",
-     "type": "ebb",
-     "kt": 3
-    },
-    {
-     "t": "2026-12-26T21:05",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-27T00:13",
-     "type": "flood",
-     "kt": 3.1
-    },
-    {
-     "t": "2026-12-27T03:40",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-27T05:54",
-     "type": "ebb",
-     "kt": 1.3
-    },
-    {
-     "t": "2026-12-27T08:34",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-27T11:47",
-     "type": "flood",
-     "kt": 2.4
-    },
-    {
-     "t": "2026-12-27T14:32",
-     "type": "slack",
-     "kt": 0
-    },
-    {
-     "t": "2026-12-27T17:41",
-     "type": "ebb",
-     "kt": 2.7
-    },
-    {
-     "t": "2026-12-27T21:49",
-     "type": "slack",
-     "kt": 0
-    }
-   ],
+   "currents": [],
    "tideHourly": [
     {
      "t": "2026-12-26T00:00",
@@ -3270,21 +3194,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-21T09:54",
-   "kt": 5.3,
-   "gustKt": 9.5,
-   "deg": 290,
-   "dir": "WNW"
+   "t": "2026-12-21T10:06",
+   "kt": 5.8,
+   "gustKt": 8,
+   "deg": 275,
+   "dir": "W"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-21T09:54",
-    "kt": 5.3,
-    "gustKt": 9.5,
-    "deg": 290,
-    "dir": "WNW"
+    "t": "2026-12-21T10:06",
+    "kt": 5.8,
+    "gustKt": 8,
+    "deg": 275,
+    "dir": "W"
    }
   ]
  },
