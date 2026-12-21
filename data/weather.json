@@ -1,18 +1,12 @@
 {
- "updatedAt": "2026-12-21T17:00:50.923Z",
+ "updatedAt": "2026-12-21T18:00:29.409Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
    "forecastUpdated": "2026-12-21T11:30:42+00:00",
-   "alerts": [
-    {
-     "event": "Winter Storm Warning",
-     "headline": "Winter Storm Warning issued December 21 at 3:55AM PST until December 21 at 10:00AM PST by NWS Reno NV",
-     "ends": "2026-12-21T10:00:00-08:00"
-    }
-   ],
+   "alerts": [],
    "periods": [
     {
      "name": "Today",
@@ -57,14 +51,9 @@
      "pop": 2
     }
    ],
-   "snow24hIn": 0.1,
-   "snow72hIn": 0.1,
+   "snow24hIn": 0,
+   "snow72hIn": 0,
    "blocks": [
-    {
-     "start": "2026-12-21T12:00:00.000Z",
-     "end": "2026-12-21T18:00:00.000Z",
-     "in": 0.6
-    },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
@@ -124,6 +113,11 @@
      "start": "2026-12-24T12:00:00.000Z",
      "end": "2026-12-24T18:00:00.000Z",
      "in": 0
+    },
+    {
+     "start": "2026-12-24T18:00:00.000Z",
+     "end": "2026-12-25T00:00:00.000Z",
+     "in": 0
     }
    ],
    "id": "heavenly",
@@ -143,17 +137,13 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-21T06:00:00-08:00",
-     "depthIn": 24,
-     "depthGain24In": 11,
-     "swe24In": 1.4,
-     "lastSnowAt": "2026-12-21T06:00:00-08:00",
+     "lastObs": "2026-12-21T09:00:00-08:00",
+     "depthIn": 26,
+     "depthGain24In": 13,
+     "swe24In": 1.5,
+     "lastSnowAt": "2026-12-21T08:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-12-14T06:00:00-08:00",
-       14
-      ],
       [
        "2026-12-14T09:00:00-08:00",
        14
@@ -377,6 +367,10 @@
       [
        "2026-12-21T06:00:00-08:00",
        24
+      ],
+      [
+       "2026-12-21T09:00:00-08:00",
+       26
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -387,13 +381,7 @@
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
    "forecastUpdated": "2026-12-21T11:30:42+00:00",
-   "alerts": [
-    {
-     "event": "Winter Storm Warning",
-     "headline": "Winter Storm Warning issued December 21 at 3:55AM PST until December 21 at 10:00AM PST by NWS Reno NV",
-     "ends": "2026-12-21T10:00:00-08:00"
-    }
-   ],
+   "alerts": [],
    "periods": [
     {
      "name": "Today",
@@ -438,14 +426,9 @@
      "pop": 2
     }
    ],
-   "snow24hIn": 1.1,
-   "snow72hIn": 1.1,
+   "snow24hIn": 0.9,
+   "snow72hIn": 0.9,
    "blocks": [
-    {
-     "start": "2026-12-21T12:00:00.000Z",
-     "end": "2026-12-21T18:00:00.000Z",
-     "in": 1.2
-    },
     {
      "start": "2026-12-21T18:00:00.000Z",
      "end": "2026-12-22T00:00:00.000Z",
@@ -505,6 +488,11 @@
      "start": "2026-12-24T12:00:00.000Z",
      "end": "2026-12-24T18:00:00.000Z",
      "in": 0
+    },
+    {
+     "start": "2026-12-24T18:00:00.000Z",
+     "end": "2026-12-25T00:00:00.000Z",
+     "in": 0
     }
    ],
    "id": "northstar",
@@ -524,17 +512,13 @@
      "station": "NRCS SNOTEL 809 Tahoe City Cross",
      "stationName": "Tahoe City Cross",
      "elevationFt": 6760,
-     "lastObs": "2026-12-21T06:00:00-08:00",
-     "depthIn": 15,
-     "depthGain24In": 10,
+     "lastObs": "2026-12-21T09:00:00-08:00",
+     "depthIn": 16,
+     "depthGain24In": 11,
      "swe24In": 1.1,
      "lastSnowAt": "2026-12-21T06:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
-      [
-       "2026-12-14T06:00:00-08:00",
-       6
-      ],
       [
        "2026-12-14T09:00:00-08:00",
        6
@@ -758,6 +742,10 @@
       [
        "2026-12-21T06:00:00-08:00",
        15
+      ],
+      [
+       "2026-12-21T09:00:00-08:00",
+       16
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -1145,20 +1133,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-21T08:00:00-08:00",
-    "temp": 49,
-    "wind": "14 mph",
-    "dir": "NW",
-    "short": "Chance Light Rain"
-   },
-   {
-    "t": "2026-12-21T09:00:00-08:00",
-    "temp": 50,
-    "wind": "14 mph",
-    "dir": "NW",
-    "short": "Chance Light Rain"
-   },
    {
     "t": "2026-12-21T10:00:00-08:00",
     "temp": 51,
@@ -2236,6 +2210,20 @@
     "wind": "9 mph",
     "dir": "ENE",
     "short": "Mostly Cloudy"
+   },
+   {
+    "t": "2026-12-27T20:00:00-08:00",
+    "temp": 54,
+    "wind": "9 mph",
+    "dir": "E",
+    "short": "Mostly Cloudy"
+   },
+   {
+    "t": "2026-12-27T21:00:00-08:00",
+    "temp": 53,
+    "wind": "9 mph",
+    "dir": "E",
+    "short": "Mostly Cloudy"
    }
   ],
   "alerts": [
@@ -3282,26 +3270,23 @@
    }
   ],
   "obs": {
-   "t": "2026-12-21T08:54",
-   "kt": 2.9,
-   "gustKt": 4.3,
-   "deg": 211,
-   "dir": "SSW"
+   "t": "2026-12-21T09:54",
+   "kt": 5.3,
+   "gustKt": 9.5,
+   "deg": 290,
+   "dir": "WNW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-21T08:54",
-    "kt": 2.9,
-    "gustKt": 4.3,
-    "deg": 211,
-    "dir": "SSW"
+    "t": "2026-12-21T09:54",
+    "kt": 5.3,
+    "gustKt": 9.5,
+    "deg": 290,
+    "dir": "WNW"
    }
   ]
  },
- "errors": [
-  "Heavenly SNOTEL: fetch failed",
-  "Northstar SNOTEL: fetch failed"
- ]
+ "errors": []
 }
