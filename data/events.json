@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:00:38.443Z",
+ "updatedAt": "2026-12-21T01:00:26.971Z",
  "weekend": "Dec 20 - Dec 20, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -40,13 +40,13 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20-3/",
-   "title": "“Elf” Live in Concert with SF Symphony (Dec. 18-20)",
-   "start": "2026-12-20T14:00:00-08:00",
+   "url": "https://sf.funcheap.com/sucka-flea-haight-holiday-market/",
+   "title": "Sucka Flea Lower Haight Holiday Market",
+   "start": "2026-12-20T11:00:00-08:00",
    "end": "2026-12-20T17:00:00-08:00",
-   "venue": "Davies Symphony Hall",
+   "venue": "Peacock Lounge",
    "city": "San Francisco",
-   "price": "$54.50"
+   "price": "Free"
   }
  ]
 }
