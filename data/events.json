@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:00:27.660Z",
+ "updatedAt": "2026-12-22T22:00:29.567Z",
  "weekend": "Dec 25 - Dec 27, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -13,20 +13,20 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/free-admission-christmas-day-san-francisco-botanical-garden/",
-   "title": "Free Admission Day for Christmas at San Francisco Botanical Garden (2026)",
-   "start": "2026-12-25T07:30:00-08:00",
-   "end": "2026-12-25T16:00:00-08:00",
-   "venue": "San Francisco Botanical Garden",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
    "url": "https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/",
    "title": "Nights of Wonder 2026: Christmas “Grinch” Outdoor Movie + Night Market Under the Redwoods (SF)",
    "start": "2026-12-25T18:00:00-08:00",
    "end": "2026-12-25T21:00:00-08:00",
    "venue": "Transamerica Redwood Park",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-admission-christmas-day-san-francisco-botanical-garden/",
+   "title": "Free Admission Day for Christmas at San Francisco Botanical Garden (2026)",
+   "start": "2026-12-25T07:30:00-08:00",
+   "end": "2026-12-25T16:00:00-08:00",
+   "venue": "San Francisco Botanical Garden",
    "city": "San Francisco",
    "price": "Free"
   },
