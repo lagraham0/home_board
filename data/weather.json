@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T21:36:52.305Z",
+ "updatedAt": "2026-12-23T22:00:27.280Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -22,8 +22,8 @@
     {
      "name": "This Afternoon",
      "temp": 26,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 26. Southwest wind 15 to 20 mph.",
+     "short": "Mostly Sunny",
+     "detail": "Mostly sunny, with a high near 26. West wind 15 to 20 mph.",
      "pop": 0
     },
     {
@@ -63,7 +63,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 5.8,
+   "snow72hIn": 6,
    "blocks": [
     {
      "start": "2026-12-23T18:00:00.000Z",
@@ -406,7 +406,7 @@
    ],
    "periods": [
     {
-     "name": "Today",
+     "name": "This Afternoon",
      "temp": 36,
      "short": "Mostly Sunny",
      "detail": "Mostly sunny, with a high near 36. Southwest wind around 0 mph.",
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 9,
+   "snow72hIn": 9.3,
    "blocks": [
     {
      "start": "2026-12-23T18:00:00.000Z",
@@ -1125,13 +1125,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-23T13:00:00-08:00",
-    "temp": 52,
-    "wind": "7 mph",
-    "dir": "ENE",
-    "short": "Mostly Sunny"
-   },
    {
     "t": "2026-12-23T14:00:00-08:00",
     "temp": 53,
@@ -2216,6 +2209,13 @@
     "wind": "37 mph",
     "dir": "S",
     "short": "Rain"
+   },
+   {
+    "t": "2026-12-30T01:00:00-08:00",
+    "temp": 57,
+    "wind": "36 mph",
+    "dir": "SSW",
+    "short": "Rain"
    }
   ],
   "alerts": [],
@@ -3256,20 +3256,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-23T13:30",
-   "kt": 8,
-   "gustKt": 9.1,
-   "deg": 32,
+   "t": "2026-12-23T13:54",
+   "kt": 5,
+   "gustKt": 6.2,
+   "deg": 31,
    "dir": "NNE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-23T13:30",
-    "kt": 8,
-    "gustKt": 9.1,
-    "deg": 32,
+    "t": "2026-12-23T13:54",
+    "kt": 5,
+    "gustKt": 6.2,
+    "deg": 31,
     "dir": "NNE"
    }
   ]
