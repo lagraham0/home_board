@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:46:32.146Z",
+ "updatedAt": "2026-12-23T02:00:36.533Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -14,13 +14,6 @@
     }
    ],
    "periods": [
-    {
-     "name": "This Afternoon",
-     "temp": 18,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 18. North wind around 20 mph, with gusts as high as 30 mph.",
-     "pop": 0
-    },
     {
      "name": "Tonight",
      "temp": 9,
@@ -54,6 +47,13 @@
      "temp": 24,
      "short": "Snow",
      "detail": "Snow. Mostly cloudy, with a low around 24. Southwest wind 50 to 55 mph, with gusts as high as 85 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "pop": 86
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 28,
+     "short": "Snow",
+     "detail": "Snow. Partly sunny, with a high near 28. Southwest wind 5 to 50 mph, with gusts as high as 80 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible.",
      "pop": 86
     }
    ],
@@ -396,13 +396,6 @@
    ],
    "periods": [
     {
-     "name": "This Afternoon",
-     "temp": 25,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 25. North wind around 0 mph.",
-     "pop": 0
-    },
-    {
      "name": "Tonight",
      "temp": 10,
      "short": "Mostly Clear",
@@ -436,6 +429,13 @@
      "short": "Snow",
      "detail": "Snow. Mostly cloudy, with a low around 25. Southwest wind 15 to 20 mph, with gusts as high as 55 mph. Chance of precipitation is 90%. New snow accumulation of 7 to 11 inches possible.",
      "pop": 90
+    },
+    {
+     "name": "Christmas Day",
+     "temp": 34,
+     "short": "Snow",
+     "detail": "Snow. Partly sunny, with a high near 34. Southwest wind 0 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 8 inches possible.",
+     "pop": 88
     }
    ],
    "snow24hIn": 0,
@@ -817,11 +817,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-23T00:00:00.000Z",
-    "end": "2026-12-23T01:00:00.000Z",
-    "kt": 10
-   },
    {
     "start": "2026-12-23T01:00:00.000Z",
     "end": "2026-12-23T02:00:00.000Z",
@@ -3225,23 +3220,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-22T17:36",
-   "kt": 3.1,
-   "gustKt": 3.5,
-   "deg": 179,
-   "dir": "S"
+   "t": "2026-12-22T17:54",
+   "kt": 0.8,
+   "gustKt": 1.9,
+   "deg": 160,
+   "dir": "SSE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-22T17:36",
-    "kt": 3.1,
-    "gustKt": 3.5,
-    "deg": 179,
-    "dir": "S"
+    "t": "2026-12-22T17:54",
+    "kt": 0.8,
+    "gustKt": 1.9,
+    "deg": 160,
+    "dir": "SSE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
