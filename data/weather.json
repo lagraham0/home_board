@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:00:50.361Z",
+ "updatedAt": "2026-12-24T21:00:34.530Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -28,7 +28,7 @@
      "name": "This Afternoon",
      "temp": 32,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 32. Southwest wind 40 to 50 mph, with gusts as high as 75 mph.",
+     "detail": "Mostly sunny, with a high near 32. Southwest wind 45 to 50 mph, with gusts as high as 75 mph.",
      "pop": 0
     },
     {
@@ -419,7 +419,7 @@
      "name": "This Afternoon",
      "temp": 36,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny. High near 36, with temperatures falling to around 28 in the afternoon. Southwest wind 10 to 15 mph, with gusts as high as 30 mph.",
+     "detail": "Mostly sunny. High near 36, with temperatures falling to around 28 in the afternoon. Southwest wind around 15 mph, with gusts as high as 30 mph.",
      "pop": 1
     },
     {
@@ -834,11 +834,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-24T19:00:00.000Z",
-    "end": "2026-12-24T20:00:00.000Z",
-    "kt": 14
-   },
-   {
     "start": "2026-12-24T20:00:00.000Z",
     "end": "2026-12-24T21:00:00.000Z",
     "kt": 16
@@ -1180,20 +1175,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-24T11:00:00-08:00",
-    "temp": 55,
-    "wind": "10 mph",
-    "dir": "S",
-    "short": "Mostly Cloudy"
-   },
-   {
-    "t": "2026-12-24T12:00:00-08:00",
-    "temp": 56,
-    "wind": "13 mph",
-    "dir": "S",
-    "short": "Mostly Cloudy"
-   },
    {
     "t": "2026-12-24T13:00:00-08:00",
     "temp": 57,
@@ -2271,6 +2252,20 @@
     "wind": "30 mph",
     "dir": "SSW",
     "short": "Light Rain"
+   },
+   {
+    "t": "2026-12-30T23:00:00-08:00",
+    "temp": 58,
+    "wind": "30 mph",
+    "dir": "SSW",
+    "short": "Light Rain"
+   },
+   {
+    "t": "2026-12-31T00:00:00-08:00",
+    "temp": 57,
+    "wind": "30 mph",
+    "dir": "SSW",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3327,23 +3322,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-24T11:54",
-   "kt": 4.7,
-   "gustKt": 6.2,
-   "deg": 40,
-   "dir": "NE"
+   "t": "2026-12-24T12:54",
+   "kt": 4.9,
+   "gustKt": 6,
+   "deg": 62,
+   "dir": "ENE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-24T11:54",
-    "kt": 4.7,
-    "gustKt": 6.2,
-    "deg": 40,
-    "dir": "NE"
+    "t": "2026-12-24T12:54",
+    "kt": 4.9,
+    "gustKt": 6,
+    "deg": 62,
+    "dir": "ENE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
