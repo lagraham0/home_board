@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T22:00:28.680Z",
+ "updatedAt": "2026-12-24T22:12:47.210Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -419,7 +419,7 @@
      "name": "This Afternoon",
      "temp": 36,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny. High near 36, with temperatures falling to around 28 in the afternoon. Southwest wind around 15 mph, with gusts as high as 30 mph.",
+     "detail": "Mostly sunny. High near 36, with temperatures falling to around 28 in the afternoon. Southwest wind 10 to 15 mph, with gusts as high as 30 mph.",
      "pop": 1
     },
     {
@@ -1170,6 +1170,13 @@
    }
   ],
   "hourly": [
+   {
+    "t": "2026-12-24T13:00:00-08:00",
+    "temp": 57,
+    "wind": "14 mph",
+    "dir": "S",
+    "short": "Mostly Cloudy"
+   },
    {
     "t": "2026-12-24T14:00:00-08:00",
     "temp": 58,
@@ -2254,13 +2261,6 @@
     "wind": "30 mph",
     "dir": "SSW",
     "short": "Light Rain"
-   },
-   {
-    "t": "2026-12-31T01:00:00-08:00",
-    "temp": 56,
-    "wind": "25 mph",
-    "dir": "SSW",
-    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3317,20 +3317,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-24T13:54",
-   "kt": 4.7,
-   "gustKt": 6.6,
-   "deg": 110,
+   "t": "2026-12-24T14:06",
+   "kt": 7.2,
+   "gustKt": 8.8,
+   "deg": 115,
    "dir": "ESE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-24T13:54",
-    "kt": 4.7,
-    "gustKt": 6.6,
-    "deg": 110,
+    "t": "2026-12-24T14:06",
+    "kt": 7.2,
+    "gustKt": 8.8,
+    "deg": 115,
     "dir": "ESE"
    }
   ]
