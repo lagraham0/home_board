@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T01:56:34.006Z",
+ "updatedAt": "2026-12-24T02:00:28.084Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -19,13 +19,6 @@
     }
    ],
    "periods": [
-    {
-     "name": "This Afternoon",
-     "temp": 26,
-     "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 26. West wind around 20 mph.",
-     "pop": 0
-    },
     {
      "name": "Tonight",
      "temp": 22,
@@ -60,6 +53,13 @@
      "short": "Partly Cloudy then Chance Light Snow",
      "detail": "A chance of snow after 4am. Partly cloudy, with a low around 19. Southwest wind 10 to 50 mph, with gusts as high as 75 mph. Chance of precipitation is 50%. New snow accumulation of less than one inch possible.",
      "pop": 47
+    },
+    {
+     "name": "Saturday",
+     "temp": 31,
+     "short": "Snow",
+     "detail": "Snow. Mostly cloudy, with a high near 31. Southwest wind 15 to 60 mph, with gusts as high as 90 mph. Chance of precipitation is 90%. New snow accumulation of 5 to 9 inches possible.",
+     "pop": 90
     }
    ],
    "snow24hIn": 0,
@@ -408,8 +408,8 @@
     {
      "name": "This Afternoon",
      "temp": 36,
-     "short": "Partly Sunny",
-     "detail": "Partly sunny, with a high near 36. Southwest wind around 0 mph.",
+     "short": "Mostly Sunny",
+     "detail": "Mostly sunny, with a high near 36. Southwest wind around 0 mph.",
      "pop": 0
     },
     {
@@ -3256,21 +3256,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-23T17:48",
+   "t": "2026-12-23T17:54",
    "kt": 8.9,
-   "gustKt": 11.5,
-   "deg": 346,
-   "dir": "NNW"
+   "gustKt": 10.9,
+   "deg": 356,
+   "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-23T17:48",
+    "t": "2026-12-23T17:54",
     "kt": 8.9,
-    "gustKt": 11.5,
-    "deg": 346,
-    "dir": "NNW"
+    "gustKt": 10.9,
+    "deg": 356,
+    "dir": "N"
    }
   ]
  },
