@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:52:08.867Z",
+ "updatedAt": "2026-12-25T17:00:27.170Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -67,8 +67,8 @@
      "pop": 2
     }
    ],
-   "snow24hIn": 0.9,
-   "snow72hIn": 7.6,
+   "snow24hIn": 0.8,
+   "snow72hIn": 7.5,
    "blocks": [
     {
      "start": "2026-12-25T12:00:00.000Z",
@@ -458,8 +458,8 @@
      "pop": 4
     }
    ],
-   "snow24hIn": 2.6,
-   "snow72hIn": 13.8,
+   "snow24hIn": 2.5,
+   "snow72hIn": 13.7,
    "blocks": [
     {
      "start": "2026-12-25T12:00:00.000Z",
@@ -789,11 +789,11 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-25T02:16:00-08:00",
+  "marineUpdated": "2026-12-25T08:48:00-08:00",
   "marine": [
    {
     "name": "Today",
-    "text": "E wind 5 to 10 kt."
+    "text": "E wind 5 to 10 kt with gusts up to 30 kt."
    },
    {
     "name": "Tonight",
@@ -833,11 +833,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-25T15:00:00.000Z",
-    "end": "2026-12-25T16:00:00.000Z",
-    "kt": 8
-   },
    {
     "start": "2026-12-25T16:00:00.000Z",
     "end": "2026-12-25T17:00:00.000Z",
@@ -1140,13 +1135,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-25T08:00:00-08:00",
-    "temp": 53,
-    "wind": "7 mph",
-    "dir": "NE",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-25T09:00:00-08:00",
     "temp": 53,
@@ -2231,23 +2219,25 @@
     "wind": "32 mph",
     "dir": "SSW",
     "short": "Light Rain"
+   },
+   {
+    "t": "2026-12-31T20:00:00-08:00",
+    "temp": 56,
+    "wind": "32 mph",
+    "dir": "SSW",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
-   {
-    "event": "Gale Warning",
-    "headline": "Gale Warning issued December 25 at 8:43AM PST until December 26 at 9:00AM PST by NWS San Francisco CA",
-    "ends": "2026-12-26T09:00:00-08:00"
-   },
    {
     "event": "Small Craft Advisory",
     "headline": "Small Craft Advisory issued December 25 at 8:43AM PST until December 26 at 3:00AM PST by NWS San Francisco CA",
     "ends": "2026-12-26T03:00:00-08:00"
    },
    {
-    "event": "Marine Weather Statement",
-    "headline": "Marine Weather Statement issued December 23 at 8:11PM PST by NWS San Francisco CA",
-    "ends": "2026-12-25T09:00:00-08:00"
+    "event": "Gale Warning",
+    "headline": "Gale Warning issued December 25 at 8:43AM PST until December 26 at 9:00AM PST by NWS San Francisco CA",
+    "ends": "2026-12-26T09:00:00-08:00"
    }
   ],
   "windStation": "NOAA 9414290 San Francisco",
@@ -3287,21 +3277,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-25T08:42",
-   "kt": 3.3,
-   "gustKt": 3.7,
-   "deg": 95,
-   "dir": "E"
+   "t": "2026-12-25T08:54",
+   "kt": 3.9,
+   "gustKt": 5.6,
+   "deg": 111,
+   "dir": "ESE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-25T08:42",
-    "kt": 3.3,
-    "gustKt": 3.7,
-    "deg": 95,
-    "dir": "E"
+    "t": "2026-12-25T08:54",
+    "kt": 3.9,
+    "gustKt": 5.6,
+    "deg": 111,
+    "dir": "ESE"
    }
   ]
  },
