@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T20:00:27.972Z",
+ "updatedAt": "2026-12-25T21:00:40.054Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -22,8 +22,8 @@
     {
      "name": "Christmas Day",
      "temp": 25,
-     "short": "Sunny",
-     "detail": "Sunny, with a high near 25. Southwest wind 10 to 30 mph, with gusts as high as 50 mph.",
+     "short": "Mostly Sunny",
+     "detail": "Mostly sunny, with a high near 25. Southwest wind 10 to 20 mph, with gusts as high as 35 mph.",
      "pop": 0
     },
     {
@@ -62,7 +62,7 @@
      "pop": 5
     }
    ],
-   "snow24hIn": 2.2,
+   "snow24hIn": 3.2,
    "snow72hIn": 8.7,
    "blocks": [
     {
@@ -409,7 +409,7 @@
      "name": "Christmas Day",
      "temp": 31,
      "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 31. Southwest wind 0 to 5 mph, with gusts as high as 20 mph.",
+     "detail": "Mostly sunny, with a high near 31. Southwest wind 0 to 5 mph.",
      "pop": 2
     },
     {
@@ -448,8 +448,8 @@
      "pop": 7
     }
    ],
-   "snow24hIn": 3.9,
-   "snow72hIn": 11,
+   "snow24hIn": 5.1,
+   "snow72hIn": 11.1,
    "blocks": [
     {
      "start": "2026-12-25T18:00:00.000Z",
@@ -1160,13 +1160,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-25T11:00:00-08:00",
-    "temp": 55,
-    "wind": "7 mph",
-    "dir": "E",
-    "short": "Sunny"
-   },
    {
     "t": "2026-12-25T12:00:00-08:00",
     "temp": 56,
@@ -2251,6 +2244,13 @@
     "wind": "28 mph",
     "dir": "S",
     "short": "Light Rain"
+   },
+   {
+    "t": "2026-12-31T23:00:00-08:00",
+    "temp": 55,
+    "wind": "28 mph",
+    "dir": "S",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3302,23 +3302,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-25T11:54",
-   "kt": 11.3,
-   "gustKt": 12.6,
-   "deg": 348,
-   "dir": "NNW"
+   "t": "2026-12-25T12:54",
+   "kt": 11.9,
+   "gustKt": 13,
+   "deg": 357,
+   "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-25T11:54",
-    "kt": 11.3,
-    "gustKt": 12.6,
-    "deg": 348,
-    "dir": "NNW"
+    "t": "2026-12-25T12:54",
+    "kt": 11.9,
+    "gustKt": 13,
+    "deg": 357,
+    "dir": "N"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
