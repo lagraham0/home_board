@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T22:00:28.244Z",
+ "updatedAt": "2026-12-25T22:12:07.562Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -62,7 +62,7 @@
      "pop": 5
     }
    ],
-   "snow24hIn": 4.1,
+   "snow24hIn": 4.3,
    "snow72hIn": 8.7,
    "blocks": [
     {
@@ -448,8 +448,8 @@
      "pop": 7
     }
    ],
-   "snow24hIn": 6.3,
-   "snow72hIn": 11.1,
+   "snow24hIn": 6.5,
+   "snow72hIn": 11.2,
    "blocks": [
     {
      "start": "2026-12-25T18:00:00.000Z",
@@ -779,35 +779,31 @@
   "place": "Golden Gate Bridge",
   "gridpoint": "MTR 83,107",
   "marineZone": "PZZ530 San Francisco Bay",
-  "marineUpdated": "2026-12-25T08:48:00-08:00",
+  "marineUpdated": "2026-12-25T14:03:00-08:00",
   "marine": [
    {
-    "name": "Today",
-    "text": "E wind 5 to 10 kt with gusts up to 30 kt."
-   },
-   {
     "name": "Tonight",
-    "text": "E wind 10 to 15 kt, becoming S 20 to 25 kt with gusts up to 35 kt after midnight. A chance of showers in the evening, then rain after midnight."
+    "text": "E wind 10 to 15 kt, becoming SE 15 to 20 kt after midnight, then becoming S 20 to 25 kt with gusts up to 35 kt late. A chance of rain late this evening and overnight."
    },
    {
     "name": "Sat",
-    "text": "S wind 25 to 30 kt with gusts up to 40 kt, becoming W 15 to 20 kt in the afternoon. Rain with a slight chance of tstms in the morning, then a chance of rain in the afternoon."
+    "text": "S wind 25 to 30 kt with gusts up to 40 kt, veering to W 20 to 25 kt in the afternoon. A slight chance of tstms in the morning. Rain."
    },
    {
     "name": "Sat Night",
-    "text": "W wind around 5 kt, veering to NE after midnight."
+    "text": "NW wind around 5 kt, veering to NE around 5 kt after midnight."
    },
    {
     "name": "Sun",
-    "text": "NE wind 5 to 10 kt, becoming E 10 to 15 kt in the afternoon."
+    "text": "NE wind 10 to 15 kt."
    },
    {
     "name": "Sun Night",
-    "text": "E wind 10 to 15 kt. Rain likely after midnight."
+    "text": "E wind 5 to 10 kt, rising to 15 to 20 kt after midnight. Rain after midnight."
    },
    {
     "name": "Mon",
-    "text": "SE wind 15 to 20 kt, easing to 10 to 15 kt in the afternoon. Rain."
+    "text": "S wind 15 to 20 kt. Rain."
    },
    {
     "name": "Mon Night",
@@ -815,11 +811,19 @@
    },
    {
     "name": "Tue",
-    "text": "S wind 20 to 25 kt, rising to 25 to 30 kt in the afternoon. Rain."
+    "text": "SE wind 15 to 20 kt, becoming S 25 to 30 kt in the afternoon. Rain likely in the morning, then rain in the afternoon."
    },
    {
     "name": "Tue Night",
-    "text": "S wind 25 to 35 kt. Rain. Winds and waves higher in and near tstms."
+    "text": "S wind 25 to 35 kt. Rain."
+   },
+   {
+    "name": "Wed",
+    "text": "SW wind 25 to 30 kt. Rain."
+   },
+   {
+    "name": "Wed Night",
+    "text": "SW wind 25 to 30 kt, backing to S 20 to 25 kt after midnight. Rain. Winds and waves higher in and near tstms."
    }
   ],
   "gusts": [
@@ -1155,13 +1159,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-25T13:00:00-08:00",
-    "temp": 56,
-    "wind": "8 mph",
-    "dir": "ENE",
-    "short": "Mostly Sunny"
-   },
    {
     "t": "2026-12-25T14:00:00-08:00",
     "temp": 57,
@@ -2246,18 +2243,25 @@
     "wind": "28 mph",
     "dir": "S",
     "short": "Light Rain"
+   },
+   {
+    "t": "2027-01-01T01:00:00-08:00",
+    "temp": 54,
+    "wind": "23 mph",
+    "dir": "S",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
    {
-    "event": "Gale Warning",
-    "headline": "Gale Warning issued December 25 at 8:43AM PST until December 26 at 9:00AM PST by NWS San Francisco CA",
-    "ends": "2026-12-26T09:00:00-08:00"
+    "event": "Small Craft Advisory",
+    "headline": "Small Craft Advisory issued December 25 at 2:03PM PST until December 26 at 3:00AM PST by NWS San Francisco CA",
+    "ends": "2026-12-26T03:00:00-08:00"
    },
    {
-    "event": "Small Craft Advisory",
-    "headline": "Small Craft Advisory issued December 25 at 8:43AM PST until December 26 at 3:00AM PST by NWS San Francisco CA",
-    "ends": "2026-12-26T03:00:00-08:00"
+    "event": "Gale Warning",
+    "headline": "Gale Warning issued December 25 at 2:03PM PST until December 26 at 9:00AM PST by NWS San Francisco CA",
+    "ends": "2026-12-26T09:00:00-08:00"
    }
   ],
   "windStation": "NOAA 9414290 San Francisco",
@@ -3297,20 +3301,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-25T13:54",
-   "kt": 13.8,
-   "gustKt": 17.7,
-   "deg": 351,
+   "t": "2026-12-25T14:06",
+   "kt": 14.4,
+   "gustKt": 16.5,
+   "deg": 2,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-25T13:54",
-    "kt": 13.8,
-    "gustKt": 17.7,
-    "deg": 351,
+    "t": "2026-12-25T14:06",
+    "kt": 14.4,
+    "gustKt": 16.5,
+    "deg": 2,
     "dir": "N"
    }
   ]
