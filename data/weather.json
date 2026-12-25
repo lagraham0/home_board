@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T02:46:46.211Z",
+ "updatedAt": "2026-12-25T03:00:47.060Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -409,7 +409,7 @@
      "name": "Tonight",
      "temp": 26,
      "short": "Snow",
-     "detail": "Snow after 10pm. Mostly cloudy, with a low around 26. Southwest wind 15 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "detail": "Snow after 10pm. Mostly cloudy, with a low around 26. Southwest wind 20 to 25 mph, with gusts as high as 40 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
      "pop": 92
     },
     {
@@ -827,11 +827,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-25T01:00:00.000Z",
-    "end": "2026-12-25T02:00:00.000Z",
-    "kt": 27
-   },
    {
     "start": "2026-12-25T02:00:00.000Z",
     "end": "2026-12-25T03:00:00.000Z",
@@ -3291,23 +3286,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-24T00:00",
-   "kt": 8.8,
-   "gustKt": 11.5,
-   "deg": 351,
-   "dir": "N"
+   "t": "2026-12-24T18:54",
+   "kt": 6.4,
+   "gustKt": 8.2,
+   "deg": 153,
+   "dir": "SSE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-24T00:00",
-    "kt": 8.8,
-    "gustKt": 11.5,
-    "deg": 351,
-    "dir": "N"
+    "t": "2026-12-24T18:54",
+    "kt": 6.4,
+    "gustKt": 8.2,
+    "deg": 153,
+    "dir": "SSE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
