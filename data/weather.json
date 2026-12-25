@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:32:35.029Z",
+ "updatedAt": "2026-12-25T10:00:25.576Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -8,22 +8,22 @@
    "forecastUpdated": "2026-12-25T06:30:37+00:00",
    "alerts": [
     {
-     "event": "Winter Weather Advisory",
-     "headline": "Winter Weather Advisory issued December 24 at 10:54AM PST until December 25 at 10:00AM PST by NWS Reno NV",
-     "ends": "2026-12-25T10:00:00-08:00"
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 25 at 1:44AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+     "ends": "2026-12-26T22:00:00-08:00"
     },
     {
-     "event": "Winter Storm Warning",
-     "headline": "Winter Storm Warning issued December 24 at 10:54AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-     "ends": "2026-12-26T22:00:00-08:00"
+     "event": "Winter Weather Advisory",
+     "headline": "Winter Weather Advisory issued December 25 at 1:44AM PST until December 25 at 10:00AM PST by NWS Reno NV",
+     "ends": "2026-12-25T10:00:00-08:00"
     }
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 24,
-     "short": "Mostly Cloudy then Heavy Snow",
-     "detail": "Snow after 1am. Mostly cloudy, with a low around 24. Southwest wind 55 to 60 mph, with gusts as high as 90 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "short": "Heavy Snow",
+     "detail": "Snow. Mostly cloudy, with a low around 24. Southwest wind 55 to 60 mph, with gusts as high as 90 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
      "pop": 92
     },
     {
@@ -62,8 +62,8 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 4.3,
-   "snow72hIn": 11.8,
+   "snow24hIn": 4.2,
+   "snow72hIn": 11.7,
    "blocks": [
     {
      "start": "2026-12-25T06:00:00.000Z",
@@ -394,22 +394,22 @@
    "forecastUpdated": "2026-12-25T06:30:37+00:00",
    "alerts": [
     {
-     "event": "Winter Weather Advisory",
-     "headline": "Winter Weather Advisory issued December 24 at 10:54AM PST until December 25 at 10:00AM PST by NWS Reno NV",
-     "ends": "2026-12-25T10:00:00-08:00"
+     "event": "Winter Storm Warning",
+     "headline": "Winter Storm Warning issued December 25 at 1:44AM PST until December 26 at 10:00PM PST by NWS Reno NV",
+     "ends": "2026-12-26T22:00:00-08:00"
     },
     {
-     "event": "Winter Storm Warning",
-     "headline": "Winter Storm Warning issued December 24 at 10:54AM PST until December 26 at 10:00PM PST by NWS Reno NV",
-     "ends": "2026-12-26T22:00:00-08:00"
+     "event": "Winter Weather Advisory",
+     "headline": "Winter Weather Advisory issued December 25 at 1:44AM PST until December 25 at 10:00AM PST by NWS Reno NV",
+     "ends": "2026-12-25T10:00:00-08:00"
     }
    ],
    "periods": [
     {
-     "name": "Tonight",
+     "name": "Overnight",
      "temp": 26,
      "short": "Heavy Snow",
-     "detail": "Snow. Mostly cloudy, with a low around 26. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
+     "detail": "Snow. Cloudy, with a low around 26. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
      "pop": 95
     },
     {
@@ -448,8 +448,8 @@
      "pop": 0
     }
    ],
-   "snow24hIn": 4.5,
-   "snow72hIn": 17.6,
+   "snow24hIn": 4.3,
+   "snow72hIn": 17.4,
    "blocks": [
     {
      "start": "2026-12-25T06:00:00.000Z",
@@ -827,11 +827,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-25T08:00:00.000Z",
-    "end": "2026-12-25T09:00:00.000Z",
-    "kt": 29
-   },
    {
     "start": "2026-12-25T09:00:00.000Z",
     "end": "2026-12-25T10:00:00.000Z",
@@ -3321,20 +3316,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-25T01:24",
-   "kt": 11.9,
-   "gustKt": 20,
-   "deg": 203,
+   "t": "2026-12-25T01:54",
+   "kt": 5.8,
+   "gustKt": 11.1,
+   "deg": 209,
    "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-25T01:24",
-    "kt": 11.9,
-    "gustKt": 20,
-    "deg": 203,
+    "t": "2026-12-25T01:54",
+    "kt": 5.8,
+    "gustKt": 11.1,
+    "deg": 209,
     "dir": "SSW"
    }
   ]
