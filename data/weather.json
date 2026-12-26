@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:55:06.772Z",
+ "updatedAt": "2026-12-26T16:00:29.420Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -23,7 +23,7 @@
      "name": "Today",
      "temp": 29,
      "short": "Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 29. Southwest wind 50 to 55 mph, with gusts as high as 110 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
+     "detail": "Snow after 7am. Mostly cloudy, with a high near 29. Southwest wind 45 to 55 mph, with gusts as high as 110 mph. Chance of precipitation is 100%. New snow accumulation of 4 to 8 inches possible.",
      "pop": 98
     },
     {
@@ -823,11 +823,6 @@
    }
   ],
   "gusts": [
-   {
-    "start": "2026-12-26T14:00:00.000Z",
-    "end": "2026-12-26T15:00:00.000Z",
-    "kt": 35
-   },
    {
     "start": "2026-12-26T15:00:00.000Z",
     "end": "2026-12-26T18:00:00.000Z",
@@ -3257,20 +3252,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-26T07:48",
-   "kt": 8.2,
+   "t": "2026-12-26T07:54",
+   "kt": 8.4,
    "gustKt": 12.8,
-   "deg": 128,
+   "deg": 138,
    "dir": "SE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-26T07:48",
-    "kt": 8.2,
+    "t": "2026-12-26T07:54",
+    "kt": 8.4,
     "gustKt": 12.8,
-    "deg": 128,
+    "deg": 138,
     "dir": "SE"
    }
   ]
