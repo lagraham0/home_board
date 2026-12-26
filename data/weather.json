@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:39:12.381Z",
+ "updatedAt": "2026-12-26T03:00:27.260Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -62,8 +62,8 @@
      "pop": 83
     }
    ],
-   "snow24hIn": 7.1,
-   "snow72hIn": 9.3,
+   "snow24hIn": 7.3,
+   "snow72hIn": 9.4,
    "blocks": [
     {
      "start": "2026-12-26T00:00:00.000Z",
@@ -409,7 +409,7 @@
      "name": "Tonight",
      "temp": 22,
      "short": "Mostly Cloudy then Chance Light Snow",
-     "detail": "A chance of snow after 4am. Mostly cloudy, with a low around 22. South wind 0 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
+     "detail": "A chance of snow after 4am. Mostly cloudy, with a low around 22. South wind 5 to 20 mph, with gusts as high as 35 mph. Chance of precipitation is 40%. New snow accumulation of 1 to 2 inches possible.",
      "pop": 38
     },
     {
@@ -448,8 +448,8 @@
      "pop": 90
     }
    ],
-   "snow24hIn": 9.6,
-   "snow72hIn": 12.1,
+   "snow24hIn": 9.8,
+   "snow72hIn": 12.2,
    "blocks": [
     {
      "start": "2026-12-26T00:00:00.000Z",
@@ -828,11 +828,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-26T01:00:00.000Z",
-    "end": "2026-12-26T02:00:00.000Z",
-    "kt": 13
-   },
-   {
     "start": "2026-12-26T02:00:00.000Z",
     "end": "2026-12-26T04:00:00.000Z",
     "kt": 14
@@ -1144,13 +1139,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-25T18:00:00-08:00",
-    "temp": 55,
-    "wind": "10 mph",
-    "dir": "E",
-    "short": "Mostly Cloudy"
-   },
    {
     "t": "2026-12-25T19:00:00-08:00",
     "temp": 53,
@@ -2235,6 +2223,13 @@
     "wind": "20 mph",
     "dir": "S",
     "short": "Light Rain"
+   },
+   {
+    "t": "2027-01-01T06:00:00-08:00",
+    "temp": 52,
+    "wind": "20 mph",
+    "dir": "S",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3286,20 +3281,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-25T18:30",
-   "kt": 12.4,
-   "gustKt": 15.6,
-   "deg": 354,
+   "t": "2026-12-25T18:54",
+   "kt": 14,
+   "gustKt": 16.5,
+   "deg": 353,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-25T18:30",
-    "kt": 12.4,
-    "gustKt": 15.6,
-    "deg": 354,
+    "t": "2026-12-25T18:54",
+    "kt": 14,
+    "gustKt": 16.5,
+    "deg": 353,
     "dir": "N"
    }
   ]
