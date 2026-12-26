@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-26T08:00:30.191Z",
- "weekend": "Dec 25 - Dec 27, 2026",
+ "updatedAt": "2026-12-26T15:00:39.737Z",
+ "weekend": "Dec 26 - Dec 27, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
@@ -8,24 +8,6 @@
    "title": "Nights of Wonder 2026: SF’s Free Holiday Market Under the Redwoods (Dec. 10-27)",
    "start": "2026-12-26T18:00:00-08:00",
    "end": "2026-12-26T21:00:00-08:00",
-   "venue": "Transamerica Redwood Park",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/free-admission-christmas-day-san-francisco-botanical-garden/",
-   "title": "Free Admission Day for Christmas at San Francisco Botanical Garden (2026)",
-   "start": "2026-12-25T07:30:00-08:00",
-   "end": "2026-12-25T16:00:00-08:00",
-   "venue": "San Francisco Botanical Garden",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/",
-   "title": "Nights of Wonder 2026: Christmas “Grinch” Outdoor Movie + Night Market Under the Redwoods (SF)",
-   "start": "2026-12-25T18:00:00-08:00",
-   "end": "2026-12-25T21:00:00-08:00",
    "venue": "Transamerica Redwood Park",
    "city": "San Francisco",
    "price": "Free"
@@ -40,12 +22,30 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/",
-   "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-Jan. 2)",
-   "start": "2026-12-25T10:00:00-08:00",
-   "end": "2026-12-25T20:00:00-08:00",
-   "venue": "The Westin St. Francis",
-   "city": "335 Powell Street San Francisco",
+   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-final-day/",
+   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Final Day)",
+   "start": "2026-12-27T11:00:00-08:00",
+   "end": "2026-12-27T20:00:00-08:00",
+   "venue": "Maiden Lane, Union Square",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-salesforce-park-dec-2630/",
+   "title": "Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec. 26-30)",
+   "start": "2026-12-26T11:00:00-08:00",
+   "end": "2026-12-26T16:00:00-08:00",
+   "venue": "Salesforce Park",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/",
+   "title": "“Nights of Wonder” Rob Garza (Thievery Corporation) DJs at SF’s Free Holiday Market Under the Redwoods (Final Night of 2026)",
+   "start": "2026-12-27T18:00:00-08:00",
+   "end": "2026-12-27T21:00:00-08:00",
+   "venue": "Transamerica Redwood Park",
+   "city": "San Francisco",
    "price": "Free"
   }
  ]
