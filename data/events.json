@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T02:00:28.881Z",
+ "updatedAt": "2026-12-26T08:00:30.191Z",
  "weekend": "Dec 25 - Dec 27, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -22,15 +22,6 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-8/",
-   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-   "start": "2026-12-26T11:00:00-08:00",
-   "end": "2026-12-26T19:00:00-08:00",
-   "venue": "Maiden Lane, Union Square",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
    "url": "https://sf.funcheap.com/nights-of-wonder-2026-christmas-grinch-outdoor-movie-night-market-under-the-redwoods-sf/",
    "title": "Nights of Wonder 2026: Christmas “Grinch” Outdoor Movie + Night Market Under the Redwoods (SF)",
    "start": "2026-12-25T18:00:00-08:00",
@@ -40,12 +31,21 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/2026-free-community-christmas-potluck-hot-cocoa-sf/",
-   "title": "2026 Free Community Christmas Potluck + Hot Cocoa (SF)",
-   "start": "2026-12-25T12:00:00-08:00",
-   "end": "2026-12-25T15:00:00-08:00",
-   "venue": "St Francis Lutheran Church",
-   "city": "152 Church Street San Francisco",
+   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-8/",
+   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
+   "start": "2026-12-26T11:00:00-08:00",
+   "end": "2026-12-26T19:00:00-08:00",
+   "venue": "Maiden Lane, Union Square",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-nov-25-jan-2-2/",
+   "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Nov. 25-Jan. 2)",
+   "start": "2026-12-25T10:00:00-08:00",
+   "end": "2026-12-25T20:00:00-08:00",
+   "venue": "The Westin St. Francis",
+   "city": "335 Powell Street San Francisco",
    "price": "Free"
   }
  ]
