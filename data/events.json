@@ -1,26 +1,8 @@
 {
- "updatedAt": "2026-12-27T05:00:26.402Z",
- "weekend": "Dec 26 - Dec 27, 2026",
+ "updatedAt": "2026-12-27T11:00:29.364Z",
+ "weekend": "Dec 27 - Dec 27, 2026",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
-  {
-   "url": "https://sf.funcheap.com/nights-of-wonder-2026-sfs-free-holiday-market-under-the-redwoods-dec-10-27-2/",
-   "title": "Nights of Wonder 2026: SF’s Free Holiday Market Under the Redwoods (Dec. 10-27)",
-   "start": "2026-12-26T18:00:00-08:00",
-   "end": "2026-12-26T21:00:00-08:00",
-   "venue": "Transamerica Redwood Park",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-dec-8-27-8/",
-   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Dec. 8-27)",
-   "start": "2026-12-26T11:00:00-08:00",
-   "end": "2026-12-26T19:00:00-08:00",
-   "venue": "Maiden Lane, Union Square",
-   "city": "San Francisco",
-   "price": "Free"
-  },
   {
    "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-final-day/",
    "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Final Day)",
@@ -31,19 +13,37 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/free-sf-history-puzzle-hunt-rooftop-salesforce-park-dec-2630/",
-   "title": "Free “SF History Puzzle Hunt” at Rooftop Salesforce Park (Dec. 26-30)",
-   "start": "2026-12-26T11:00:00-08:00",
-   "end": "2026-12-26T16:00:00-08:00",
-   "venue": "Salesforce Park",
+   "url": "https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/",
+   "title": "“Nights of Wonder” Rob Garza (Thievery Corporation) DJs at SF’s Free Holiday Market Under the Redwoods (Final Night of 2026)",
+   "start": "2026-12-27T18:00:00-08:00",
+   "end": "2026-12-27T21:00:00-08:00",
+   "venue": "Transamerica Redwood Park",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/sfs-20th-annual-citywide-kwanzaa-celebration-20262027/",
+   "url": "https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/",
+   "title": "Try a Free Walking Exoskeleton on SF Hills (Golden Gate Overlook)",
+   "start": "2026-12-27T10:00:00-08:00",
+   "end": "2026-12-27T16:00:00-08:00",
+   "venue": "Golden Gate Overlook",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-italy-sf/",
+   "title": "Free Night Walking Tour “From Asia to Europe”: Chinatown & Little Italy (SF)",
+   "start": "2026-12-27T18:00:00-08:00",
+   "end": "2026-12-27T19:30:00-08:00",
+   "venue": "Dragon Gate (Chinatown Gate)",
+   "city": "San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027/",
    "title": "SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)",
-   "start": "2026-12-26T18:00:00-08:00",
-   "end": "2026-12-26T22:00:00-08:00",
+   "start": "2026-12-27T13:00:00-08:00",
+   "end": "2026-12-27T16:30:00-08:00",
    "venue": "All Over San Francisco",
    "city": "San Francisco",
    "price": "Free"
