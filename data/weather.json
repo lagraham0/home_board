@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T05:00:26.402Z",
+ "updatedAt": "2026-12-27T06:00:27.791Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -17,9 +17,9 @@
     {
      "name": "Tonight",
      "temp": 18,
-     "short": "Slight Chance Light Snow then Partly Cloudy",
-     "detail": "A slight chance of snow before 10pm. Partly cloudy, with a low around 18. West wind 20 to 35 mph, with gusts as high as 55 mph. Chance of precipitation is 20%. New snow accumulation of 3 to 5 inches possible.",
-     "pop": 24
+     "short": "Mostly Clear",
+     "detail": "Mostly clear, with a low around 18. West wind 20 to 30 mph, with gusts as high as 45 mph.",
+     "pop": 6
     },
     {
      "name": "Sunday",
@@ -57,14 +57,9 @@
      "pop": 91
     }
    ],
-   "snow24hIn": 0.6,
-   "snow72hIn": 4.7,
+   "snow24hIn": 0,
+   "snow72hIn": 4.5,
    "blocks": [
-    {
-     "start": "2026-12-27T00:00:00.000Z",
-     "end": "2026-12-27T06:00:00.000Z",
-     "in": 3.9
-    },
     {
      "start": "2026-12-27T06:00:00.000Z",
      "end": "2026-12-27T12:00:00.000Z",
@@ -124,6 +119,11 @@
      "start": "2026-12-30T00:00:00.000Z",
      "end": "2026-12-30T06:00:00.000Z",
      "in": 2.4
+    },
+    {
+     "start": "2026-12-30T06:00:00.000Z",
+     "end": "2026-12-30T12:00:00.000Z",
+     "in": 7.2
     }
    ],
    "id": "heavenly",
@@ -398,9 +398,9 @@
     {
      "name": "Tonight",
      "temp": 18,
-     "short": "Slight Chance Light Snow then Partly Cloudy",
-     "detail": "A slight chance of snow before 10pm. Partly cloudy, with a low around 18. Southwest wind 0 to 15 mph, with gusts as high as 25 mph. Chance of precipitation is 20%. New snow accumulation of 2 to 4 inches possible.",
-     "pop": 18
+     "short": "Partly Cloudy",
+     "detail": "Partly cloudy, with a low around 18. Southwest wind 0 to 5 mph, with gusts as high as 25 mph.",
+     "pop": 3
     },
     {
      "name": "Sunday",
@@ -438,14 +438,9 @@
      "pop": 98
     }
    ],
-   "snow24hIn": 0.5,
-   "snow72hIn": 7.5,
+   "snow24hIn": 0,
+   "snow72hIn": 7.6,
    "blocks": [
-    {
-     "start": "2026-12-27T00:00:00.000Z",
-     "end": "2026-12-27T06:00:00.000Z",
-     "in": 3
-    },
     {
      "start": "2026-12-27T06:00:00.000Z",
      "end": "2026-12-27T12:00:00.000Z",
@@ -505,6 +500,11 @@
      "start": "2026-12-30T00:00:00.000Z",
      "end": "2026-12-30T06:00:00.000Z",
      "in": 3.6
+    },
+    {
+     "start": "2026-12-30T06:00:00.000Z",
+     "end": "2026-12-30T12:00:00.000Z",
+     "in": 8.4
     }
    ],
    "id": "northstar",
@@ -1079,20 +1079,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-26T20:00:00-08:00",
-    "temp": 54,
-    "wind": "6 mph",
-    "dir": "N",
-    "short": "Mostly Clear"
-   },
-   {
-    "t": "2026-12-26T21:00:00-08:00",
-    "temp": 53,
-    "wind": "6 mph",
-    "dir": "NNE",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-26T22:00:00-08:00",
     "temp": 53,
@@ -2170,6 +2156,20 @@
     "wind": "8 mph",
     "dir": "NNW",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-02T08:00:00-08:00",
+    "temp": 51,
+    "wind": "8 mph",
+    "dir": "NNW",
+    "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-02T09:00:00-08:00",
+    "temp": 52,
+    "wind": "8 mph",
+    "dir": "NNW",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [],
@@ -3210,23 +3210,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-26T20:54",
-   "kt": 2.3,
-   "gustKt": 3.3,
-   "deg": 197,
-   "dir": "SSW"
+   "t": "2026-12-26T21:54",
+   "kt": 1.4,
+   "gustKt": 2.9,
+   "deg": 135,
+   "dir": "SE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-26T20:54",
-    "kt": 2.3,
-    "gustKt": 3.3,
-    "deg": 197,
-    "dir": "SSW"
+    "t": "2026-12-26T21:54",
+    "kt": 1.4,
+    "gustKt": 2.9,
+    "deg": 135,
+    "dir": "SE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "Heavenly SNOTEL: fetch failed",
+  "Northstar SNOTEL: fetch failed"
+ ]
 }
