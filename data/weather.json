@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T06:37:02.811Z",
+ "updatedAt": "2026-12-27T07:00:26.650Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -18,7 +18,7 @@
      "name": "Tonight",
      "temp": 18,
      "short": "Mostly Clear",
-     "detail": "Mostly clear, with a low around 18. Southwest wind 20 to 35 mph, with gusts as high as 50 mph.",
+     "detail": "Mostly clear, with a low around 18. Southwest wind 20 to 30 mph, with gusts as high as 50 mph.",
      "pop": 0
     },
     {
@@ -58,7 +58,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 4,
+   "snow72hIn": 4.4,
    "blocks": [
     {
      "start": "2026-12-27T06:00:00.000Z",
@@ -439,7 +439,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 8.5,
+   "snow72hIn": 9.9,
    "blocks": [
     {
      "start": "2026-12-27T06:00:00.000Z",
@@ -474,37 +474,37 @@
     {
      "start": "2026-12-28T18:00:00.000Z",
      "end": "2026-12-29T00:00:00.000Z",
-     "in": 0.7
+     "in": 0.1
     },
     {
      "start": "2026-12-29T00:00:00.000Z",
      "end": "2026-12-29T06:00:00.000Z",
-     "in": 1.6
+     "in": 1
     },
     {
      "start": "2026-12-29T06:00:00.000Z",
      "end": "2026-12-29T12:00:00.000Z",
-     "in": 0.5
+     "in": 0.6
     },
     {
      "start": "2026-12-29T12:00:00.000Z",
      "end": "2026-12-29T18:00:00.000Z",
-     "in": 0.1
+     "in": 0.4
     },
     {
      "start": "2026-12-29T18:00:00.000Z",
      "end": "2026-12-30T00:00:00.000Z",
-     "in": 1.1
+     "in": 1
     },
     {
      "start": "2026-12-30T00:00:00.000Z",
      "end": "2026-12-30T06:00:00.000Z",
-     "in": 3.6
+     "in": 5.4
     },
     {
      "start": "2026-12-30T06:00:00.000Z",
      "end": "2026-12-30T12:00:00.000Z",
-     "in": 8.4
+     "in": 8.1
     }
    ],
    "id": "northstar",
@@ -818,11 +818,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-27T05:00:00.000Z",
-    "end": "2026-12-27T06:00:00.000Z",
-    "kt": 6
-   },
-   {
     "start": "2026-12-27T06:00:00.000Z",
     "end": "2026-12-27T10:00:00.000Z",
     "kt": 7
@@ -1134,13 +1129,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-26T22:00:00-08:00",
-    "temp": 53,
-    "wind": "6 mph",
-    "dir": "NNE",
-    "short": "Mostly Clear"
-   },
    {
     "t": "2026-12-26T23:00:00-08:00",
     "temp": 52,
@@ -2225,6 +2213,13 @@
     "wind": "8 mph",
     "dir": "NNW",
     "short": "Slight Chance Light Rain"
+   },
+   {
+    "t": "2027-01-02T10:00:00-08:00",
+    "temp": 52,
+    "wind": "9 mph",
+    "dir": "NNW",
+    "short": "Slight Chance Light Rain"
    }
   ],
   "alerts": [],
@@ -3265,21 +3260,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-26T22:30",
-   "kt": 3.3,
-   "gustKt": 4.5,
-   "deg": 204,
-   "dir": "SSW"
+   "t": "2026-12-26T22:54",
+   "kt": 1.6,
+   "gustKt": 3.1,
+   "deg": 225,
+   "dir": "SW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-26T22:30",
-    "kt": 3.3,
-    "gustKt": 4.5,
-    "deg": 204,
-    "dir": "SSW"
+    "t": "2026-12-26T22:54",
+    "kt": 1.6,
+    "gustKt": 3.1,
+    "deg": 225,
+    "dir": "SW"
    }
   ]
  },
