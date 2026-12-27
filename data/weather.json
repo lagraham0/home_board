@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T23:00:28.021Z",
+ "updatedAt": "2026-12-27T23:17:24.379Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -63,7 +63,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 23.9,
+   "snow72hIn": 24.1,
    "blocks": [
     {
      "start": "2026-12-27T18:00:00.000Z",
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 0,
-   "snow72hIn": 30.5,
+   "snow72hIn": 30.7,
    "blocks": [
     {
      "start": "2026-12-27T18:00:00.000Z",
@@ -3276,20 +3276,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-27T14:54",
-   "kt": 11.7,
-   "gustKt": 12.4,
-   "deg": 6,
+   "t": "2026-12-27T15:12",
+   "kt": 12.8,
+   "gustKt": 14,
+   "deg": 2,
    "dir": "N"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-27T14:54",
-    "kt": 11.7,
-    "gustKt": 12.4,
-    "deg": 6,
+    "t": "2026-12-27T15:12",
+    "kt": 12.8,
+    "gustKt": 14,
+    "deg": 2,
     "dir": "N"
    }
   ]
