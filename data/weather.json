@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T12:30:11.606Z",
+ "updatedAt": "2026-12-28T13:00:30.252Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -63,7 +63,7 @@
     }
    ],
    "snow24hIn": 0.6,
-   "snow72hIn": 24.6,
+   "snow72hIn": 25.2,
    "blocks": [
     {
      "start": "2026-12-28T12:00:00.000Z",
@@ -448,8 +448,8 @@
      "pop": 100
     }
    ],
-   "snow24hIn": 1.6,
-   "snow72hIn": 44.2,
+   "snow24hIn": 1.7,
+   "snow72hIn": 44.8,
    "blocks": [
     {
      "start": "2026-12-28T12:00:00.000Z",
@@ -824,11 +824,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-28T07:00:00.000Z",
-    "end": "2026-12-28T12:00:00.000Z",
-    "kt": 15
-   },
-   {
     "start": "2026-12-28T12:00:00.000Z",
     "end": "2026-12-28T13:00:00.000Z",
     "kt": 16
@@ -1145,13 +1140,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-28T04:00:00-08:00",
-    "temp": 52,
-    "wind": "12 mph",
-    "dir": "SE",
-    "short": "Cloudy"
-   },
    {
     "t": "2026-12-28T05:00:00-08:00",
     "temp": 52,
@@ -2236,6 +2224,13 @@
     "wind": "30 mph",
     "dir": "S",
     "short": "Light Rain"
+   },
+   {
+    "t": "2027-01-03T16:00:00-08:00",
+    "temp": 58,
+    "wind": "31 mph",
+    "dir": "S",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3297,9 +3292,9 @@
    }
   ],
   "obs": {
-   "t": "2026-12-28T04:24",
-   "kt": 2.9,
-   "gustKt": 4.1,
+   "t": "2026-12-28T04:54",
+   "kt": 4.5,
+   "gustKt": 7,
    "deg": 98,
    "dir": "E"
   },
@@ -3307,9 +3302,9 @@
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-28T04:24",
-    "kt": 2.9,
-    "gustKt": 4.1,
+    "t": "2026-12-28T04:54",
+    "kt": 4.5,
+    "gustKt": 7,
     "deg": 98,
     "dir": "E"
    }
