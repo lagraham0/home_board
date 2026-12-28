@@ -1,50 +1,50 @@
 {
- "updatedAt": "2026-12-28T06:00:29.848Z",
- "weekend": "Dec 27 - Dec 27, 2026",
+ "updatedAt": "2026-12-28T12:30:11.606Z",
+ "weekend": "Jan 1 - Jan 3, 2027",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
-   "url": "https://sf.funcheap.com/union-squares-winter-walk-2026-european-style-holiday-market-final-day/",
-   "title": "Union Square’s “Winter Walk” 2026: European-Style Holiday Market (Final Day)",
-   "start": "2026-12-27T11:00:00-08:00",
-   "end": "2026-12-27T20:00:00-08:00",
-   "venue": "Maiden Lane, Union Square",
+   "url": "https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2027-soma/",
+   "title": "New Year’s Day: SF’s 1st Sunrise Street Festival 2027 (SoMa)",
+   "start": "2027-01-01T06:00:00-08:00",
+   "end": "2027-01-01T01:00:00-08:00",
+   "venue": "BuzzWorks",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/nights-of-wonder-rob-garza-thievery-corporation-djs-at-sfs-free-holiday-market-under-the-redwoods-final-night-of-2026/",
-   "title": "“Nights of Wonder” Rob Garza (Thievery Corporation) DJs at SF’s Free Holiday Market Under the Redwoods (Final Night of 2026)",
-   "start": "2026-12-27T18:00:00-08:00",
-   "end": "2026-12-27T21:00:00-08:00",
-   "venue": "Transamerica Redwood Park",
+   "url": "https://sf.funcheap.com/11th-annual-years-day-polar-plunge-world-naked-bike-ride-beach-party-2027/",
+   "title": "11th Annual New Years Day Polar Plunge + World Naked Bike Ride & Beach Party (2027)",
+   "start": "2027-01-01T10:30:00-08:00",
+   "end": "2027-01-01T15:00:00-08:00",
+   "venue": "Ocean Beach, The Great Highway & Taraval, San Francisco, CA",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/free-walking-exoskeleton-sf-hills-golden-gate-overlook/",
-   "title": "Try a Free Walking Exoskeleton on SF Hills (Golden Gate Overlook)",
-   "start": "2026-12-27T10:00:00-08:00",
-   "end": "2026-12-27T16:00:00-08:00",
-   "venue": "Golden Gate Overlook",
+   "url": "https://sf.funcheap.com/free-admission-years-day-san-francisco-botanical-garden/",
+   "title": "Free Admission Day at SF Botanical Garden for New Year’s Day 2027",
+   "start": "2027-01-01T07:30:00-08:00",
+   "end": "2027-01-01T16:00:00-08:00",
+   "venue": "San Francisco Botanical Garden",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/free-night-walking-tour-asia-europe-chinatown-italy-sf/",
-   "title": "Free Night Walking Tour “From Asia to Europe”: Chinatown & Little Italy (SF)",
-   "start": "2026-12-27T18:00:00-08:00",
-   "end": "2026-12-27T19:30:00-08:00",
-   "venue": "Dragon Gate (Chinatown Gate)",
+   "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+   "title": "2027 New Year 5K Race + Kids Half-Mile Run (Golden Gate Park)",
+   "start": "2027-01-03T09:00:00-08:00",
+   "end": "2027-01-03T10:30:00-08:00",
+   "venue": "Polo Field, Golden Gate Park",
    "city": "San Francisco",
-   "price": "Free"
+   "price": "$10"
   },
   {
-   "url": "https://sf.funcheap.com/sfs-20th-annual-city-wide-kwanzaa-celebration-2026-2027/",
-   "title": "SF’s 20th Annual City-Wide Kwanzaa Celebration (2026-2027)",
-   "start": "2026-12-27T13:00:00-08:00",
-   "end": "2026-12-27T16:30:00-08:00",
-   "venue": "All Over San Francisco",
+   "url": "https://sf.funcheap.com/union-square-great-christmas-tree-final-night/",
+   "title": "SF Union Square’s Great Holiday Tree’s Final Night (New Year’s Day 2027)",
+   "start": "2027-01-01T18:00:00-08:00",
+   "end": "2027-01-01T22:00:00-08:00",
+   "venue": "Union Square Park",
    "city": "San Francisco",
    "price": "Free"
   }
