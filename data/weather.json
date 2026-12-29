@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:59:16.430Z",
+ "updatedAt": "2026-12-29T14:00:28.328Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -20,21 +20,14 @@
    ],
    "periods": [
     {
-     "name": "Overnight",
-     "temp": 23,
-     "short": "Slight Chance Light Snow",
-     "detail": "A slight chance of snow. Mostly cloudy, with a low around 23. Southwest wind around 35 mph, with gusts as high as 55 mph. Chance of precipitation is 20%.",
-     "pop": 17
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "temp": 31,
      "short": "Light Snow Likely",
      "detail": "Snow likely. Partly sunny, with a high near 31. Southwest wind 35 to 50 mph, with gusts as high as 75 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
      "pop": 62
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "temp": 26,
      "short": "Heavy Snow",
      "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 26. Southwest wind 50 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 14 to 20 inches possible.",
@@ -44,7 +37,7 @@
      "name": "Wednesday",
      "temp": 33,
      "short": "Snow Showers",
-     "detail": "Snow showers and a slight chance of thunderstorms. Cloudy, with a high near 33. Southwest wind 55 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 19 to 25 inches possible.",
+     "detail": "Snow showers and a slight chance of thunderstorms. Cloudy. High near 33, with temperatures falling to around 25 in the afternoon. Southwest wind 55 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 19 to 25 inches possible.",
      "pop": 100
     },
     {
@@ -60,6 +53,13 @@
      "short": "Snow",
      "detail": "Snow. Cloudy, with a high near 28. Southwest wind 35 to 45 mph, with gusts as high as 70 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
      "pop": 97
+    },
+    {
+     "name": "Thursday Night",
+     "temp": 22,
+     "short": "Snow",
+     "detail": "Snow. Cloudy, with a low around 22. South wind 35 to 45 mph, with gusts as high as 70 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+     "pop": 95
     }
    ],
    "snow24hIn": 12.3,
@@ -406,21 +406,14 @@
    ],
    "periods": [
     {
-     "name": "Overnight",
-     "temp": 26,
-     "short": "Chance Light Snow",
-     "detail": "A chance of snow. Mostly cloudy, with a low around 26. Southwest wind around 15 mph, with gusts as high as 40 mph. Chance of precipitation is 40%.",
-     "pop": 42
-    },
-    {
-     "name": "Tuesday",
+     "name": "Today",
      "temp": 34,
      "short": "Snow",
      "detail": "Snow. Mostly cloudy, with a high near 34. Southwest wind 15 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible.",
      "pop": 86
     },
     {
-     "name": "Tuesday Night",
+     "name": "Tonight",
      "temp": 29,
      "short": "Heavy Snow",
      "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 29. South wind 20 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 19 to 25 inches possible.",
@@ -430,7 +423,7 @@
      "name": "Wednesday",
      "temp": 36,
      "short": "Snow Showers",
-     "detail": "Snow showers and a slight chance of thunderstorms before 4pm, then snow. Cloudy, with a high near 36. Southwest wind 15 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 21 to 27 inches possible.",
+     "detail": "Snow showers and a slight chance of thunderstorms before 4pm, then snow. Cloudy. High near 36, with temperatures falling to around 28 in the afternoon. Southwest wind 15 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 21 to 27 inches possible.",
      "pop": 100
     },
     {
@@ -446,6 +439,13 @@
      "short": "Snow",
      "detail": "Snow. Cloudy, with a high near 30. Southwest wind 5 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
      "pop": 100
+    },
+    {
+     "name": "Thursday Night",
+     "temp": 25,
+     "short": "Snow",
+     "detail": "Snow. Cloudy, with a low around 25. South wind around 5 mph, with gusts as high as 20 mph. Chance of precipitation is 90%. New snow accumulation of 3 to 7 inches possible.",
+     "pop": 94
     }
    ],
    "snow24hIn": 17.7,
@@ -824,11 +824,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-29T12:00:00.000Z",
-    "end": "2026-12-29T13:00:00.000Z",
-    "kt": 13
-   },
-   {
     "start": "2026-12-29T13:00:00.000Z",
     "end": "2026-12-29T14:00:00.000Z",
     "kt": 14
@@ -1160,13 +1155,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-29T05:00:00-08:00",
-    "temp": 53,
-    "wind": "12 mph",
-    "dir": "SSW",
-    "short": "Slight Chance Light Rain"
-   },
    {
     "t": "2026-12-29T06:00:00-08:00",
     "temp": 53,
@@ -2247,6 +2235,13 @@
    },
    {
     "t": "2027-01-04T16:00:00-08:00",
+    "temp": 56,
+    "wind": "9 mph",
+    "dir": "WSW",
+    "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-04T17:00:00-08:00",
     "temp": 56,
     "wind": "9 mph",
     "dir": "WSW",
