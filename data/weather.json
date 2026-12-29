@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-29T06:00:31.117Z",
+ "updatedAt": "2026-12-29T07:00:28.737Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
    "gridpoint": "REV 37,81",
    "elevationFt": 9203,
-   "forecastUpdated": "2026-12-28T23:30:41+00:00",
+   "forecastUpdated": "2026-12-29T06:47:04+00:00",
    "alerts": [
     {
      "event": "Avalanche Watch",
@@ -27,53 +27,53 @@
     {
      "name": "Tonight",
      "temp": 23,
-     "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a low around 23. Southwest wind 35 to 45 mph, with gusts as high as 65 mph. Chance of precipitation is 80%. New snow accumulation of less than half an inch possible.",
-     "pop": 77
+     "short": "Light Snow Likely",
+     "detail": "Snow likely. Mostly cloudy, with a low around 23. Southwest wind around 35 mph, with gusts as high as 55 mph. Chance of precipitation is 70%. New snow accumulation of less than half an inch possible.",
+     "pop": 73
     },
     {
      "name": "Tuesday",
      "temp": 31,
-     "short": "Snow",
-     "detail": "Snow. Partly sunny, with a high near 31. Southwest wind 35 to 45 mph, with gusts as high as 80 mph. Chance of precipitation is 80%. New snow accumulation of 2 to 4 inches possible.",
-     "pop": 80
+     "short": "Light Snow Likely",
+     "detail": "Snow likely. Partly sunny, with a high near 31. Southwest wind 35 to 50 mph, with gusts as high as 75 mph. Chance of precipitation is 60%. New snow accumulation of 1 to 2 inches possible.",
+     "pop": 62
     },
     {
      "name": "Tuesday Night",
-     "temp": 25,
+     "temp": 26,
      "short": "Heavy Snow",
-     "detail": "Snow. Cloudy, with a low around 25. South wind 45 to 70 mph, with gusts as high as 120 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
+     "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 26. Southwest wind 50 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 14 to 20 inches possible.",
      "pop": 100
     },
     {
      "name": "Wednesday",
-     "temp": 32,
-     "short": "Heavy Snow then Snow Showers",
-     "detail": "Snow before 10am, then snow showers and a slight chance of thunderstorms. Cloudy, with a high near 32. Southwest wind 60 to 65 mph, with gusts as high as 115 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
+     "temp": 33,
+     "short": "Snow Showers",
+     "detail": "Snow showers and a slight chance of thunderstorms. Cloudy, with a high near 33. Southwest wind 55 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 19 to 25 inches possible.",
      "pop": 100
     },
     {
      "name": "Wednesday Night",
-     "temp": 27,
-     "short": "Snow Showers then Snow",
-     "detail": "Snow showers and a slight chance of thunderstorms before 10pm, then snow. Cloudy, with a low around 27. Southwest wind 55 to 60 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 11 to 17 inches possible.",
+     "temp": 25,
+     "short": "Snow Showers then Heavy Snow",
+     "detail": "Snow showers and a slight chance of thunderstorms before 10pm, then snow. Cloudy, with a low around 25. Southwest wind 45 to 55 mph, with gusts as high as 85 mph. Chance of precipitation is 100%. New snow accumulation of 11 to 17 inches possible.",
      "pop": 100
     },
     {
      "name": "Thursday",
-     "temp": 30,
-     "short": "Snow then Snow Showers",
-     "detail": "Snow before 10am, then snow showers and a slight chance of thunderstorms between 10am and 4pm, then snow. Cloudy, with a high near 30. Southwest wind 5 to 55 mph, with gusts as high as 90 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
-     "pop": 98
+     "temp": 28,
+     "short": "Snow",
+     "detail": "Snow. Cloudy, with a high near 28. Southwest wind 35 to 45 mph, with gusts as high as 70 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
+     "pop": 97
     }
    ],
-   "snow24hIn": 2.8,
-   "snow72hIn": 39.7,
+   "snow24hIn": 2.9,
+   "snow72hIn": 44.8,
    "blocks": [
     {
      "start": "2026-12-29T06:00:00.000Z",
      "end": "2026-12-29T12:00:00.000Z",
-     "in": 0
+     "in": 0.3
     },
     {
      "start": "2026-12-29T12:00:00.000Z",
@@ -88,52 +88,52 @@
     {
      "start": "2026-12-30T00:00:00.000Z",
      "end": "2026-12-30T06:00:00.000Z",
-     "in": 2.8
+     "in": 1.2
     },
     {
      "start": "2026-12-30T06:00:00.000Z",
      "end": "2026-12-30T12:00:00.000Z",
-     "in": 6.1
+     "in": 8.7
     },
     {
      "start": "2026-12-30T12:00:00.000Z",
      "end": "2026-12-30T18:00:00.000Z",
-     "in": 4.4
+     "in": 7.2
     },
     {
      "start": "2026-12-30T18:00:00.000Z",
      "end": "2026-12-31T00:00:00.000Z",
-     "in": 3.7
+     "in": 9
     },
     {
      "start": "2026-12-31T00:00:00.000Z",
      "end": "2026-12-31T06:00:00.000Z",
-     "in": 4.7
+     "in": 5.4
     },
     {
      "start": "2026-12-31T06:00:00.000Z",
      "end": "2026-12-31T12:00:00.000Z",
-     "in": 4.6
+     "in": 5.4
     },
     {
      "start": "2026-12-31T12:00:00.000Z",
      "end": "2026-12-31T18:00:00.000Z",
-     "in": 5
+     "in": 3.6
     },
     {
      "start": "2026-12-31T18:00:00.000Z",
      "end": "2027-01-01T00:00:00.000Z",
-     "in": 3
+     "in": 2.4
     },
     {
      "start": "2027-01-01T00:00:00.000Z",
      "end": "2027-01-01T06:00:00.000Z",
-     "in": 5.4
+     "in": 1.2
     },
     {
      "start": "2027-01-01T06:00:00.000Z",
      "end": "2027-01-01T12:00:00.000Z",
-     "in": 4.2
+     "in": 2.4
     }
    ],
    "id": "heavenly",
@@ -153,240 +153,240 @@
      "station": "NRCS SNOTEL 518 Heavenly Valley",
      "stationName": "Heavenly Valley",
      "elevationFt": 8540,
-     "lastObs": "2026-12-28T21:00:00-08:00",
-     "depthIn": 25,
-     "depthGain24In": 0,
+     "lastObs": "2026-12-28T22:00:00-08:00",
+     "depthIn": 26,
+     "depthGain24In": 1,
      "swe24In": 0,
      "lastSnowAt": "2026-12-27T12:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
       [
-       "2026-12-21T21:00:00-08:00",
+       "2026-12-21T22:00:00-08:00",
        28
       ],
       [
-       "2026-12-22T00:00:00-08:00",
-       28
-      ],
-      [
-       "2026-12-22T03:00:00-08:00",
+       "2026-12-22T01:00:00-08:00",
        27
       ],
       [
-       "2026-12-22T06:00:00-08:00",
+       "2026-12-22T04:00:00-08:00",
        27
       ],
       [
-       "2026-12-22T09:00:00-08:00",
+       "2026-12-22T07:00:00-08:00",
        27
       ],
       [
-       "2026-12-22T12:00:00-08:00",
+       "2026-12-22T10:00:00-08:00",
        26
       ],
       [
-       "2026-12-22T15:00:00-08:00",
+       "2026-12-22T13:00:00-08:00",
        26
       ],
       [
-       "2026-12-22T18:00:00-08:00",
+       "2026-12-22T16:00:00-08:00",
        26
       ],
       [
-       "2026-12-22T21:00:00-08:00",
+       "2026-12-22T19:00:00-08:00",
        26
       ],
       [
-       "2026-12-23T00:00:00-08:00",
+       "2026-12-22T22:00:00-08:00",
        26
       ],
       [
-       "2026-12-23T03:00:00-08:00",
+       "2026-12-23T01:00:00-08:00",
        26
       ],
       [
-       "2026-12-23T06:00:00-08:00",
+       "2026-12-23T04:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-23T07:00:00-08:00",
        25
       ],
       [
-       "2026-12-23T09:00:00-08:00",
+       "2026-12-23T10:00:00-08:00",
        25
       ],
       [
-       "2026-12-23T12:00:00-08:00",
+       "2026-12-23T13:00:00-08:00",
        24
       ],
       [
-       "2026-12-23T15:00:00-08:00",
-       24
-      ],
-      [
-       "2026-12-23T18:00:00-08:00",
+       "2026-12-23T16:00:00-08:00",
        25
       ],
       [
-       "2026-12-23T21:00:00-08:00",
+       "2026-12-23T19:00:00-08:00",
        24
       ],
       [
-       "2026-12-24T00:00:00-08:00",
+       "2026-12-23T22:00:00-08:00",
        24
       ],
       [
-       "2026-12-24T03:00:00-08:00",
+       "2026-12-24T01:00:00-08:00",
        24
       ],
       [
-       "2026-12-24T06:00:00-08:00",
+       "2026-12-24T04:00:00-08:00",
        24
       ],
       [
-       "2026-12-24T09:00:00-08:00",
+       "2026-12-24T07:00:00-08:00",
        24
       ],
       [
-       "2026-12-24T12:00:00-08:00",
+       "2026-12-24T10:00:00-08:00",
+       24
+      ],
+      [
+       "2026-12-24T13:00:00-08:00",
        23
       ],
       [
-       "2026-12-24T15:00:00-08:00",
+       "2026-12-24T16:00:00-08:00",
        23
       ],
       [
-       "2026-12-24T18:00:00-08:00",
+       "2026-12-24T19:00:00-08:00",
        23
       ],
       [
-       "2026-12-24T21:00:00-08:00",
+       "2026-12-24T22:00:00-08:00",
        22
       ],
       [
-       "2026-12-25T00:00:00-08:00",
+       "2026-12-25T01:00:00-08:00",
        22
       ],
       [
-       "2026-12-25T03:00:00-08:00",
-       22
-      ],
-      [
-       "2026-12-25T06:00:00-08:00",
+       "2026-12-25T04:00:00-08:00",
        23
       ],
       [
-       "2026-12-25T09:00:00-08:00",
-       23
-      ],
-      [
-       "2026-12-25T12:00:00-08:00",
-       23
-      ],
-      [
-       "2026-12-25T15:00:00-08:00",
-       23
-      ],
-      [
-       "2026-12-25T18:00:00-08:00",
+       "2026-12-25T07:00:00-08:00",
        24
       ],
       [
-       "2026-12-25T21:00:00-08:00",
-       24
-      ],
-      [
-       "2026-12-26T00:00:00-08:00",
+       "2026-12-25T10:00:00-08:00",
        23
       ],
       [
-       "2026-12-26T03:00:00-08:00",
-       22
+       "2026-12-25T13:00:00-08:00",
+       23
       ],
       [
-       "2026-12-26T06:00:00-08:00",
-       22
+       "2026-12-25T16:00:00-08:00",
+       23
       ],
       [
-       "2026-12-26T09:00:00-08:00",
-       22
-      ],
-      [
-       "2026-12-26T12:00:00-08:00",
-       22
-      ],
-      [
-       "2026-12-26T15:00:00-08:00",
+       "2026-12-25T19:00:00-08:00",
        24
       ],
       [
-       "2026-12-26T18:00:00-08:00",
-       26
+       "2026-12-25T22:00:00-08:00",
+       24
       ],
       [
-       "2026-12-26T21:00:00-08:00",
-       28
+       "2026-12-26T01:00:00-08:00",
+       24
       ],
       [
-       "2026-12-27T00:00:00-08:00",
-       28
+       "2026-12-26T04:00:00-08:00",
+       22
       ],
       [
-       "2026-12-27T03:00:00-08:00",
-       28
+       "2026-12-26T07:00:00-08:00",
+       22
       ],
       [
-       "2026-12-27T06:00:00-08:00",
-       28
+       "2026-12-26T10:00:00-08:00",
+       22
       ],
       [
-       "2026-12-27T09:00:00-08:00",
-       28
+       "2026-12-26T13:00:00-08:00",
+       22
       ],
       [
-       "2026-12-27T12:00:00-08:00",
-       28
-      ],
-      [
-       "2026-12-27T15:00:00-08:00",
-       28
-      ],
-      [
-       "2026-12-27T18:00:00-08:00",
-       27
-      ],
-      [
-       "2026-12-27T21:00:00-08:00",
-       27
-      ],
-      [
-       "2026-12-28T00:00:00-08:00",
-       27
-      ],
-      [
-       "2026-12-28T03:00:00-08:00",
-       27
-      ],
-      [
-       "2026-12-28T06:00:00-08:00",
-       26
-      ],
-      [
-       "2026-12-28T09:00:00-08:00",
-       26
-      ],
-      [
-       "2026-12-28T12:00:00-08:00",
-       26
-      ],
-      [
-       "2026-12-28T15:00:00-08:00",
-       26
-      ],
-      [
-       "2026-12-28T18:00:00-08:00",
-       26
-      ],
-      [
-       "2026-12-28T21:00:00-08:00",
+       "2026-12-26T16:00:00-08:00",
        25
+      ],
+      [
+       "2026-12-26T19:00:00-08:00",
+       27
+      ],
+      [
+       "2026-12-26T22:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T01:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T04:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T07:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T10:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T13:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T16:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T19:00:00-08:00",
+       28
+      ],
+      [
+       "2026-12-27T22:00:00-08:00",
+       27
+      ],
+      [
+       "2026-12-28T01:00:00-08:00",
+       27
+      ],
+      [
+       "2026-12-28T04:00:00-08:00",
+       27
+      ],
+      [
+       "2026-12-28T07:00:00-08:00",
+       27
+      ],
+      [
+       "2026-12-28T10:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-28T13:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-28T16:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-28T19:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-28T22:00:00-08:00",
+       26
       ]
      ],
      "rule": "Last snow = most recent hour the precipitation gauge reached a new high by at least 0.1 in while air temperature was 34 F or colder"
@@ -396,7 +396,7 @@
   {
    "gridpoint": "REV 31,96",
    "elevationFt": 7198,
-   "forecastUpdated": "2026-12-28T23:30:41+00:00",
+   "forecastUpdated": "2026-12-29T06:47:04+00:00",
    "alerts": [
     {
      "event": "Avalanche Watch",
@@ -419,47 +419,47 @@
      "name": "Tonight",
      "temp": 26,
      "short": "Light Snow",
-     "detail": "Snow. Mostly cloudy, with a low around 26. Southwest wind around 15 mph, with gusts as high as 40 mph. Chance of precipitation is 90%.",
-     "pop": 91
+     "detail": "Snow. Mostly cloudy, with a low around 26. Southwest wind 10 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 90%. New snow accumulation of less than one inch possible.",
+     "pop": 89
     },
     {
      "name": "Tuesday",
      "temp": 34,
      "short": "Snow",
-     "detail": "Snow. Mostly cloudy, with a high near 34. South wind 15 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 5 to 9 inches possible.",
-     "pop": 96
+     "detail": "Snow. Mostly cloudy, with a high near 34. Southwest wind 15 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 90%. New snow accumulation of 4 to 6 inches possible.",
+     "pop": 86
     },
     {
      "name": "Tuesday Night",
      "temp": 29,
      "short": "Heavy Snow",
-     "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 29. South wind 20 to 30 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 17 to 23 inches possible.",
+     "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 29. South wind 20 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 19 to 25 inches possible.",
      "pop": 100
     },
     {
      "name": "Wednesday",
-     "temp": 35,
+     "temp": 36,
      "short": "Snow Showers",
-     "detail": "Snow showers and a slight chance of thunderstorms. Cloudy, with a high near 35. Southwest wind 20 to 30 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 16 to 22 inches possible.",
+     "detail": "Snow showers and a slight chance of thunderstorms before 4pm, then snow. Cloudy, with a high near 36. Southwest wind 15 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 21 to 27 inches possible.",
      "pop": 100
     },
     {
      "name": "Wednesday Night",
-     "temp": 29,
-     "short": "Snow Showers then Heavy Snow",
-     "detail": "Snow showers and a slight chance of thunderstorms before 10pm, then snow. Cloudy, with a low around 29. Southwest wind 20 to 25 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 17 to 23 inches possible.",
+     "temp": 27,
+     "short": "Heavy Snow",
+     "detail": "Snow. Cloudy, with a low around 27. Southwest wind 15 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 13 to 19 inches possible.",
      "pop": 100
     },
     {
      "name": "Thursday",
-     "temp": 31,
-     "short": "Heavy Snow then Snow Showers",
-     "detail": "Snow before 10am, then snow showers and a slight chance of thunderstorms between 10am and 4pm, then snow. Cloudy, with a high near 31. Southwest wind 5 to 20 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 12 to 18 inches possible.",
-     "pop": 99
+     "temp": 30,
+     "short": "Snow",
+     "detail": "Snow. Cloudy, with a high near 30. Southwest wind 5 to 20 mph, with gusts as high as 50 mph. Chance of precipitation is 100%. New snow accumulation of 6 to 10 inches possible.",
+     "pop": 100
     }
    ],
-   "snow24hIn": 6.7,
-   "snow72hIn": 55.5,
+   "snow24hIn": 8.1,
+   "snow72hIn": 56.1,
    "blocks": [
     {
      "start": "2026-12-29T06:00:00.000Z",
@@ -544,239 +544,239 @@
      "station": "NRCS SNOTEL 809 Tahoe City Cross",
      "stationName": "Tahoe City Cross",
      "elevationFt": 6760,
-     "lastObs": "2026-12-28T21:00:00-08:00",
+     "lastObs": "2026-12-28T22:00:00-08:00",
      "depthIn": 23,
      "depthGain24In": 0,
-     "swe24In": 0,
+     "swe24In": 0.1,
      "lastSnowAt": "2026-12-27T11:00:00-08:00",
      "lookbackDays": 30,
      "depthSeries": [
       [
-       "2026-12-21T21:00:00-08:00",
-       16
-      ],
-      [
-       "2026-12-22T00:00:00-08:00",
-       16
-      ],
-      [
-       "2026-12-22T03:00:00-08:00",
+       "2026-12-21T22:00:00-08:00",
        15
       ],
       [
-       "2026-12-22T06:00:00-08:00",
+       "2026-12-22T01:00:00-08:00",
        15
       ],
       [
-       "2026-12-22T09:00:00-08:00",
+       "2026-12-22T04:00:00-08:00",
        15
       ],
       [
-       "2026-12-22T12:00:00-08:00",
-       14
-      ],
-      [
-       "2026-12-22T15:00:00-08:00",
+       "2026-12-22T07:00:00-08:00",
        15
       ],
       [
-       "2026-12-22T18:00:00-08:00",
+       "2026-12-22T10:00:00-08:00",
+       15
+      ],
+      [
+       "2026-12-22T13:00:00-08:00",
        14
       ],
       [
-       "2026-12-22T21:00:00-08:00",
+       "2026-12-22T16:00:00-08:00",
        14
       ],
       [
-       "2026-12-23T00:00:00-08:00",
+       "2026-12-22T19:00:00-08:00",
        14
       ],
       [
-       "2026-12-23T03:00:00-08:00",
+       "2026-12-22T22:00:00-08:00",
        14
       ],
       [
-       "2026-12-23T06:00:00-08:00",
+       "2026-12-23T01:00:00-08:00",
        14
       ],
       [
-       "2026-12-23T09:00:00-08:00",
+       "2026-12-23T04:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-23T07:00:00-08:00",
+       14
+      ],
+      [
+       "2026-12-23T10:00:00-08:00",
        13
       ],
       [
-       "2026-12-23T12:00:00-08:00",
+       "2026-12-23T13:00:00-08:00",
        13
       ],
       [
-       "2026-12-23T15:00:00-08:00",
+       "2026-12-23T16:00:00-08:00",
        13
       ],
       [
-       "2026-12-23T18:00:00-08:00",
+       "2026-12-23T19:00:00-08:00",
        13
       ],
       [
-       "2026-12-23T21:00:00-08:00",
+       "2026-12-23T22:00:00-08:00",
        13
       ],
       [
-       "2026-12-24T00:00:00-08:00",
+       "2026-12-24T01:00:00-08:00",
        13
       ],
       [
-       "2026-12-24T03:00:00-08:00",
+       "2026-12-24T04:00:00-08:00",
        13
       ],
       [
-       "2026-12-24T06:00:00-08:00",
+       "2026-12-24T07:00:00-08:00",
        13
       ],
       [
-       "2026-12-24T09:00:00-08:00",
+       "2026-12-24T10:00:00-08:00",
        13
       ],
       [
-       "2026-12-24T12:00:00-08:00",
+       "2026-12-24T13:00:00-08:00",
        12
       ],
       [
-       "2026-12-24T15:00:00-08:00",
-       13
-      ],
-      [
-       "2026-12-24T18:00:00-08:00",
+       "2026-12-24T16:00:00-08:00",
        12
       ],
       [
-       "2026-12-24T21:00:00-08:00",
+       "2026-12-24T19:00:00-08:00",
        12
       ],
       [
-       "2026-12-25T00:00:00-08:00",
+       "2026-12-24T22:00:00-08:00",
        12
       ],
       [
-       "2026-12-25T03:00:00-08:00",
+       "2026-12-25T01:00:00-08:00",
+       12
+      ],
+      [
+       "2026-12-25T04:00:00-08:00",
        14
       ],
       [
-       "2026-12-25T06:00:00-08:00",
+       "2026-12-25T07:00:00-08:00",
        16
       ],
       [
-       "2026-12-25T09:00:00-08:00",
+       "2026-12-25T10:00:00-08:00",
        16
       ],
       [
-       "2026-12-25T12:00:00-08:00",
-       16
-      ],
-      [
-       "2026-12-25T15:00:00-08:00",
+       "2026-12-25T13:00:00-08:00",
        15
       ],
       [
-       "2026-12-25T18:00:00-08:00",
+       "2026-12-25T16:00:00-08:00",
        15
       ],
       [
-       "2026-12-25T21:00:00-08:00",
+       "2026-12-25T19:00:00-08:00",
        15
       ],
       [
-       "2026-12-26T00:00:00-08:00",
+       "2026-12-25T22:00:00-08:00",
        15
       ],
       [
-       "2026-12-26T03:00:00-08:00",
+       "2026-12-26T01:00:00-08:00",
        14
       ],
       [
-       "2026-12-26T06:00:00-08:00",
+       "2026-12-26T04:00:00-08:00",
        15
       ],
       [
-       "2026-12-26T09:00:00-08:00",
-       16
+       "2026-12-26T07:00:00-08:00",
+       14
       ],
       [
-       "2026-12-26T12:00:00-08:00",
-       18
+       "2026-12-26T10:00:00-08:00",
+       17
       ],
       [
-       "2026-12-26T15:00:00-08:00",
-       22
+       "2026-12-26T13:00:00-08:00",
+       19
       ],
       [
-       "2026-12-26T18:00:00-08:00",
-       25
+       "2026-12-26T16:00:00-08:00",
+       24
       ],
       [
-       "2026-12-26T21:00:00-08:00",
+       "2026-12-26T19:00:00-08:00",
+       26
+      ],
+      [
+       "2026-12-26T22:00:00-08:00",
        27
       ],
       [
-       "2026-12-27T00:00:00-08:00",
+       "2026-12-27T01:00:00-08:00",
        26
       ],
       [
-       "2026-12-27T03:00:00-08:00",
+       "2026-12-27T04:00:00-08:00",
        26
       ],
       [
-       "2026-12-27T06:00:00-08:00",
+       "2026-12-27T07:00:00-08:00",
        26
       ],
       [
-       "2026-12-27T09:00:00-08:00",
+       "2026-12-27T10:00:00-08:00",
        25
       ],
       [
-       "2026-12-27T12:00:00-08:00",
+       "2026-12-27T13:00:00-08:00",
        25
       ],
       [
-       "2026-12-27T15:00:00-08:00",
+       "2026-12-27T16:00:00-08:00",
        24
       ],
       [
-       "2026-12-27T18:00:00-08:00",
+       "2026-12-27T19:00:00-08:00",
        24
       ],
       [
-       "2026-12-27T21:00:00-08:00",
+       "2026-12-27T22:00:00-08:00",
        24
       ],
       [
-       "2026-12-28T00:00:00-08:00",
-       24
-      ],
-      [
-       "2026-12-28T03:00:00-08:00",
-       24
-      ],
-      [
-       "2026-12-28T06:00:00-08:00",
+       "2026-12-28T01:00:00-08:00",
        23
       ],
       [
-       "2026-12-28T09:00:00-08:00",
+       "2026-12-28T04:00:00-08:00",
        23
       ],
       [
-       "2026-12-28T12:00:00-08:00",
+       "2026-12-28T07:00:00-08:00",
        23
       ],
       [
-       "2026-12-28T15:00:00-08:00",
+       "2026-12-28T10:00:00-08:00",
        23
       ],
       [
-       "2026-12-28T18:00:00-08:00",
+       "2026-12-28T13:00:00-08:00",
        23
       ],
       [
-       "2026-12-28T21:00:00-08:00",
+       "2026-12-28T16:00:00-08:00",
+       23
+      ],
+      [
+       "2026-12-28T19:00:00-08:00",
+       23
+      ],
+      [
+       "2026-12-28T22:00:00-08:00",
        23
       ]
      ],
@@ -838,17 +838,12 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-29T05:00:00.000Z",
-    "end": "2026-12-29T07:00:00.000Z",
-    "kt": 15
-   },
-   {
-    "start": "2026-12-29T07:00:00.000Z",
-    "end": "2026-12-29T09:00:00.000Z",
+    "start": "2026-12-29T04:00:00.000Z",
+    "end": "2026-12-29T08:00:00.000Z",
     "kt": 14
    },
    {
-    "start": "2026-12-29T09:00:00.000Z",
+    "start": "2026-12-29T08:00:00.000Z",
     "end": "2026-12-29T11:00:00.000Z",
     "kt": 13
    },
@@ -875,77 +870,102 @@
    {
     "start": "2026-12-29T15:00:00.000Z",
     "end": "2026-12-29T16:00:00.000Z",
-    "kt": 17
+    "kt": 18
    },
    {
     "start": "2026-12-29T16:00:00.000Z",
     "end": "2026-12-29T17:00:00.000Z",
-    "kt": 20
+    "kt": 21
    },
    {
     "start": "2026-12-29T17:00:00.000Z",
     "end": "2026-12-29T18:00:00.000Z",
-    "kt": 22
+    "kt": 23
    },
    {
     "start": "2026-12-29T18:00:00.000Z",
     "end": "2026-12-29T19:00:00.000Z",
-    "kt": 24
+    "kt": 27
    },
    {
     "start": "2026-12-29T19:00:00.000Z",
     "end": "2026-12-29T20:00:00.000Z",
-    "kt": 29
+    "kt": 31
    },
    {
     "start": "2026-12-29T20:00:00.000Z",
     "end": "2026-12-29T21:00:00.000Z",
-    "kt": 32
+    "kt": 35
    },
    {
     "start": "2026-12-29T21:00:00.000Z",
     "end": "2026-12-29T22:00:00.000Z",
-    "kt": 34
+    "kt": 38
    },
    {
     "start": "2026-12-29T22:00:00.000Z",
     "end": "2026-12-29T23:00:00.000Z",
-    "kt": 39
+    "kt": 42
    },
    {
     "start": "2026-12-29T23:00:00.000Z",
     "end": "2026-12-30T00:00:00.000Z",
-    "kt": 42
+    "kt": 44
    },
    {
     "start": "2026-12-30T00:00:00.000Z",
-    "end": "2026-12-30T03:00:00.000Z",
+    "end": "2026-12-30T01:00:00.000Z",
     "kt": 46
    },
    {
-    "start": "2026-12-30T03:00:00.000Z",
-    "end": "2026-12-30T06:00:00.000Z",
+    "start": "2026-12-30T01:00:00.000Z",
+    "end": "2026-12-30T02:00:00.000Z",
     "kt": 47
    },
    {
-    "start": "2026-12-30T06:00:00.000Z",
+    "start": "2026-12-30T02:00:00.000Z",
+    "end": "2026-12-30T04:00:00.000Z",
+    "kt": 48
+   },
+   {
+    "start": "2026-12-30T04:00:00.000Z",
+    "end": "2026-12-30T05:00:00.000Z",
+    "kt": 47
+   },
+   {
+    "start": "2026-12-30T05:00:00.000Z",
+    "end": "2026-12-30T07:00:00.000Z",
+    "kt": 46
+   },
+   {
+    "start": "2026-12-30T07:00:00.000Z",
+    "end": "2026-12-30T08:00:00.000Z",
+    "kt": 43
+   },
+   {
+    "start": "2026-12-30T08:00:00.000Z",
     "end": "2026-12-30T09:00:00.000Z",
-    "kt": 45
+    "kt": 40
    },
    {
     "start": "2026-12-30T09:00:00.000Z",
+    "end": "2026-12-30T10:00:00.000Z",
+    "kt": 38
+   },
+   {
+    "start": "2026-12-30T10:00:00.000Z",
     "end": "2026-12-30T12:00:00.000Z",
-    "kt": 40
+    "kt": 37
    },
    {
     "start": "2026-12-30T12:00:00.000Z",
     "end": "2026-12-30T15:00:00.000Z",
-    "kt": 36
+    "kt": 38
    },
    {
     "start": "2026-12-30T15:00:00.000Z",
     "end": "2026-12-30T18:00:00.000Z",
-    "kt": 34
+    "kt": 37
    },
    {
     "start": "2026-12-30T18:00:00.000Z",
@@ -960,77 +980,82 @@
    {
     "start": "2026-12-31T00:00:00.000Z",
     "end": "2026-12-31T03:00:00.000Z",
-    "kt": 30
+    "kt": 28
    },
    {
     "start": "2026-12-31T03:00:00.000Z",
     "end": "2026-12-31T09:00:00.000Z",
-    "kt": 32
+    "kt": 30
    },
    {
     "start": "2026-12-31T09:00:00.000Z",
     "end": "2026-12-31T12:00:00.000Z",
-    "kt": 31
+    "kt": 27
    },
    {
     "start": "2026-12-31T12:00:00.000Z",
     "end": "2026-12-31T15:00:00.000Z",
-    "kt": 27
+    "kt": 23
    },
    {
     "start": "2026-12-31T15:00:00.000Z",
     "end": "2026-12-31T18:00:00.000Z",
-    "kt": 24
+    "kt": 20
    },
    {
     "start": "2026-12-31T18:00:00.000Z",
     "end": "2026-12-31T21:00:00.000Z",
-    "kt": 23
+    "kt": 19
    },
    {
     "start": "2026-12-31T21:00:00.000Z",
     "end": "2027-01-01T00:00:00.000Z",
-    "kt": 24
+    "kt": 20
    },
    {
     "start": "2027-01-01T00:00:00.000Z",
     "end": "2027-01-01T03:00:00.000Z",
-    "kt": 20
+    "kt": 16
    },
    {
     "start": "2027-01-01T03:00:00.000Z",
     "end": "2027-01-01T06:00:00.000Z",
-    "kt": 18
+    "kt": 14
    },
    {
     "start": "2027-01-01T06:00:00.000Z",
     "end": "2027-01-01T09:00:00.000Z",
-    "kt": 19
+    "kt": 16
    },
    {
     "start": "2027-01-01T09:00:00.000Z",
     "end": "2027-01-01T12:00:00.000Z",
-    "kt": 16
-   },
-   {
-    "start": "2027-01-01T12:00:00.000Z",
-    "end": "2027-01-01T21:00:00.000Z",
     "kt": 17
    },
    {
-    "start": "2027-01-01T21:00:00.000Z",
+    "start": "2027-01-01T12:00:00.000Z",
+    "end": "2027-01-01T15:00:00.000Z",
+    "kt": 18
+   },
+   {
+    "start": "2027-01-01T15:00:00.000Z",
+    "end": "2027-01-01T18:00:00.000Z",
+    "kt": 20
+   },
+   {
+    "start": "2027-01-01T18:00:00.000Z",
     "end": "2027-01-02T00:00:00.000Z",
-    "kt": 16
+    "kt": 21
    },
    {
     "start": "2027-01-02T00:00:00.000Z",
     "end": "2027-01-02T03:00:00.000Z",
-    "kt": 18
+    "kt": 20
    },
    {
     "start": "2027-01-02T03:00:00.000Z",
     "end": "2027-01-02T06:00:00.000Z",
-    "kt": 22
+    "kt": 23
    },
    {
     "start": "2027-01-02T06:00:00.000Z",
@@ -1039,28 +1064,28 @@
    },
    {
     "start": "2027-01-02T09:00:00.000Z",
-    "end": "2027-01-02T12:00:00.000Z",
-    "kt": 27
-   },
-   {
-    "start": "2027-01-02T12:00:00.000Z",
     "end": "2027-01-02T15:00:00.000Z",
-    "kt": 24
+    "kt": 27
    },
    {
     "start": "2027-01-02T15:00:00.000Z",
     "end": "2027-01-02T18:00:00.000Z",
-    "kt": 21
+    "kt": 23
    },
    {
     "start": "2027-01-02T18:00:00.000Z",
+    "end": "2027-01-02T21:00:00.000Z",
+    "kt": 20
+   },
+   {
+    "start": "2027-01-02T21:00:00.000Z",
     "end": "2027-01-03T00:00:00.000Z",
     "kt": 18
    },
    {
     "start": "2027-01-03T00:00:00.000Z",
     "end": "2027-01-03T03:00:00.000Z",
-    "kt": 13
+    "kt": 16
    },
    {
     "start": "2027-01-03T03:00:00.000Z",
@@ -1070,57 +1095,57 @@
    {
     "start": "2027-01-03T06:00:00.000Z",
     "end": "2027-01-03T09:00:00.000Z",
-    "kt": 14
+    "kt": 16
    },
    {
     "start": "2027-01-03T09:00:00.000Z",
     "end": "2027-01-03T12:00:00.000Z",
-    "kt": 18
+    "kt": 22
    },
    {
     "start": "2027-01-03T12:00:00.000Z",
     "end": "2027-01-03T15:00:00.000Z",
-    "kt": 22
+    "kt": 26
    },
    {
     "start": "2027-01-03T15:00:00.000Z",
     "end": "2027-01-03T18:00:00.000Z",
-    "kt": 25
+    "kt": 31
    },
    {
     "start": "2027-01-03T18:00:00.000Z",
     "end": "2027-01-03T21:00:00.000Z",
-    "kt": 29
+    "kt": 34
    },
    {
     "start": "2027-01-03T21:00:00.000Z",
-    "end": "2027-01-04T03:00:00.000Z",
-    "kt": 32
+    "end": "2027-01-04T00:00:00.000Z",
+    "kt": 36
    },
    {
-    "start": "2027-01-04T03:00:00.000Z",
+    "start": "2027-01-04T00:00:00.000Z",
     "end": "2027-01-04T06:00:00.000Z",
-    "kt": 31
+    "kt": 38
    },
    {
     "start": "2027-01-04T06:00:00.000Z",
     "end": "2027-01-04T09:00:00.000Z",
-    "kt": 28
+    "kt": 36
    },
    {
     "start": "2027-01-04T09:00:00.000Z",
     "end": "2027-01-04T12:00:00.000Z",
-    "kt": 24
+    "kt": 27
    },
    {
     "start": "2027-01-04T12:00:00.000Z",
     "end": "2027-01-04T15:00:00.000Z",
-    "kt": 18
+    "kt": 19
    },
    {
     "start": "2027-01-04T15:00:00.000Z",
     "end": "2027-01-04T18:00:00.000Z",
-    "kt": 14
+    "kt": 16
    },
    {
     "start": "2027-01-04T18:00:00.000Z",
@@ -1136,6 +1161,31 @@
     "start": "2027-01-05T00:00:00.000Z",
     "end": "2027-01-05T03:00:00.000Z",
     "kt": 12
+   },
+   {
+    "start": "2027-01-05T03:00:00.000Z",
+    "end": "2027-01-05T06:00:00.000Z",
+    "kt": 9
+   },
+   {
+    "start": "2027-01-05T06:00:00.000Z",
+    "end": "2027-01-05T15:00:00.000Z",
+    "kt": 10
+   },
+   {
+    "start": "2027-01-05T15:00:00.000Z",
+    "end": "2027-01-05T18:00:00.000Z",
+    "kt": 11
+   },
+   {
+    "start": "2027-01-05T18:00:00.000Z",
+    "end": "2027-01-06T00:00:00.000Z",
+    "kt": 13
+   },
+   {
+    "start": "2027-01-06T00:00:00.000Z",
+    "end": "2027-01-06T03:00:00.000Z",
+    "kt": 11
    }
   ],
   "hourly": [
@@ -3291,21 +3341,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-28T21:54",
-   "kt": 0.8,
-   "gustKt": 3.9,
-   "deg": 186,
-   "dir": "S"
+   "t": "2026-12-28T22:54",
+   "kt": 1.2,
+   "gustKt": 2.7,
+   "deg": 73,
+   "dir": "ENE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-28T21:54",
-    "kt": 0.8,
-    "gustKt": 3.9,
-    "deg": 186,
-    "dir": "S"
+    "t": "2026-12-28T22:54",
+    "kt": 1.2,
+    "gustKt": 2.7,
+    "deg": 73,
+    "dir": "ENE"
    }
   ]
  },
