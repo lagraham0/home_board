@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T21:35:35.733Z",
+ "updatedAt": "2026-12-29T22:00:43.923Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -448,8 +448,8 @@
      "pop": 92
     }
    ],
-   "snow24hIn": 23.9,
-   "snow72hIn": 46.8,
+   "snow24hIn": 24.3,
+   "snow72hIn": 46.9,
    "blocks": [
     {
      "start": "2026-12-29T18:00:00.000Z",
@@ -2320,88 +2320,7 @@
     "ft": 1.3
    }
   ],
-  "currents": [
-   {
-    "t": "2026-12-29T01:46",
-    "type": "flood",
-    "kt": 2.9
-   },
-   {
-    "t": "2026-12-29T05:12",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-29T07:43",
-    "type": "ebb",
-    "kt": 1.5
-   },
-   {
-    "t": "2026-12-29T11:08",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-29T13:52",
-    "type": "flood",
-    "kt": 1.8
-   },
-   {
-    "t": "2026-12-29T16:43",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-29T19:39",
-    "type": "ebb",
-    "kt": 1.8
-   },
-   {
-    "t": "2026-12-29T23:11",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-30T02:34",
-    "type": "flood",
-    "kt": 2.8
-   },
-   {
-    "t": "2026-12-30T05:57",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-30T08:46",
-    "type": "ebb",
-    "kt": 1.6
-   },
-   {
-    "t": "2026-12-30T12:33",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-30T15:14",
-    "type": "flood",
-    "kt": 1.6
-   },
-   {
-    "t": "2026-12-30T18:05",
-    "type": "slack",
-    "kt": 0
-   },
-   {
-    "t": "2026-12-30T20:50",
-    "type": "ebb",
-    "kt": 1.4
-   },
-   {
-    "t": "2026-12-30T23:52",
-    "type": "slack",
-    "kt": 0
-   }
-  ],
+  "currents": [],
   "weekend": {
    "saturday": "2027-01-02",
    "tides": [
@@ -3317,23 +3236,26 @@
    }
   ],
   "obs": {
-   "t": "2026-12-29T13:30",
-   "kt": 10.1,
-   "gustKt": 15.6,
-   "deg": 132,
+   "t": "2026-12-29T13:54",
+   "kt": 7.8,
+   "gustKt": 15.4,
+   "deg": 128,
    "dir": "SE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-29T13:30",
-    "kt": 10.1,
-    "gustKt": 15.6,
-    "deg": 132,
+    "t": "2026-12-29T13:54",
+    "kt": 7.8,
+    "gustKt": 15.4,
+    "deg": 128,
     "dir": "SE"
    }
   ]
  },
- "errors": []
+ "errors": [
+  "NWS sailing forecast: 503 Service Unavailable for https://api.weather.gov/alerts/active?zone=PZZ530",
+  "Heavenly NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/37,81"
+ ]
 }
