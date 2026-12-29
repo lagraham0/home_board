@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T04:58:01.715Z",
+ "updatedAt": "2026-12-29T05:00:46.720Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -13,14 +13,14 @@
      "ends": "2026-12-30T05:00:00-08:00"
     },
     {
-     "event": "Blizzard Warning",
-     "headline": "Blizzard Warning issued December 28 at 10:13AM PST until January 2 at 4:00AM PST by NWS Reno NV",
-     "ends": "2027-01-02T04:00:00-08:00"
-    },
-    {
      "event": "Winter Weather Advisory",
      "headline": "Winter Weather Advisory issued December 28 at 10:13AM PST until December 29 at 4:00AM PST by NWS Reno NV",
      "ends": "2026-12-29T04:00:00-08:00"
+    },
+    {
+     "event": "Blizzard Warning",
+     "headline": "Blizzard Warning issued December 28 at 10:13AM PST until January 2 at 4:00AM PST by NWS Reno NV",
+     "ends": "2027-01-02T04:00:00-08:00"
     }
    ],
    "periods": [
@@ -68,7 +68,7 @@
     }
    ],
    "snow24hIn": 2.4,
-   "snow72hIn": 38.8,
+   "snow72hIn": 38.9,
    "blocks": [
     {
      "start": "2026-12-29T00:00:00.000Z",
@@ -459,7 +459,7 @@
     }
    ],
    "snow24hIn": 5.8,
-   "snow72hIn": 54.8,
+   "snow72hIn": 54.9,
    "blocks": [
     {
      "start": "2026-12-29T00:00:00.000Z",
@@ -838,11 +838,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-29T02:00:00.000Z",
-    "end": "2026-12-29T04:00:00.000Z",
-    "kt": 18
-   },
-   {
     "start": "2026-12-29T04:00:00.000Z",
     "end": "2026-12-29T05:00:00.000Z",
     "kt": 16
@@ -1149,13 +1144,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-28T20:00:00-08:00",
-    "temp": 54,
-    "wind": "13 mph",
-    "dir": "SSW",
-    "short": "Chance Light Rain"
-   },
    {
     "t": "2026-12-28T21:00:00-08:00",
     "temp": 54,
@@ -2240,6 +2228,13 @@
     "wind": "12 mph",
     "dir": "SW",
     "short": "Light Rain"
+   },
+   {
+    "t": "2027-01-04T08:00:00-08:00",
+    "temp": 55,
+    "wind": "12 mph",
+    "dir": "SW",
+    "short": "Light Rain"
    }
   ],
   "alerts": [
@@ -3301,21 +3296,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-28T20:48",
+   "t": "2026-12-28T00:00",
    "kt": 5,
-   "gustKt": 9.1,
-   "deg": 148,
-   "dir": "SSE"
+   "gustKt": 7,
+   "deg": 51,
+   "dir": "NE"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-28T20:48",
+    "t": "2026-12-28T00:00",
     "kt": 5,
-    "gustKt": 9.1,
-    "deg": 148,
-    "dir": "SSE"
+    "gustKt": 7,
+    "deg": 51,
+    "dir": "NE"
    }
   ]
  },
