@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T18:00:31.415Z",
+ "updatedAt": "2026-12-30T18:04:47.817Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -23,7 +23,7 @@
      "name": "Today",
      "temp": 33,
      "short": "Snow Showers",
-     "detail": "Snow showers and a slight chance of thunderstorms before 4pm, then snow. Cloudy. High near 33, with temperatures falling to around 25 in the afternoon. Southwest wind 50 to 70 mph, with gusts as high as 105 mph. Chance of precipitation is 100%. New snow accumulation of 17 to 23 inches possible.",
+     "detail": "Snow showers and a slight chance of thunderstorms before 4pm, then snow. Cloudy. High near 33, with temperatures falling to around 25 in the afternoon. Southwest wind 50 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
      "pop": 100
     },
     {
@@ -62,8 +62,8 @@
      "pop": 64
     }
    ],
-   "snow24hIn": 20.7,
-   "snow72hIn": 30.9,
+   "snow24hIn": 20.6,
+   "snow72hIn": 30.8,
    "blocks": [
     {
      "start": "2026-12-30T18:00:00.000Z",
@@ -409,7 +409,7 @@
      "name": "Today",
      "temp": 34,
      "short": "Snow Showers",
-     "detail": "Snow showers and a slight chance of thunderstorms before 1pm, then snow. Cloudy, with a high near 34. Southwest wind 15 to 30 mph, with gusts as high as 55 mph. Chance of precipitation is 100%. New snow accumulation of 16 to 22 inches possible.",
+     "detail": "Snow showers and a slight chance of thunderstorms before 1pm, then snow. Cloudy, with a high near 34. Southwest wind 15 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 9 to 13 inches possible.",
      "pop": 100
     },
     {
@@ -448,14 +448,9 @@
      "pop": 67
     }
    ],
-   "snow24hIn": 21.4,
-   "snow72hIn": 30.7,
+   "snow24hIn": 21,
+   "snow72hIn": 29.3,
    "blocks": [
-    {
-     "start": "2026-12-30T12:00:00.000Z",
-     "end": "2026-12-30T18:00:00.000Z",
-     "in": 7.7
-    },
     {
      "start": "2026-12-30T18:00:00.000Z",
      "end": "2026-12-31T00:00:00.000Z",
@@ -514,6 +509,11 @@
     {
      "start": "2027-01-02T12:00:00.000Z",
      "end": "2027-01-02T18:00:00.000Z",
+     "in": 0
+    },
+    {
+     "start": "2027-01-02T18:00:00.000Z",
+     "end": "2027-01-03T00:00:00.000Z",
      "in": 0
     }
    ],
@@ -1145,13 +1145,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-30T09:00:00-08:00",
-    "temp": 57,
-    "wind": "29 mph",
-    "dir": "SW",
-    "short": "Showers And Thunderstorms"
-   },
    {
     "t": "2026-12-30T10:00:00-08:00",
     "temp": 57,
@@ -2236,6 +2229,13 @@
     "wind": "16 mph",
     "dir": "S",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-05T21:00:00-08:00",
+    "temp": 57,
+    "wind": "16 mph",
+    "dir": "S",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3306,6 +3306,6 @@
   ]
  },
  "errors": [
-  "Northstar NWS forecast: 503 Service Unavailable for https://api.weather.gov/gridpoints/REV/31,96/forecast"
+  "Northstar SNOTEL: 403 Forbidden for https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1/data?stationTriplets=809:CA:SNTL&elements=SNWD,PREC,TOBS&duration=HOURLY&beginDate=2026-11-30%2000:00&endDate=2026-12-31%2023:59"
  ]
 }
