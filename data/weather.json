@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:54:58.888Z",
+ "updatedAt": "2026-12-30T10:00:31.116Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -20,7 +20,7 @@
    ],
    "periods": [
     {
-     "name": "Overnight",
+     "name": "Tonight",
      "temp": 26,
      "short": "Heavy Snow",
      "detail": "Snow before 4am, then snow showers and a slight chance of thunderstorms. Cloudy, with a low around 26. Southwest wind 60 to 65 mph, with gusts as high as 100 mph. Chance of precipitation is 100%. New snow accumulation of 14 to 20 inches possible.",
@@ -62,8 +62,8 @@
      "pop": 91
     }
    ],
-   "snow24hIn": 26.1,
-   "snow72hIn": 41.3,
+   "snow24hIn": 26,
+   "snow72hIn": 41.2,
    "blocks": [
     {
      "start": "2026-12-30T06:00:00.000Z",
@@ -449,7 +449,7 @@
     }
    ],
    "snow24hIn": 25.1,
-   "snow72hIn": 40.6,
+   "snow72hIn": 40.5,
    "blocks": [
     {
      "start": "2026-12-30T06:00:00.000Z",
@@ -828,11 +828,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-30T08:00:00.000Z",
-    "end": "2026-12-30T09:00:00.000Z",
-    "kt": 31
-   },
-   {
     "start": "2026-12-30T09:00:00.000Z",
     "end": "2026-12-30T10:00:00.000Z",
     "kt": 30
@@ -1144,20 +1139,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-30T00:00:00-08:00",
-    "temp": 57,
-    "wind": "24 mph",
-    "dir": "SSW",
-    "short": "Chance Light Rain"
-   },
-   {
-    "t": "2026-12-30T01:00:00-08:00",
-    "temp": 57,
-    "wind": "24 mph",
-    "dir": "SSW",
-    "short": "Cloudy"
-   },
    {
     "t": "2026-12-30T02:00:00-08:00",
     "temp": 56,
@@ -2235,6 +2216,20 @@
     "wind": "12 mph",
     "dir": "SSE",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-05T12:00:00-08:00",
+    "temp": 57,
+    "wind": "12 mph",
+    "dir": "SSE",
+    "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-05T13:00:00-08:00",
+    "temp": 57,
+    "wind": "14 mph",
+    "dir": "SSE",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3281,21 +3276,21 @@
    }
   ],
   "obs": {
-   "t": "2026-12-30T01:48",
-   "kt": 4.9,
-   "gustKt": 14.2,
-   "deg": 179,
-   "dir": "S"
+   "t": "2026-12-30T01:54",
+   "kt": 8,
+   "gustKt": 13.2,
+   "deg": 213,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-30T01:48",
-    "kt": 4.9,
-    "gustKt": 14.2,
-    "deg": 179,
-    "dir": "S"
+    "t": "2026-12-30T01:54",
+    "kt": 8,
+    "gustKt": 13.2,
+    "deg": 213,
+    "dir": "SSW"
    }
   ]
  },
