@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T15:46:27.029Z",
+ "updatedAt": "2026-12-31T16:00:28.313Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -7,6 +7,11 @@
    "elevationFt": 9203,
    "forecastUpdated": "2026-12-31T11:30:44+00:00",
    "alerts": [
+    {
+     "event": "Avalanche Warning",
+     "headline": "Avalanche Warning issued December 31 at 7:47AM PST by NWS Reno NV",
+     "ends": "2027-01-01T07:00:00-08:00"
+    },
     {
      "event": "Avalanche Warning",
      "headline": "Avalanche Warning issued December 31 at 7:09AM PST by NWS Reno NV",
@@ -62,8 +67,8 @@
      "pop": 93
     }
    ],
-   "snow24hIn": 9.9,
-   "snow72hIn": 17.1,
+   "snow24hIn": 9.7,
+   "snow72hIn": 17,
    "blocks": [
     {
      "start": "2026-12-31T12:00:00.000Z",
@@ -395,6 +400,11 @@
    "alerts": [
     {
      "event": "Avalanche Warning",
+     "headline": "Avalanche Warning issued December 31 at 7:47AM PST by NWS Reno NV",
+     "ends": "2027-01-01T07:00:00-08:00"
+    },
+    {
+     "event": "Avalanche Warning",
      "headline": "Avalanche Warning issued December 31 at 7:09AM PST by NWS Reno NV",
      "ends": "2027-01-01T04:00:00-08:00"
     },
@@ -409,7 +419,7 @@
      "name": "Today",
      "temp": 30,
      "short": "Heavy Snow",
-     "detail": "Snow. Cloudy, with a high near 30. Southwest wind 5 to 20 mph, with gusts as high as 45 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
+     "detail": "Snow. Cloudy, with a high near 30. Southwest wind 5 to 15 mph, with gusts as high as 40 mph. Chance of precipitation is 100%. New snow accumulation of 10 to 16 inches possible.",
      "pop": 100
     },
     {
@@ -448,8 +458,8 @@
      "pop": 98
     }
    ],
-   "snow24hIn": 8.9,
-   "snow72hIn": 16.2,
+   "snow24hIn": 8.6,
+   "snow72hIn": 16,
    "blocks": [
     {
      "start": "2026-12-31T12:00:00.000Z",
@@ -523,7 +533,7 @@
    "observed": {
     "resort": {
      "in24": 17,
-     "in48": 43,
+     "in48": 40,
      "in7d": 69,
      "baseIn": 55,
      "seasonIn": 161,
@@ -824,11 +834,6 @@
   ],
   "gusts": [
    {
-    "start": "2026-12-31T14:00:00.000Z",
-    "end": "2026-12-31T15:00:00.000Z",
-    "kt": 22
-   },
-   {
     "start": "2026-12-31T15:00:00.000Z",
     "end": "2026-12-31T16:00:00.000Z",
     "kt": 20
@@ -1090,13 +1095,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2026-12-31T07:00:00-08:00",
-    "temp": 53,
-    "wind": "16 mph",
-    "dir": "SW",
-    "short": "Light Rain Likely"
-   },
    {
     "t": "2026-12-31T08:00:00-08:00",
     "temp": 54,
@@ -2181,6 +2179,13 @@
     "wind": "23 mph",
     "dir": "S",
     "short": "Light Rain Likely"
+   },
+   {
+    "t": "2027-01-06T19:00:00-08:00",
+    "temp": 60,
+    "wind": "28 mph",
+    "dir": "S",
+    "short": "Light Rain Likely"
    }
   ],
   "alerts": [],
@@ -3216,20 +3221,20 @@
    }
   ],
   "obs": {
-   "t": "2026-12-31T07:36",
-   "kt": 4.7,
-   "gustKt": 8.8,
-   "deg": 197,
+   "t": "2026-12-31T07:54",
+   "kt": 4.1,
+   "gustKt": 7,
+   "deg": 204,
    "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2026-12-31T07:36",
-    "kt": 4.7,
-    "gustKt": 8.8,
-    "deg": 197,
+    "t": "2026-12-31T07:54",
+    "kt": 4.1,
+    "gustKt": 7,
+    "deg": 204,
     "dir": "SSW"
    }
   ]
