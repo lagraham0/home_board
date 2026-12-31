@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T23:00:32.443Z",
+ "updatedAt": "2026-12-31T06:00:29.537Z",
  "weekend": "Jan 1 - Jan 3, 2027",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -31,6 +31,15 @@
    "price": "Free"
   },
   {
+   "url": "https://sf.funcheap.com/2027-years-day-polar-plunge-ocean-beach-riptide-sf/",
+   "title": "2027 New Year’s Day Polar Plunge at Ocean Beach w/ The Riptide (SF)",
+   "start": "2027-01-01T11:30:00-08:00",
+   "end": "2027-01-01T14:30:00-08:00",
+   "venue": "Ocean Beach, where Taraval meets the sea",
+   "city": "3639 Taraval Street",
+   "price": "Free"
+  },
+  {
    "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
    "title": "2027 New Year 5K Race + Kids Half-Mile Run (Golden Gate Park)",
    "start": "2027-01-03T09:00:00-08:00",
@@ -38,15 +47,6 @@
    "venue": "Polo Field, Golden Gate Park",
    "city": "San Francisco",
    "price": "$10"
-  },
-  {
-   "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2026-23/",
-   "title": "Bank of America’s “Museums On Us” Free Museum Weekend (2026)",
-   "start": "2027-01-02T10:00:00-08:00",
-   "end": "2027-01-02T15:00:00-08:00",
-   "venue": "San Francisco Bay Area",
-   "city": null,
-   "price": "Free"
   }
  ]
 }
