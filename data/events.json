@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T02:10:37.465Z",
+ "updatedAt": "2027-01-01T09:00:24.961Z",
  "weekend": "Jan 1 - Jan 3, 2027",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
@@ -40,13 +40,13 @@
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
-   "title": "2027 New Year 5K Race + Kids Half-Mile Run (Golden Gate Park)",
-   "start": "2027-01-03T09:00:00-08:00",
-   "end": "2027-01-03T10:30:00-08:00",
-   "venue": "Polo Field, Golden Gate Park",
+   "url": "https://sf.funcheap.com/2026-nyd-ocean-beach-plunge-naked-bike-ride-sf/",
+   "title": "2027 New Year’s Day “World Naked Bike Ride” + Ocean Beach Party (SF)",
+   "start": "2027-01-01T10:30:00-08:00",
+   "end": "2027-01-01T15:00:00-08:00",
+   "venue": "Ocean Beach Great Highway & Taraval",
    "city": "San Francisco",
-   "price": "$10"
+   "price": "Free"
   }
  ]
 }
