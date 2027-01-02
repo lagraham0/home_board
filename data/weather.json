@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T00:00:24.743Z",
+ "updatedAt": "2027-01-02T00:13:27.874Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -1120,6 +1120,13 @@
   ],
   "hourly": [
    {
+    "t": "2027-01-01T15:00:00-08:00",
+    "temp": 54,
+    "wind": "9 mph",
+    "dir": "NW",
+    "short": "Slight Chance Light Rain"
+   },
+   {
     "t": "2027-01-01T16:00:00-08:00",
     "temp": 54,
     "wind": "10 mph",
@@ -2203,13 +2210,6 @@
     "wind": "13 mph",
     "dir": "SSW",
     "short": "Partly Cloudy"
-   },
-   {
-    "t": "2027-01-08T03:00:00-08:00",
-    "temp": 56,
-    "wind": "13 mph",
-    "dir": "SSW",
-    "short": "Partly Cloudy"
    }
   ],
   "alerts": [
@@ -3251,21 +3251,21 @@
    }
   ],
   "obs": {
-   "t": "2027-01-01T15:54",
-   "kt": 4.1,
-   "gustKt": 7.8,
-   "deg": 229,
-   "dir": "SW"
+   "t": "2027-01-01T16:06",
+   "kt": 2.7,
+   "gustKt": 5,
+   "deg": 209,
+   "dir": "SSW"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2027-01-01T15:54",
-    "kt": 4.1,
-    "gustKt": 7.8,
-    "deg": 229,
-    "dir": "SW"
+    "t": "2027-01-01T16:06",
+    "kt": 2.7,
+    "gustKt": 5,
+    "deg": 209,
+    "dir": "SSW"
    }
   ]
  },
