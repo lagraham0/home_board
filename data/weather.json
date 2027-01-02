@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T14:49:45.040Z",
+ "updatedAt": "2027-01-02T15:00:25.955Z",
  "source": "api.weather.gov; skiheavenly.com; northstarcalifornia.com; wcc.sc.egov.usda.gov; api.tidesandcurrents.noaa.gov",
  "ski": [
   {
@@ -17,8 +17,8 @@
     {
      "name": "Today",
      "temp": 20,
-     "short": "Mostly Sunny",
-     "detail": "Mostly sunny, with a high near 20. West wind 20 to 30 mph, with gusts as high as 50 mph.",
+     "short": "Sunny",
+     "detail": "Sunny, with a high near 20. Southwest wind 20 to 30 mph, with gusts as high as 45 mph.",
      "pop": 4
     },
     {
@@ -57,7 +57,7 @@
      "pop": 80
     }
    ],
-   "snow24hIn": 2.2,
+   "snow24hIn": 2.4,
    "snow72hIn": 9.7,
    "blocks": [
     {
@@ -131,11 +131,11 @@
    "place": "Heavenly Mountain Resort",
    "observed": {
     "resort": {
-     "in24": 29,
-     "in48": 46,
-     "in7d": 72,
+     "in24": 10,
+     "in48": 26,
+     "in7d": 69,
      "baseIn": 78,
-     "seasonIn": 154,
+     "seasonIn": 151,
      "updatedText": "Updated January 02, 2027 at 6:44 AM PST",
      "source": "skiheavenly.com snow report"
     },
@@ -398,8 +398,8 @@
     {
      "name": "Today",
      "temp": 26,
-     "short": "Areas Of Freezing Fog then Partly Sunny",
-     "detail": "Areas of freezing fog before 10am. Partly sunny, with a high near 26. West wind 5 to 10 mph, with gusts as high as 25 mph.",
+     "short": "Areas Of Freezing Fog then Mostly Sunny",
+     "detail": "Areas of freezing fog before 10am. Mostly sunny, with a high near 26. West wind 5 to 10 mph, with gusts as high as 25 mph.",
      "pop": 9
     },
     {
@@ -438,7 +438,7 @@
      "pop": 89
     }
    ],
-   "snow24hIn": 4.1,
+   "snow24hIn": 4.4,
    "snow72hIn": 18.9,
    "blocks": [
     {
@@ -814,11 +814,6 @@
   ],
   "gusts": [
    {
-    "start": "2027-01-02T09:00:00.000Z",
-    "end": "2027-01-02T14:00:00.000Z",
-    "kt": 24
-   },
-   {
     "start": "2027-01-02T14:00:00.000Z",
     "end": "2027-01-02T15:00:00.000Z",
     "kt": 23
@@ -1125,13 +1120,6 @@
    }
   ],
   "hourly": [
-   {
-    "t": "2027-01-02T06:00:00-08:00",
-    "temp": 51,
-    "wind": "17 mph",
-    "dir": "NW",
-    "short": "Sunny"
-   },
    {
     "t": "2027-01-02T07:00:00-08:00",
     "temp": 50,
@@ -2216,6 +2204,13 @@
     "wind": "15 mph",
     "dir": "S",
     "short": "Chance Light Rain"
+   },
+   {
+    "t": "2027-01-08T18:00:00-08:00",
+    "temp": 59,
+    "wind": "15 mph",
+    "dir": "S",
+    "short": "Chance Light Rain"
    }
   ],
   "alerts": [
@@ -3267,20 +3262,20 @@
    }
   ],
   "obs": {
-   "t": "2027-01-02T06:42",
-   "kt": 10.5,
-   "gustKt": 13.6,
-   "deg": 276,
+   "t": "2027-01-02T06:54",
+   "kt": 8.8,
+   "gustKt": 13.8,
+   "deg": 280,
    "dir": "W"
   },
   "obsList": [
    {
     "id": "9414290",
     "name": "San Francisco",
-    "t": "2027-01-02T06:42",
-    "kt": 10.5,
-    "gustKt": 13.6,
-    "deg": 276,
+    "t": "2027-01-02T06:54",
+    "kt": 8.8,
+    "gustKt": 13.8,
+    "deg": 280,
     "dir": "W"
    }
   ]
