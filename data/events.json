@@ -1,50 +1,50 @@
 {
- "updatedAt": "2027-01-02T05:00:23.843Z",
- "weekend": "Jan 1 - Jan 3, 2027",
+ "updatedAt": "2027-01-02T11:00:40.185Z",
+ "weekend": "Jan 2 - Jan 3, 2027",
  "source": "sf.funcheap.com/weekend — Top 5 Most Popular Events",
  "events": [
   {
-   "url": "https://sf.funcheap.com/years-day-sfs-1st-sunrise-street-festival-2027-soma/",
-   "title": "New Year’s Day: SF’s 1st Sunrise Street Festival 2027 (SoMa)",
-   "start": "2027-01-01T06:00:00-08:00",
-   "end": "2027-01-02T01:00:00-08:00",
-   "venue": "BuzzWorks",
+   "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2026-23/",
+   "title": "Bank of America’s “Museums On Us” Free Museum Weekend (2026)",
+   "start": "2027-01-02T10:00:00-08:00",
+   "end": "2027-01-02T15:00:00-08:00",
+   "venue": "San Francisco Bay Area",
+   "city": null,
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/san-franciscos-iconic-12-ft-tall-sugar-castle-final-day/",
+   "title": "San Francisco’s Iconic 12 ft. Tall “Sugar Castle” (Final Day)",
+   "start": "2027-01-02T10:00:00-08:00",
+   "end": "2027-01-02T20:00:00-08:00",
+   "venue": "The Westin St. Francis",
+   "city": "335 Powell Street San Francisco",
+   "price": "Free"
+  },
+  {
+   "url": "https://sf.funcheap.com/2027-year-5k-race-kids-halfmile-run-golden-gate-park/",
+   "title": "2027 New Year 5K Race + Kids Half-Mile Run (Golden Gate Park)",
+   "start": "2027-01-03T09:00:00-08:00",
+   "end": "2027-01-03T10:30:00-08:00",
+   "venue": "Polo Field, Golden Gate Park",
+   "city": "San Francisco",
+   "price": "$10"
+  },
+  {
+   "url": "https://sf.funcheap.com/strings-tomorrow-free-youth-guzheng-concert-great-star-theater-sf/",
+   "title": "Strings of Tomorrow: Free Youth Guzheng Concert at Great Star Theater (SF)",
+   "start": "2027-01-02T14:00:00-08:00",
+   "end": "2027-01-02T16:00:00-08:00",
+   "venue": "The Great Star Theater",
    "city": "San Francisco",
    "price": "Free"
   },
   {
-   "url": "https://sf.funcheap.com/day-breakfast-champions-block-party-sf/",
-   "title": "SF’s “Breakfast Of Champions” Block Party & Afterparty 2027 (SF)",
-   "start": "2027-01-01T04:00:00-08:00",
-   "end": "2027-01-01T21:00:00-08:00",
-   "venue": "The Great Northern",
-   "city": "San Francisco",
-   "price": "$48"
-  },
-  {
-   "url": "https://sf.funcheap.com/2027-years-day-polar-plunge-ocean-beach-riptide-sf/",
-   "title": "2027 New Year’s Day Indoor “Polar Plunge” After Party w/ Roaring Fireplace at The Riptide (SF)",
-   "start": "2027-01-01T12:00:00-08:00",
-   "end": "2027-01-01T17:00:00-08:00",
-   "venue": "Ocean Beach, where Taraval meets the sea",
-   "city": "3639 Taraval Street",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/free-admission-years-day-san-francisco-botanical-garden/",
-   "title": "Free Admission Day at SF Botanical Garden for New Year’s Day 2027",
-   "start": "2027-01-01T07:30:00-08:00",
-   "end": "2027-01-01T16:00:00-08:00",
-   "venue": "San Francisco Botanical Garden",
-   "city": "San Francisco",
-   "price": "Free"
-  },
-  {
-   "url": "https://sf.funcheap.com/2026-nyd-ocean-beach-plunge-naked-bike-ride-sf/",
-   "title": "2027 New Year’s Day “World Naked Bike Ride” + Ocean Beach Party (SF)",
-   "start": "2027-01-01T10:30:00-08:00",
-   "end": "2027-01-01T15:00:00-08:00",
-   "venue": "Ocean Beach Great Highway & Taraval",
+   "url": "https://sf.funcheap.com/free-de-young-museum-day-for-bay-area-residents-every-saturday-351/",
+   "title": "Free de Young Museum Day for Bay Area Residents (Every Saturday)",
+   "start": "2027-01-02T09:30:00-08:00",
+   "end": "2027-01-02T17:15:00-08:00",
+   "venue": "de Young Museum",
    "city": "San Francisco",
    "price": "Free"
   }
